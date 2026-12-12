@@ -6,7 +6,7 @@
 <title>Leader Hour mokymai</title>
 <meta name="claude:search" content="Mastermind mokymų puslapis: 10 dienų programa su video klipais, suskirstytais pagal klausimus, praktinėmis užduotimis, testais ir progreso žymėjimu. Žmogus pereina pamokas nuo pirmos iki paskutinės arba ieško atsakymo į konkretų klausimą. Atrodo kaip mokymosi programėlė su dienų keliu, klipų sąrašu ir užduočių kortelėmis. Kiti pavadinimai: kursas, treniruočių platforma, LMS.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=DM+Sans:wght@400;500;600&family=Lora:wght@600;700&family=Noto+Sans:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600&family=Noto+Serif+Devanagari:wght@600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0b0c);--ink:light-dark(#0b0b0c,#f2f2f2);--mut:light-dark(#5a5d63,#a3a6ad);--line:light-dark(#e3e4e6,#26272a);--mint:#b8f5d0;--mintink:light-dark(#0b0b0c,#b8f5d0);--card:light-dark(#f6f6f7,#151517);--field:light-dark(#b8f5d0,#123222)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -99,6 +99,34 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
 @media(max-width:860px){.hero{grid-template-columns:1fr}.lesson{grid-template-columns:1fr}.days{position:static;flex-direction:row;overflow-x:auto;scroll-snap-type:x mandatory}.days button{flex:none;scroll-snap-align:start}.days .lbl{display:none}}
 @media(max-width:520px){.q{grid-template-columns:62px minmax(0,1fr)}.q .go{display:none}nav.tabs{margin-left:0;width:100%}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Design A – warm paper */
+:root{color-scheme:light;--bg:#f7f1e7;--ink:#2a2118;--mut:#6f6254;--line:#e4d8c6;--mint:#e8794a;--card:#efe5d6;--field:#f2dcc6;--serif:Fraunces,Lora,"Noto Serif Devanagari",Georgia,serif}
+body{font-family:"DM Sans","Noto Sans","Noto Sans Devanagari",system-ui,sans-serif}
+h1,h2,h3,.big,.brand,.days .n,.q .t,.card .d,.player .ph strong{font-family:var(--serif)!important;letter-spacing:-.01em}
+html[lang=hi] h1,html[lang=hi] h2,html[lang=hi] h3{line-height:1.3}
+html[lang=hi] body{line-height:1.7}
+h1{font-weight:700}
+header.top{background:#f7f1e7ee;backdrop-filter:blur(6px)}
+.brand i{border-radius:10px;background:#2a2118;color:#f7f1e7}
+nav.tabs a,.lang button,.btn{border-radius:10px}
+nav.tabs a[aria-current=page]{background:#e8794a;color:#2a2118}
+.lang{border-radius:12px}
+.lang button{padding:6px 10px;font-size:14px;font-weight:600}
+.hero .r{background:linear-gradient(160deg,#f2dcc6,#ecc7a6)}
+.path .bar{background:#fbf6ee;border-color:#2a2118;border-radius:6px}
+.path .bar b{background:#e8794a}
+.btn{background:#2a2118;border-color:#2a2118}
+.player{border-radius:14px;box-shadow:0 18px 40px -20px #2a211880}
+.player .scr{background:radial-gradient(120% 90% at 20% 10%,#5a3420,#1d140e 65%)}
+.task{border-width:1px;border-color:#d8c8b2;background:#fbf6ee;border-radius:14px}
+.task.ok{border-color:#2fbf71;background:#eef8ef}
+.days button[aria-current=true]{background:#efe5d6}
+.days .n{border-radius:10px}
+.goal{background:#f2dcc6;border-left:4px solid #e8794a;border-radius:6px 14px 14px 6px}
+.card{background:#fbf6ee;border-color:#e4d8c6}
+.search{border-width:1px;border-radius:10px;background:#fbf6ee}
+.opts button.right{background:#eef8ef}.opts button.wrong{background:#fdeeee}
 </style>
 </head>
 <body>
@@ -110,7 +138,7 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
     <a href="#questions" data-v="questions" data-i18n="nav_q">Klausimai</a>
     <a href="#tasks" data-v="tasks" data-i18n="nav_t">Užduotys</a>
   </nav>
-  <div class="lang" role="group" aria-label="Kalba"><button id="lt" aria-pressed="true">LT</button><button id="en" aria-pressed="false">EN</button></div>
+  <div class="lang" role="group" aria-label="Kalba / Language"><button data-lang="lt" lang="lt" aria-pressed="true">LT</button><button data-lang="en" lang="en" aria-pressed="false">EN</button><button data-lang="ru" lang="ru" aria-pressed="false">RU</button><button data-lang="pl" lang="pl" aria-pressed="false">PL</button><button data-lang="hi" lang="hi" aria-pressed="false">हि</button></div>
 </header>
 
 <main id="app"><div class="loading">Kraunama programa…</div></main>
@@ -124,15 +152,20 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
 {
 const T={
  lt:{nav_start:"Pradžia",nav_learn:"Pamokos",nav_q:"Klausimai",nav_t:"Užduotys",h1:"10 dienų Mastermind treniruotė",lead:"Pereik visą sistemą nuo pirmos iki paskutinės dienos: trumpi video klipai pagal klausimus, praktinės užduotys ir testas po kiekvienos pamokos. Arba susirask atsakymą į vieną klausimą ir iškart pažiūrėk tą vietą.",cont:"Tęsti mokymąsi",startb:"Pradėti nuo 1 dienos",bankb:"Ieškoti klausimo",done:"atlikta",ofall:"programos atlikta",day:"Diena",clips:"Klipai pagal klausimus",tasks:"Užduotys",quiz:"Pasitikrink",goal:"Po šios pamokos",watch:"Žiūrėti klipą",openyt:"Atidaryti YouTube nuo",listen:"Klausyti užduoties",stop:"Sustabdyti",mark:"Užduotis atlikta",result:"Rezultatas",deliv:"Kaip žinosi, kad atlikai:",min:"min",res:"Knygos ir įrankiai",next:"Kita diena",prev:"Ankstesnė",markday:"Pamoka baigta",qbank:"Klausimų bankas",qlead:"Įrašyk, kas tau neaišku – rasi klipą, kuriame tai paaiškinta.",ph:"Pvz.: kaip pakviesti, kontaktų sąrašas, prieštaravimai…",found:"rasta",tbank:"Visos užduotys",tlead:"Pagalbinis režimas: tik užduotys ir klipai, kuriuose jos pasakomos. Pažymėk, ką padarei.",of:"iš",clipnote:"Klipas atsidarys YouTube nuo reikiamos sekundės. Savame domene čia bus įterptas grotuvas.",score:"teisingi",retry:"Bandyti dar kartą",now:"Dabar rodoma",steps:"Žingsniai",all:"Visos dienos",lesson:"pamoka",lessons:"pamokų",progress:"Tavo kelias",foot:"Mastermind programa pagal Eric Worre „Go Pro“ ir „ProCode“ principus. Video – mastermind sesijų įrašai.",foot2:"Progresas saugomas tik šioje naršyklėje.",tasksdone:"užduočių atlikta",clipcount:"klipų",min_total:"min. video"},
- en:{nav_start:"Home",nav_learn:"Lessons",nav_q:"Questions",nav_t:"Tasks",h1:"10-day Mastermind training",lead:"Go through the whole system from day one to the last: short video clips by question, hands-on tasks and a quiz after every lesson. Or look up one question and jump straight to that moment.",cont:"Continue learning",startb:"Start with day 1",bankb:"Find a question",done:"done",ofall:"of the programme done",day:"Day",clips:"Clips by question",tasks:"Tasks",quiz:"Check yourself",goal:"After this lesson",watch:"Watch clip",openyt:"Open on YouTube at",listen:"Listen to task",stop:"Stop",mark:"Task done",result:"Result",deliv:"You're done when:",min:"min",res:"Books and tools",next:"Next day",prev:"Previous",markday:"Lesson complete",qbank:"Question bank",qlead:"Type what is unclear and find the clip where it is explained.",ph:"E.g. how to invite, contact list, objections…",found:"found",tbank:"All tasks",tlead:"Helper mode: only the tasks and the clips where they are given. Tick what you have done.",of:"of",clipnote:"The clip opens on YouTube at the right second. On your own domain an embedded player shows here.",score:"correct",retry:"Try again",now:"Now playing",steps:"Steps",all:"All days",lesson:"lesson",lessons:"lessons",progress:"Your path",foot:"Mastermind programme based on Eric Worre's Go Pro and ProCode principles. Videos: mastermind session recordings.",foot2:"Progress is stored in this browser only.",tasksdone:"tasks done",clipcount:"clips",min_total:"min of video"}
+ en:{nav_start:"Home",nav_learn:"Lessons",nav_q:"Questions",nav_t:"Tasks",h1:"10-day Mastermind training",lead:"Go through the whole system from day one to the last: short video clips by question, hands-on tasks and a quiz after every lesson. Or look up one question and jump straight to that moment.",cont:"Continue learning",startb:"Start with day 1",bankb:"Find a question",done:"done",ofall:"of the programme done",day:"Day",clips:"Clips by question",tasks:"Tasks",quiz:"Check yourself",goal:"After this lesson",watch:"Watch clip",openyt:"Open on YouTube at",listen:"Listen to task",stop:"Stop",mark:"Task done",result:"Result",deliv:"You're done when:",min:"min",res:"Books and tools",next:"Next day",prev:"Previous",markday:"Lesson complete",qbank:"Question bank",qlead:"Type what is unclear and find the clip where it is explained.",ph:"E.g. how to invite, contact list, objections…",found:"found",tbank:"All tasks",tlead:"Helper mode: only the tasks and the clips where they are given. Tick what you have done.",of:"of",clipnote:"The clip opens on YouTube at the right second. On your own domain an embedded player shows here.",score:"correct",retry:"Try again",now:"Now playing",steps:"Steps",all:"All days",lesson:"lesson",lessons:"lessons",progress:"Your path",foot:"Mastermind programme based on Eric Worre's Go Pro and ProCode principles. Videos: mastermind session recordings.",foot2:"Progress is stored in this browser only.",tasksdone:"tasks done",clipcount:"clips",min_total:"min of video"},
+ ru:{"nav_start": "Главная", "nav_learn": "Уроки", "nav_q": "Вопросы", "nav_t": "Задания", "h1": "10-дневный Mastermind-тренинг", "lead": "Пройдите всю систему от первого до последнего дня: короткие видеоклипы по вопросам, практические задания и тест после каждого урока. Или найдите ответ на один вопрос и сразу посмотрите нужный момент.", "cont": "Продолжить обучение", "startb": "Начать с 1-го дня", "bankb": "Найти вопрос", "done": "выполнено", "ofall": "программы выполнено", "day": "День", "clips": "Клипы по вопросам", "tasks": "Задания", "quiz": "Проверь себя", "goal": "После этого урока", "watch": "Смотреть клип", "openyt": "Открыть на YouTube с", "listen": "Прослушать задание", "stop": "Остановить", "mark": "Задание выполнено", "result": "Результат", "deliv": "Как понять, что выполнено:", "min": "мин", "res": "Книги и инструменты", "next": "Следующий день", "prev": "Предыдущий", "markday": "Урок пройден", "qbank": "Банк вопросов", "qlead": "Напишите, что вам непонятно, и найдите клип, где это объясняется.", "ph": "Напр.: как пригласить, список контактов, возражения…", "found": "найдено", "tbank": "Все задания", "tlead": "Режим помощника: только задания и клипы, где они даются. Отмечайте, что сделали.", "of": "из", "clipnote": "Клип откроется на YouTube с нужной секунды.", "score": "правильно", "retry": "Попробовать ещё раз", "now": "Сейчас", "steps": "Шаги", "all": "Все дни", "lesson": "урок", "lessons": "уроков", "progress": "Ваш путь", "foot": "Mastermind-программа по принципам Go Pro и ProCode Эрика Уорра. Видео – записи mastermind-сессий.", "foot2": "Прогресс сохраняется только в этом браузере.", "tasksdone": "заданий выполнено", "clipcount": "клипов", "min_total": "мин. видео"},
+ pl:{"nav_start": "Start", "nav_learn": "Lekcje", "nav_q": "Pytania", "nav_t": "Zadania", "h1": "10-dniowy trening Mastermind", "lead": "Przejdź cały system od pierwszego do ostatniego dnia: krótkie klipy wideo według pytań, praktyczne zadania i test po każdej lekcji. Albo znajdź odpowiedź na jedno pytanie i od razu obejrzyj ten fragment.", "cont": "Kontynuuj naukę", "startb": "Zacznij od dnia 1", "bankb": "Szukaj pytania", "done": "ukończono", "ofall": "programu ukończono", "day": "Dzień", "clips": "Klipy według pytań", "tasks": "Zadania", "quiz": "Sprawdź się", "goal": "Po tej lekcji", "watch": "Obejrzyj klip", "openyt": "Otwórz na YouTube od", "listen": "Odsłuchaj zadanie", "stop": "Zatrzymaj", "mark": "Zadanie wykonane", "result": "Wynik", "deliv": "Skąd wiesz, że gotowe:", "min": "min", "res": "Książki i narzędzia", "next": "Następny dzień", "prev": "Poprzedni", "markday": "Lekcja ukończona", "qbank": "Bank pytań", "qlead": "Wpisz, co jest niejasne, i znajdź klip, w którym to wyjaśniono.", "ph": "Np.: jak zaprosić, lista kontaktów, obiekcje…", "found": "znaleziono", "tbank": "Wszystkie zadania", "tlead": "Tryb pomocnika: tylko zadania i klipy, w których są podane. Zaznacz, co zrobiłeś.", "of": "z", "clipnote": "Klip otworzy się na YouTube od właściwej sekundy.", "score": "poprawnych", "retry": "Spróbuj ponownie", "now": "Teraz", "steps": "Kroki", "all": "Wszystkie dni", "lesson": "lekcja", "lessons": "lekcji", "progress": "Twoja ścieżka", "foot": "Program Mastermind oparty na zasadach Go Pro i ProCode Erica Worre'a. Wideo – nagrania sesji mastermind.", "foot2": "Postęp jest zapisywany tylko w tej przeglądarce.", "tasksdone": "zadań wykonanych", "clipcount": "klipów", "min_total": "min wideo"},
+ hi:{"nav_start": "होम", "nav_learn": "पाठ", "nav_q": "प्रश्न", "nav_t": "कार्य", "h1": "10 दिन का Mastermind प्रशिक्षण", "lead": "पहले दिन से आख़िरी दिन तक पूरा सिस्टम सीखें: सवालों के अनुसार छोटे वीडियो क्लिप, व्यावहारिक कार्य और हर पाठ के बाद एक टेस्ट। या किसी एक सवाल का जवाब खोजें और सीधे वही हिस्सा देखें।", "cont": "सीखना जारी रखें", "startb": "दिन 1 से शुरू करें", "bankb": "सवाल खोजें", "done": "पूरा", "ofall": "कार्यक्रम पूरा", "day": "दिन", "clips": "सवालों के अनुसार क्लिप", "tasks": "कार्य", "quiz": "खुद को जाँचें", "goal": "इस पाठ के बाद", "watch": "क्लिप देखें", "openyt": "YouTube पर खोलें:", "listen": "कार्य सुनें", "stop": "रोकें", "mark": "कार्य पूरा", "result": "परिणाम", "deliv": "कैसे पता चलेगा कि पूरा हुआ:", "min": "मिनट", "res": "किताबें और टूल", "next": "अगला दिन", "prev": "पिछला", "markday": "पाठ पूरा", "qbank": "प्रश्न बैंक", "qlead": "जो समझ में नहीं आया वह लिखें और वह क्लिप खोजें जिसमें इसे समझाया गया है।", "ph": "जैसे: कैसे आमंत्रित करें, संपर्क सूची, आपत्तियाँ…", "found": "मिले", "tbank": "सभी कार्य", "tlead": "सहायक मोड: केवल कार्य और वे क्लिप जिनमें वे दिए गए हैं। जो किया है उसे चिह्नित करें।", "of": "में से", "clipnote": "क्लिप YouTube पर सही सेकंड से खुलेगी।", "score": "सही", "retry": "फिर से कोशिश करें", "now": "अभी", "steps": "चरण", "all": "सभी दिन", "lesson": "पाठ", "lessons": "पाठ", "progress": "आपका सफ़र", "foot": "Eric Worre के Go Pro और ProCode सिद्धांतों पर आधारित Mastermind कार्यक्रम। वीडियो – mastermind सत्रों की रिकॉर्डिंग।", "foot2": "प्रगति केवल इसी ब्राउज़र में सहेजी जाती है।", "tasksdone": "कार्य पूरे", "clipcount": "क्लिप", "min_total": "मिनट वीडियो"}
 };
 const app=document.getElementById('app');
 let C=null,L='lt',cur={d:0,c:0,kind:'c'},S={tasks:{},days:{},quiz:{}};
 const EMBED=!/claude|anthropic/.test(location.hostname)&&location.protocol.startsWith('http');
 try{const s=JSON.parse(localStorage.getItem('lh-progress')||'null');if(s)S=Object.assign(S,s);L=localStorage.getItem('lh-lang')||'lt'}catch(e){}
 const save=()=>{try{localStorage.setItem('lh-progress',JSON.stringify(S))}catch(e){}};
-const t=k=>T[L][k]||k;
-const x=o=>o==null?'':(typeof o==='object'?(o[L]??o.lt??''):o);
+const t=k=>T[L][k]||T.en[k]||k;
+const x=o=>o==null?'':(typeof o==='object'?(o[L]??(L==='lt'?o.lt:o.en)??o.lt??''):o);
+const LANGS=['lt','en','ru','pl','hi'],LOADED={lt:1,en:1};
+if(!LANGS.includes(L))L='lt';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const e=o=>esc(x(o));
 const ts=s=>{s=Math.max(0,s|0);const h=s/3600|0,m=(s%3600)/60|0,r=s%60;return (h?h+':'+String(m).padStart(2,'0'):m)+':'+String(r).padStart(2,'0')};
@@ -145,11 +178,14 @@ const tasksDone=()=>allTasks().filter(o=>S.tasks[tk(o.d,o.i)]).length;
 const dayProg=d=>{const n=d.tasks.length+1;let k=d.tasks.filter((_,i)=>S.tasks[tk(d,i)]).length+(S.quiz[d.day]!=null?1:0);return dayDone(d)?1:k/(n+1)};
 const playIcon='<svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>';
 
-function i18n(){document.documentElement.lang=L;document.querySelectorAll('[data-i18n]').forEach(n=>n.textContent=t(n.dataset.i18n));document.getElementById('lt').setAttribute('aria-pressed',L==='lt');document.getElementById('en').setAttribute('aria-pressed',L==='en')}
+function i18n(){document.documentElement.lang=L;document.querySelectorAll('[data-i18n]').forEach(n=>n.textContent=t(n.dataset.i18n));document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===L))}
+function applyLang(code,map){for(const [path,val] of Object.entries(map)){const ks=path.match(/[^.[\]]+/g);let o=C;for(const k of ks)o=o?.[k];if(o&&typeof o==='object')o[code]=val}LOADED[code]=1}
+function setLang(code){L=code;try{localStorage.setItem('lh-lang',L)}catch(e){}if(LOADED[L]||!C){render();return}
+ fetch('i18n/'+L+'.json').then(r=>r.json()).then(m=>{applyLang(code,m);render()}).catch(()=>render())}
 
 function player(d,clip,label){
  const st=clip.start,en=clip.end,dur=d.duration_s||en;
- const scr=EMBED?`<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(d.video_id)}?start=${st}&end=${en}&rel=0&modestbranding=1" title="${e(clip.title)}" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`
+ const scr=EMBED?`<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(d.video_id)}?start=${st}&end=${en}&rel=0&modestbranding=1&cc_load_policy=1&cc_lang_pref=${L}&hl=${L}" title="${e(clip.title)}" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`
  :`<div class="ph"><a class="play" href="${yt(d.video_id,st)}" target="_blank" rel="noopener" aria-label="${esc(t('watch'))}">${playIcon}</a><strong>${e(clip.question||clip.title)}</strong><span class="small" style="opacity:.75">${esc(t('clipnote'))}</span></div>`;
  return `<div class="player"><div class="scr">${scr}</div>
  <div class="tline" aria-hidden="true"><b style="left:${st/dur*100}%;width:${Math.max(.8,(en-st)/dur*100)}%"></b></div>
@@ -251,14 +287,14 @@ function speak(d,i){
  try{const s=window.speechSynthesis;if(!s)return;
   if(s.speaking){s.cancel();return}
   const k=d.tasks[i];const txt=[x(k.title),...(x(k.steps)||[]),t('deliv')+' '+x(k.deliverable)].join('. ');
-  const u=new SpeechSynthesisUtterance(txt);u.lang=L==='lt'?'lt-LT':'en-US';
+  const u=new SpeechSynthesisUtterance(txt);u.lang={lt:'lt-LT',en:'en-US',ru:'ru-RU',pl:'pl-PL',hi:'hi-IN'}[L];
   const v=s.getVoices().find(v=>v.lang.toLowerCase().startsWith(L));if(v)u.voice=v;u.rate=.95;s.speak(u);
  }catch(err){}
 }
 
 document.addEventListener('click',ev=>{
- const b=ev.target.closest('[data-go],[data-clip],[data-task],[data-jump],[data-q],[data-say],#retry,#lt,#en');if(!b)return;
- if(b.id==='lt'||b.id==='en'){L=b.id;try{localStorage.setItem('lh-lang',L)}catch(e){}render();return}
+ const b=ev.target.closest('[data-go],[data-clip],[data-task],[data-jump],[data-q],[data-say],#retry,[data-lang]');if(!b)return;
+ if(b.dataset.lang){setLang(b.dataset.lang);return}
  if(b.dataset.go!=null){ev.preventDefault();cur={d:+b.dataset.go,c:0,kind:'c'};if(location.hash!=='#learn')location.hash='learn';else render();scrollTo(0,0);return}
  if(b.dataset.clip!=null){cur.c=+b.dataset.clip;cur.kind='c';render();document.querySelector('.player')?.scrollIntoView({block:'start'});return}
  if(b.dataset.task!=null){cur.c=+b.dataset.task;cur.kind='t';render();document.querySelector('.player')?.scrollIntoView({block:'start'});return}
@@ -275,7 +311,7 @@ document.addEventListener('change',ev=>{
 });
 addEventListener('hashchange',()=>{render();scrollTo(0,0)});
 
-fetch('course.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{C=j;render()}).catch(err=>{app.innerHTML='<div class="loading">Nepavyko įkelti kurso duomenų.</div>'});
+fetch('course.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{C=j;setLang(L)}).catch(err=>{app.innerHTML='<div class="loading">Nepavyko įkelti kurso duomenų.</div>'});
 }
 </script>
 </body>
