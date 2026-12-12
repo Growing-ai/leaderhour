@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leader Hour – A · Šiltas popierius</title>
+<meta name="claude:search" content="Mastermind mokymų puslapis: 10 dienų programa su video klipais, suskirstytais pagal klausimus, praktinėmis užduotimis, testais ir progreso žymėjimu. Žmogus pereina pamokas nuo pirmos iki paskutinės arba ieško atsakymo į konkretų klausimą. Atrodo kaip mokymosi programėlė su dienų keliu, klipų sąrašu ir užduočių kortelėmis. Kiti pavadinimai: kursas, treniruočių platforma, LMS.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0b0c);--ink:light-dark(#0b0b0c,#f2f2f2);--mut:light-dark(#5a5d63,#a3a6ad);--line:light-dark(#e3e4e6,#26272a);--mint:#b8f5d0;--mintink:light-dark(#0b0b0c,#b8f5d0);--card:light-dark(#f6f6f7,#151517);--field:light-dark(#b8f5d0,#123222)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.08;margin:0}
+h1{font-size:clamp(32px,4.4vw,52px)}h2{font-size:clamp(24px,2.8vw,34px)}h3{font-size:19px}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #2fbf71;outline-offset:2px}
+.band{padding-block:clamp(24px,3.5vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}
+.brand{font:700 20px "Space Grotesk",sans-serif;display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand i{width:28px;height:28px;border-radius:50%;background:var(--mint);display:inline-grid;place-items:center;font-style:normal;color:#0b0b0c;font-size:14px}
+nav.tabs{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+nav.tabs a,.lang button{text-decoration:none;padding:9px 14px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center;font-weight:500}
+nav.tabs a[aria-current=page]{background:var(--ink);color:var(--bg)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:2px}
+.lang button{border:0;background:none;padding:6px 12px;min-height:40px}
+.lang button[aria-pressed=true]{background:var(--mint);color:#0b0b0c}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:0}
+.hero .l{padding:clamp(24px,4vw,56px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center;gap:16px}
+.hero .r{background:var(--field);padding:clamp(24px,4vw,56px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center;gap:18px}
+.hero p{margin:0;color:var(--mut);max-width:60ch}
+.big{font:700 clamp(56px,8vw,104px)/1 "Space Grotesk",sans-serif}
+.path{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:6px;align-items:end}
+.path button{border:0;background:none;padding:0;display:flex;flex-direction:column;align-items:center;gap:6px}
+.path .bar{width:100%;border-radius:8px 8px 3px 3px;background:light-dark(#ffffff,#0b0b0c);position:relative;overflow:hidden;border:2px solid var(--ink)}
+.path .bar b{position:absolute;left:0;right:0;bottom:0;background:var(--ink)}
+.path span{font-size:13px;font-weight:600}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:999px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.sm{min-height:40px;padding:6px 14px;font-size:15px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.mut{color:var(--mut)}
+.small{font-size:14px}
+/* lesson */
+.lesson{display:grid;grid-template-columns:260px minmax(0,1fr);gap:clamp(16px,3vw,40px)}
+.days{display:flex;flex-direction:column;gap:4px;position:sticky;top:84px;align-self:start}
+.days button{display:flex;gap:10px;align-items:center;text-align:left;border:0;background:none;padding:10px 12px;border-radius:12px;min-height:44px}
+.days button[aria-current=true]{background:var(--card);font-weight:600}
+.days .n{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--ink);font:700 13px "Space Grotesk",sans-serif}
+.days .done .n{background:var(--mint);border-color:var(--mint);color:#0b0b0c}
+.player{background:#0b0b0c;color:#f2f2f2;border-radius:18px;overflow:hidden}
+.player .scr{aspect-ratio:16/9;width:100%;display:grid;place-items:center;position:relative;background:radial-gradient(120% 90% at 20% 10%,#1e3a2c,#0b0b0c 60%)}
+.player iframe{width:100%;height:100%;border:0;position:absolute;inset:0}
+.player .cap{padding:14px 18px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+.player .ph{display:flex;flex-direction:column;align-items:center;gap:14px;padding:20px;text-align:center}
+.player .ph strong{font:700 clamp(20px,2.6vw,30px)/1.15 "Space Grotesk",sans-serif;max-width:28ch}
+.play{width:76px;height:76px;border-radius:50%;background:var(--mint);display:grid;place-items:center;border:0;color:#0b0b0c}
+.tline{height:6px;background:#2a2b2e;border-radius:3px;position:relative;margin:0 18px 14px}
+.tline b{position:absolute;top:0;bottom:0;background:var(--mint);border-radius:3px}
+.sec{margin-top:36px}
+.sec>h3{margin-bottom:12px;display:flex;gap:10px;align-items:baseline}
+.sec>h3 em{font:500 14px Inter,sans-serif;color:var(--mut);font-style:normal}
+.qlist{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.q{display:grid;grid-template-columns:76px minmax(0,1fr) auto;gap:14px;align-items:start;padding:14px 4px;border-bottom:1px solid var(--line);background:none;border-left:0;border-right:0;border-top:0;text-align:left;width:100%}
+.q[aria-current=true]{background:var(--card)}
+.q .t{font:600 14px "Space Grotesk",sans-serif;background:var(--card);border-radius:8px;padding:4px 8px;text-align:center}
+.q[aria-current=true] .t{background:var(--mint);color:#0b0b0c}
+.q .qq{font-weight:600}
+.q ul{margin:6px 0 0;padding-left:18px;color:var(--mut);font-size:15px}
+.task{border:2px solid var(--ink);border-radius:18px;padding:18px;margin-bottom:14px;display:grid;gap:10px}
+.task.ok{border-color:#2fbf71;background:light-dark(#effcf4,#0f2219)}
+.task ol{margin:0;padding-left:22px}
+.task li{margin:4px 0}
+.chk{display:flex;gap:10px;align-items:center;font-weight:600;min-height:44px}
+.chk input{width:24px;height:24px;accent-color:#2fbf71}
+.deliv{background:var(--card);border-radius:12px;padding:10px 14px;font-size:15px}
+.quiz .qi{padding:16px 0;border-bottom:1px solid var(--line)}
+.opts{display:grid;gap:8px;margin-top:10px}
+.opts button{text-align:left;border:2px solid var(--line);background:none;border-radius:12px;padding:10px 14px;min-height:44px}
+.opts button.right{border-color:#2fbf71;background:light-dark(#effcf4,#0f2219)}
+.opts button.wrong{border-color:#e5484d;background:light-dark(#fff0f0,#2a1214)}
+.exp{margin-top:8px;font-size:15px;color:var(--mut)}
+.goal{background:var(--field);border-radius:18px;padding:18px 20px;margin:16px 0 0}
+.res{display:flex;gap:8px;flex-wrap:wrap}
+.res span{background:var(--card);border-radius:999px;padding:6px 12px;font-size:14px}
+/* bank */
+.search{width:100%;font-size:18px;padding:14px 18px;border-radius:14px;border:2px solid var(--ink);background:var(--bg);color:var(--ink)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin-top:18px}
+.card{border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:8px;background:var(--bg)}
+.card .d{font:600 13px "Space Grotesk",sans-serif;color:var(--mut)}
+.pill{display:inline-block;background:var(--mint);color:#0b0b0c;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:600}
+footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
+.hide{display:none!important}
+.loading{padding:60px 16px;text-align:center;color:var(--mut)}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.lesson{grid-template-columns:1fr}.days{position:static;flex-direction:row;overflow-x:auto;scroll-snap-type:x mandatory}.days button{flex:none;scroll-snap-align:start}.days .lbl{display:none}}
+@media(max-width:520px){.q{grid-template-columns:62px minmax(0,1fr)}.q .go{display:none}nav.tabs{margin-left:0;width:100%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f7f1e7;--ink:#2a2118;--mut:#6f6254;--line:#e4d8c6;--mint:#e8794a;--card:#efe5d6;--field:#f2dcc6}
+body{font-family:"DM Sans",system-ui,sans-serif}
+h1,h2,h3,.big,.brand,.days .n,.q .t,.card .d,.player .ph strong{font-family:Fraunces,Georgia,serif!important;letter-spacing:-.01em}
+h1{font-weight:700}
+header.top{background:#f7f1e7ee;backdrop-filter:blur(6px)}
+.brand i{border-radius:10px;background:#2a2118;color:#f7f1e7}
+nav.tabs a,.lang button,.btn{border-radius:10px}
+nav.tabs a[aria-current=page]{background:#e8794a;color:#2a2118}
+.lang{border-radius:12px}
+.hero .r{background:linear-gradient(160deg,#f2dcc6,#ecc7a6)}
+.path .bar{background:#fbf6ee;border-color:#2a2118;border-radius:6px}
+.path .bar b{background:#e8794a}
+.btn{background:#2a2118;border-color:#2a2118}
+.player{border-radius:14px;box-shadow:0 18px 40px -20px #2a211880}
+.player .scr{background:radial-gradient(120% 90% at 20% 10%,#5a3420,#1d140e 65%)}
+.task{border-width:1px;border-color:#d8c8b2;background:#fbf6ee;border-radius:14px}
+.days button[aria-current=true]{background:#efe5d6}
+.days .n{border-radius:10px}
+.goal{background:#f2dcc6;border-left:4px solid #e8794a;border-radius:6px 14px 14px 6px}
+.card{background:#fbf6ee;border-color:#e4d8c6}
+.search{border-width:1px;border-radius:10px;background:#fbf6ee}
+</style>
+</head>
+<body>
+<div style="background:#111;color:#fff;font:600 13px system-ui;padding:6px 16px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap">Dizaino pavyzdys: A · Šiltas popierius <a href="./" style="color:#fff">← visi variantai</a></div>
+<header class="top">
+  <a class="brand" href="#start"><i>LH</i><span>Leader Hour</span></a>
+  <nav class="tabs" aria-label="Skiltys">
+    <a href="#start" data-v="start" data-i18n="nav_start">Pradžia</a>
+    <a href="#learn" data-v="learn" data-i18n="nav_learn">Pamokos</a>
+    <a href="#questions" data-v="questions" data-i18n="nav_q">Klausimai</a>
+    <a href="#tasks" data-v="tasks" data-i18n="nav_t">Užduotys</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Kalba"><button id="lt" aria-pressed="true">LT</button><button id="en" aria-pressed="false">EN</button></div>
+</header>
+
+<main id="app"><div class="loading">Kraunama programa…</div></main>
+
+<footer class="band"><div class="wrap row" style="justify-content:space-between">
+  <span data-i18n="foot">Mastermind programa pagal Eric Worre „Go Pro“ ir „ProCode“ principus. Video – Ignas Bakėjus, mastermind sesijos.</span>
+  <span data-i18n="foot2">Progresas saugomas tik šiame naršyklės lange.</span>
+</div></footer>
+
+<script>
+{
+const T={
+ lt:{nav_start:"Pradžia",nav_learn:"Pamokos",nav_q:"Klausimai",nav_t:"Užduotys",h1:"10 dienų Mastermind treniruotė",lead:"Pereik visą sistemą nuo pirmos iki paskutinės dienos: trumpi video klipai pagal klausimus, praktinės užduotys ir testas po kiekvienos pamokos. Arba susirask atsakymą į vieną klausimą ir iškart pažiūrėk tą vietą.",cont:"Tęsti mokymąsi",startb:"Pradėti nuo 1 dienos",bankb:"Ieškoti klausimo",done:"atlikta",ofall:"programos atlikta",day:"Diena",clips:"Klipai pagal klausimus",tasks:"Užduotys",quiz:"Pasitikrink",goal:"Po šios pamokos",watch:"Žiūrėti klipą",openyt:"Atidaryti YouTube nuo",listen:"Klausyti užduoties",stop:"Sustabdyti",mark:"Užduotis atlikta",result:"Rezultatas",deliv:"Kaip žinosi, kad atlikai:",min:"min",res:"Knygos ir įrankiai",next:"Kita diena",prev:"Ankstesnė",markday:"Pamoka baigta",qbank:"Klausimų bankas",qlead:"Įrašyk, kas tau neaišku – rasi klipą, kuriame tai paaiškinta.",ph:"Pvz.: kaip pakviesti, kontaktų sąrašas, prieštaravimai…",found:"rasta",tbank:"Visos užduotys",tlead:"Pagalbinis režimas: tik užduotys ir klipai, kuriuose jos pasakomos. Pažymėk, ką padarei.",of:"iš",clipnote:"Klipas atsidarys YouTube nuo reikiamos sekundės. Savame domene čia bus įterptas grotuvas.",score:"teisingi",retry:"Bandyti dar kartą",now:"Dabar rodoma",steps:"Žingsniai",all:"Visos dienos",lesson:"pamoka",lessons:"pamokų",progress:"Tavo kelias",foot:"Mastermind programa pagal Eric Worre „Go Pro“ ir „ProCode“ principus. Video – mastermind sesijų įrašai.",foot2:"Progresas saugomas tik šioje naršyklėje.",tasksdone:"užduočių atlikta",clipcount:"klipų",min_total:"min. video"},
+ en:{nav_start:"Home",nav_learn:"Lessons",nav_q:"Questions",nav_t:"Tasks",h1:"10-day Mastermind training",lead:"Go through the whole system from day one to the last: short video clips by question, hands-on tasks and a quiz after every lesson. Or look up one question and jump straight to that moment.",cont:"Continue learning",startb:"Start with day 1",bankb:"Find a question",done:"done",ofall:"of the programme done",day:"Day",clips:"Clips by question",tasks:"Tasks",quiz:"Check yourself",goal:"After this lesson",watch:"Watch clip",openyt:"Open on YouTube at",listen:"Listen to task",stop:"Stop",mark:"Task done",result:"Result",deliv:"You're done when:",min:"min",res:"Books and tools",next:"Next day",prev:"Previous",markday:"Lesson complete",qbank:"Question bank",qlead:"Type what is unclear and find the clip where it is explained.",ph:"E.g. how to invite, contact list, objections…",found:"found",tbank:"All tasks",tlead:"Helper mode: only the tasks and the clips where they are given. Tick what you have done.",of:"of",clipnote:"The clip opens on YouTube at the right second. On your own domain an embedded player shows here.",score:"correct",retry:"Try again",now:"Now playing",steps:"Steps",all:"All days",lesson:"lesson",lessons:"lessons",progress:"Your path",foot:"Mastermind programme based on Eric Worre's Go Pro and ProCode principles. Videos: mastermind session recordings.",foot2:"Progress is stored in this browser only.",tasksdone:"tasks done",clipcount:"clips",min_total:"min of video"}
+};
+const app=document.getElementById('app');
+let C=null,L='lt',cur={d:0,c:0,kind:'c'},S={tasks:{},days:{},quiz:{}};
+const EMBED=!/claude|anthropic/.test(location.hostname)&&location.protocol.startsWith('http');
+try{const s=JSON.parse(localStorage.getItem('lh-progress')||'null');if(s)S=Object.assign(S,s);L=localStorage.getItem('lh-lang')||'lt'}catch(e){}
+const save=()=>{try{localStorage.setItem('lh-progress',JSON.stringify(S))}catch(e){}};
+const t=k=>T[L][k]||k;
+const x=o=>o==null?'':(typeof o==='object'?(o[L]??o.lt??''):o);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const e=o=>esc(x(o));
+const ts=s=>{s=Math.max(0,s|0);const h=s/3600|0,m=(s%3600)/60|0,r=s%60;return (h?h+':'+String(m).padStart(2,'0'):m)+':'+String(r).padStart(2,'0')};
+const yt=(id,s)=>`https://www.youtube.com/watch?v=${encodeURIComponent(id)}&t=${s|0}s`;
+const tk=(d,i)=>d.day+'-'+i;
+const dayDone=d=>!!S.days[d.day];
+const pct=()=>{const n=C.days.length;return Math.round(C.days.filter(dayDone).length/n*100)};
+const allTasks=()=>C.days.flatMap(d=>d.tasks.map((k,i)=>({d,k,i})));
+const tasksDone=()=>allTasks().filter(o=>S.tasks[tk(o.d,o.i)]).length;
+const dayProg=d=>{const n=d.tasks.length+1;let k=d.tasks.filter((_,i)=>S.tasks[tk(d,i)]).length+(S.quiz[d.day]!=null?1:0);return dayDone(d)?1:k/(n+1)};
+const playIcon='<svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>';
+
+function i18n(){document.documentElement.lang=L;document.querySelectorAll('[data-i18n]').forEach(n=>n.textContent=t(n.dataset.i18n));document.getElementById('lt').setAttribute('aria-pressed',L==='lt');document.getElementById('en').setAttribute('aria-pressed',L==='en')}
+
+function player(d,clip,label){
+ const st=clip.start,en=clip.end,dur=d.duration_s||en;
+ const scr=EMBED?`<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(d.video_id)}?start=${st}&end=${en}&rel=0&modestbranding=1" title="${e(clip.title)}" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`
+ :`<div class="ph"><a class="play" href="${yt(d.video_id,st)}" target="_blank" rel="noopener" aria-label="${esc(t('watch'))}">${playIcon}</a><strong>${e(clip.question||clip.title)}</strong><span class="small" style="opacity:.75">${esc(t('clipnote'))}</span></div>`;
+ return `<div class="player"><div class="scr">${scr}</div>
+ <div class="tline" aria-hidden="true"><b style="left:${st/dur*100}%;width:${Math.max(.8,(en-st)/dur*100)}%"></b></div>
+ <div class="cap"><div><div class="small" style="opacity:.7">${esc(label)} · ${ts(st)}–${ts(en)} (${Math.max(1,Math.round((en-st)/60))} ${esc(t('min'))})</div><div style="font-weight:600">${e(clip.title)}</div></div>
+ <a class="btn sm" style="background:var(--mint);color:#0b0b0c;border-color:var(--mint)" href="${yt(d.video_id,st)}" target="_blank" rel="noopener">${esc(t('openyt'))} ${ts(st)}</a></div></div>`;
+}
+
+function viewStart(){
+ const p=pct(),totalClips=C.days.reduce((a,d)=>a+d.chapters.length,0),totalMin=Math.round(C.days.reduce((a,d)=>a+d.duration_s,0)/60),nt=allTasks().length;
+ const next=C.days.findIndex(d=>!dayDone(d));
+ app.innerHTML=`<section class="hero">
+ <div class="l"><h1>${esc(t('h1'))}</h1><p>${esc(t('lead'))}</p>
+  <div class="row"><a class="btn" href="#learn" data-go="${next<0?0:next}">${esc(p?t('cont'):t('startb'))}</a><a class="btn ghost" href="#questions">${esc(t('bankb'))}</a></div>
+  <div class="row small mut" style="gap:18px"><span><b style="color:var(--ink)">${C.days.length}</b> ${esc(t('lessons'))}</span><span><b style="color:var(--ink)">${totalClips}</b> ${esc(t('clipcount'))}</span><span><b style="color:var(--ink)">${nt}</b> ${esc(t('tasks').toLowerCase())}</span><span><b style="color:var(--ink)">${totalMin}</b> ${esc(t('min_total'))}</span></div>
+ </div>
+ <div class="r"><div class="row" style="align-items:baseline;gap:14px"><span class="big">${p}%</span><span style="font-weight:600">${esc(t('ofall'))}<br><span class="small">${tasksDone()} ${esc(t('of'))} ${nt} ${esc(t('tasksdone'))}</span></span></div>
+  <div class="path" role="list" aria-label="${esc(t('progress'))}">${C.days.map((d,i)=>{const h=40+i*14,f=dayProg(d)*100;return `<button role="listitem" data-go="${i}" aria-label="${esc(t('day'))} ${esc(d.day)}: ${e(d.title)}"><div class="bar" style="height:${h}px"><b style="height:${f}%"></b></div><span>${esc(d.day)}</span></button>`}).join('')}</div>
+  <div class="small" style="font-weight:500">${esc(t('progress'))}</div>
+ </div></section>
+ <section class="band"><div class="wrap"><div class="grid2" style="margin-top:0">${C.days.map((d,i)=>`<button class="card" data-go="${i}" style="text-align:left;cursor:pointer"><span class="d">${esc(t('day'))} ${esc(d.day)} · ${d.chapters.length} ${esc(t('clipcount'))} · ${d.tasks.length} ${esc(t('tasks').toLowerCase())}${dayDone(d)?` · <span class="pill">${esc(t('done'))}</span>`:''}</span><h3>${e(d.title)}</h3><span class="mut small">${e(d.goal)}</span></button>`).join('')}</div></div></section>`;
+}
+
+function viewLearn(){
+ const d=C.days[cur.d];
+ const clip=cur.kind==='t'?d.tasks[cur.c]:d.chapters[cur.c]||d.chapters[0];
+ const lbl=cur.kind==='t'?t('tasks'):t('clips');
+ const qd=S.quiz[d.day]||{};
+ app.innerHTML=`<section class="band"><div class="wrap lesson">
+ <nav class="days" aria-label="${esc(t('all'))}">${C.days.map((o,i)=>`<button data-go="${i}" aria-current="${i===cur.d}" class="${dayDone(o)?'done':''}"><span class="n">${esc(o.day)}</span><span class="lbl">${e(o.title)}</span></button>`).join('')}</nav>
+ <article>
+  <div class="row" style="justify-content:space-between;margin-bottom:14px"><span class="mut small" style="font-weight:600">${esc(t('day'))} ${esc(d.day)} ${esc(t('of'))} ${C.days.length}</span>
+   <label class="chk small"><input type="checkbox" id="dayok" ${dayDone(d)?'checked':''}> ${esc(t('markday'))}</label></div>
+  <h2>${e(d.title)}</h2>
+  <p class="mut" style="max-width:70ch">${e(d.summary)}</p>
+  ${player(d,clip,lbl)}
+  <div class="goal"><b>${esc(t('goal'))}:</b> ${e(d.goal)}</div>
+
+  <div class="sec"><h3>${esc(t('clips'))} <em>${d.chapters.length}</em></h3><div class="qlist">
+  ${d.chapters.map((c,i)=>`<button class="q" data-clip="${i}" aria-current="${cur.kind==='c'&&cur.c===i}"><span class="t">${ts(c.start)}</span><span><span class="qq">${e(c.question)}</span><ul>${(x(c.points)||[]).map(p=>`<li>${esc(p)}</li>`).join('')}</ul></span><span class="go mut small">${Math.max(1,Math.round((c.end-c.start)/60))} ${esc(t('min'))}</span></button>`).join('')}
+  </div></div>
+
+  <div class="sec"><h3>${esc(t('tasks'))} <em>${d.tasks.filter((_,i)=>S.tasks[tk(d,i)]).length}/${d.tasks.length}</em></h3>
+  ${d.tasks.map((k,i)=>taskCard(d,k,i)).join('')}</div>
+
+  ${d.quiz.length?`<div class="sec quiz"><h3>${esc(t('quiz'))} <em>${qd.score!=null?`${t('result')}: ${qd.score}/${d.quiz.length} ${t('score')}`:''}</em></h3>
+  ${d.quiz.map((q,i)=>{const a=qd.a?.[i];return `<div class="qi"><div style="font-weight:600">${i+1}. ${e(q.q)}</div><div class="opts">${(x(q.options)||[]).map((o,j)=>`<button data-q="${i}" data-o="${j}" class="${a!=null?(j===q.answer?'right':(j===a?'wrong':'')):''}" ${a!=null?'disabled':''}>${esc(o)}</button>`).join('')}</div>${a!=null?`<div class="exp">${e(q.explain)}</div>`:''}</div>`}).join('')}
+  ${qd.a?`<p><button class="btn ghost sm" id="retry">${esc(t('retry'))}</button></p>`:''}</div>`:''}
+
+  ${d.resources?.length?`<div class="sec"><h3>${esc(t('res'))}</h3><div class="res">${d.resources.map(r=>`<span><b>${esc(r.name)}</b>${x(r.note)?' – '+e(r.note):''}</span>`).join('')}</div></div>`:''}
+
+  <div class="row sec" style="justify-content:space-between">${cur.d>0?`<button class="btn ghost" data-go="${cur.d-1}">← ${esc(t('prev'))}</button>`:'<span></span>'}${cur.d<C.days.length-1?`<button class="btn" data-go="${cur.d+1}">${esc(t('next'))} →</button>`:''}</div>
+ </article></div></section>`;
+}
+
+function taskCard(d,k,i,showDay){
+ const ok=!!S.tasks[tk(d,i)];
+ return `<div class="task ${ok?'ok':''}">
+  ${showDay?`<span class="d mut small" style="font-weight:600">${esc(t('day'))} ${esc(d.day)} · ${e(d.title)}</span>`:''}
+  <div class="row" style="justify-content:space-between"><h3>${e(k.title)}</h3><span class="mut small">~${k.minutes|0} ${esc(t('min'))}</span></div>
+  <ol>${(x(k.steps)||[]).map(s=>`<li>${esc(String(s).replace(/^\d+[.)]\s*/,''))}</li>`).join('')}</ol>
+  <div class="deliv"><b>${esc(t('deliv'))}</b> ${e(k.deliverable)}</div>
+  <div class="row">
+   ${showDay?`<a class="btn sm" href="${yt(d.video_id,k.start)}" target="_blank" rel="noopener">${esc(t('watch'))} ${ts(k.start)}</a>`:`<button class="btn sm" data-task="${i}">${esc(t('watch'))} ${ts(k.start)}</button>`}
+   <button class="btn ghost sm" data-say="${esc(d.day)}|${i}">${esc(t('listen'))}</button>
+   <label class="chk"><input type="checkbox" data-tk="${esc(tk(d,i))}" ${ok?'checked':''}> ${esc(t('mark'))}</label>
+  </div></div>`;
+}
+
+function viewQuestions(){
+ app.innerHTML=`<section class="band" style="background:var(--field)"><div class="wrap"><h1>${esc(t('qbank'))}</h1><p style="max-width:60ch">${esc(t('qlead'))}</p><input id="qs" class="search" type="search" placeholder="${esc(t('ph'))}" autocomplete="off"></div></section>
+ <section class="band"><div class="wrap"><div id="qn" class="mut small"></div><div id="qr" class="grid2"></div></div></section>`;
+ const all=C.days.flatMap((d,di)=>d.chapters.map((c,ci)=>({d,di,c,ci})));
+ const inp=document.getElementById('qs');
+ const draw=()=>{const w=inp.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const r=all.filter(o=>{const h=[x(o.c.question),x(o.c.title),...(x(o.c.points)||[]),o.c.question?.en,o.c.title?.en].join(' ').toLowerCase();return w.every(q=>h.includes(q))});
+  document.getElementById('qn').textContent=`${r.length} ${t('found')}`;
+  document.getElementById('qr').innerHTML=r.map(o=>`<div class="card"><span class="d">${esc(t('day'))} ${esc(o.d.day)} · ${ts(o.c.start)}–${ts(o.c.end)}</span><h3>${e(o.c.question)}</h3><ul class="small mut" style="margin:0;padding-left:18px">${(x(o.c.points)||[]).slice(0,3).map(p=>`<li>${esc(p)}</li>`).join('')}</ul><div class="row" style="margin-top:auto"><button class="btn sm" data-jump="${o.di}|${o.ci}">${esc(t('watch'))}</button><a class="btn ghost sm" href="${yt(o.d.video_id,o.c.start)}" target="_blank" rel="noopener">YouTube ${ts(o.c.start)}</a></div></div>`).join('');
+ };
+ inp.addEventListener('input',draw);draw();
+}
+
+function viewTasks(){
+ const n=allTasks().length;
+ app.innerHTML=`<section class="band" style="background:var(--field)"><div class="wrap"><h1>${esc(t('tbank'))}</h1><p style="max-width:60ch">${esc(t('tlead'))}</p><div class="big" style="font-size:clamp(40px,6vw,72px)">${tasksDone()}<span style="font-size:.45em"> / ${n}</span></div></div></section>
+ <section class="band"><div class="wrap" style="max-width:860px">${C.days.map(d=>d.tasks.map((k,i)=>taskCard(d,k,i,true)).join('')).join('')}</div></section>`;
+}
+
+let view='start';
+function render(){
+ if(!C)return;
+ i18n();
+ const h=(location.hash||'#start').slice(1);
+ view=['start','learn','questions','tasks'].includes(h)?h:'start';
+ document.querySelectorAll('nav.tabs a').forEach(a=>{if(a.dataset.v===view)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ ({start:viewStart,learn:viewLearn,questions:viewQuestions,tasks:viewTasks})[view]();
+}
+
+function speak(d,i){
+ try{const s=window.speechSynthesis;if(!s)return;
+  if(s.speaking){s.cancel();return}
+  const k=d.tasks[i];const txt=[x(k.title),...(x(k.steps)||[]),t('deliv')+' '+x(k.deliverable)].join('. ');
+  const u=new SpeechSynthesisUtterance(txt);u.lang=L==='lt'?'lt-LT':'en-US';
+  const v=s.getVoices().find(v=>v.lang.toLowerCase().startsWith(L));if(v)u.voice=v;u.rate=.95;s.speak(u);
+ }catch(err){}
+}
+
+document.addEventListener('click',ev=>{
+ const b=ev.target.closest('[data-go],[data-clip],[data-task],[data-jump],[data-q],[data-say],#retry,#lt,#en');if(!b)return;
+ if(b.id==='lt'||b.id==='en'){L=b.id;try{localStorage.setItem('lh-lang',L)}catch(e){}render();return}
+ if(b.dataset.go!=null){ev.preventDefault();cur={d:+b.dataset.go,c:0,kind:'c'};if(location.hash!=='#learn')location.hash='learn';else render();scrollTo(0,0);return}
+ if(b.dataset.clip!=null){cur.c=+b.dataset.clip;cur.kind='c';render();document.querySelector('.player')?.scrollIntoView({block:'start'});return}
+ if(b.dataset.task!=null){cur.c=+b.dataset.task;cur.kind='t';render();document.querySelector('.player')?.scrollIntoView({block:'start'});return}
+ if(b.dataset.jump!=null){const [di,ci]=b.dataset.jump.split('|').map(Number);cur={d:di,c:ci,kind:'c'};location.hash='learn';return}
+ if(b.dataset.say!=null){const [day,i]=b.dataset.say.split('|');speak(C.days.find(d=>d.day===day),+i);return}
+ if(b.dataset.q!=null){const d=C.days[cur.d],qd=S.quiz[d.day]||(S.quiz[d.day]={a:{}});qd.a=qd.a||{};qd.a[b.dataset.q]=+b.dataset.o;
+  if(Object.keys(qd.a).length===d.quiz.length)qd.score=d.quiz.filter((q,i)=>qd.a[i]===q.answer).length;save();const y=scrollY;render();scrollTo(0,y);return}
+ if(b.id==='retry'){delete S.quiz[C.days[cur.d].day];save();const y=scrollY;render();scrollTo(0,y)}
+});
+document.addEventListener('change',ev=>{
+ const c=ev.target;
+ if(c.dataset.tk){S.tasks[c.dataset.tk]=c.checked;save();const y=scrollY;render();scrollTo(0,y)}
+ if(c.id==='dayok'){S.days[C.days[cur.d].day]=c.checked;save();const y=scrollY;render();scrollTo(0,y)}
+});
+addEventListener('hashchange',()=>{render();scrollTo(0,0)});
+
+fetch('../course.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{C=j;render()}).catch(err=>{app.innerHTML='<div class="loading">Nepavyko įkelti kurso duomenų.</div>'});
+}
+</script>
+</body>
+</html>
