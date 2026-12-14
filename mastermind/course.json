@@ -1,0 +1,2636 @@
+{
+ "langs": [
+  "lt",
+  "en"
+ ],
+ "days": [
+  {
+   "title": {
+    "lt": "Startas: kaip tai veikia, tavo „kodėl“ ir tavo sąrašas",
+    "en": "Start: how this works, your why and your list"
+   },
+   "goal": {
+    "lt": "Suprask 10 dienų sistemą, rask tikrąją savo priežastį, nuspręsk, kiek laiko skirsi kasdien, ir paruošk pirmus 50 vardų bei savo istoriją.",
+    "en": "Understand the 10-day system, find your real reason, decide your daily time and prepare your first 50 names and your story."
+   },
+   "steps": [
+    {
+     "id": "d1s1",
+     "title": {
+      "lt": "Kaip veikia šis mastermind",
+      "en": "How this mastermind works"
+     },
+     "video": {},
+     "slides": {
+      "lt": [
+       "1 tikslas: išmokti daryti verslą pačiam",
+       "2 tikslas: išmokyti kitus daryti tą patį (dubliavimas)",
+       "Paprastai: testas, aliejus, rezultatas",
+       "Tegul paaiškina trečiųjų šalių įrankiai: video, renginiai, tavo sponsorius",
+       "Kasdien 4 skaičiai — Kontaktai · Kvietimai · Prezentacijos · Follow-up"
+      ],
+      "en": [
+       "Goal 1: learn to do the business yourself",
+       "Goal 2: teach others to do the same (duplication)",
+       "Keep it simple: test, oil, result",
+       "Let third-party tools explain: videos, events, your sponsor",
+       "Every day: 4 numbers — Contacts · Invitations · Presentations · Follow-ups"
+      ]
+     },
+     "script": {
+      "lt": "Labas ir sveikas atvykęs į UK Balance Mastermind. Ateinančias dešimt dienų mes žingsnis po žingsnio statysim tavo verslą, ir aš būsiu su tavim kiekvienoje pamokoje.\n\nŠis mastermind turi du tikslus. Pirmas – kad tu išmoktum daryti verslą pats. Ne žiūrėti, ne skaityti apie jį, o iš tikrųjų daryti keturis veiksmus, kurie kuria pajamas: kontaktuoti žmones, kviesti, daryti prezentacijas ir daryti follow-up. Antras tikslas – kad galėtum to paties išmokyti kitus. Tai vadinasi dubliavimas, ir būtent iš čia ateina tikroji laisvė.\n\nŠtai kas svarbu: žmonės, kurie prisijungs prie tavo komandos, kartos tave. Jei tu mokaisi, jie mokosi. Jei tu nuoseklus, jie bus nuoseklūs. Todėl šioje programoje tu turi būti tas, kuris mokosi daugiausia. Skaityk kasdien, nors dvidešimt ar trisdešimt minučių. Puiki pradžia – trumpa Zinzino įkūrėjo Ørjan Sæle kalba apie lyderystę ir viena iš trijų knygų: The Slight Edge, Go for No arba Atomic Habits.\n\nAntras dalykas: daryk paprastai. Jei tam, kad paaiškintum, ką darom, reikia mokslinio laipsnio, niekas negalės tavęs pakartoti. Mūsų koncepcija telpa į vieną minutę: pasidarai testą, geri aliejų, pasidarai testą dar kartą ir pamatai savo rezultatą. Viskas. O kai kažką reikia paaiškinti plačiau, tau nereikia to daryti vienam. Naudok trečiųjų šalių įrankius: trumpą video, online renginį, savo sponsorių ar specialistą. Jei visada viską aiškini tik tu, dubliavimas neveikia.\n\nKaip veikia šis kursas? Kiekvieną dieną yra trys trumpi video, kaip šitas. Po kiekvieno video – kelios užduotys. Pažiūrėti į priekį gali bet kada, bet rezultatai ateina iš užduočių, padarytų tą pačią dieną.\n\nIr nuo šiandien kasdien skaičiuojam keturis skaičius. K – kontaktai, naujas asmeninis pokalbis žinute, skambučiu ar gyvai. Like ar komentaras nesiskaito. Kv – kvietimai, pagalbos pasiūlymas su konkrečiu laiku. P – prezentacijos, tavo istorija ar video suderintu laiku. F – follow-up, kiekvienas kartas, kai grįžti pas žmogų. Skaičiuoji tai, ką padarei, o ne tai, ką žmonės atsakė. Dešimt žinučių ir dešimt „ne“? Tu laimėjai. Visur nuliai? Parašai nulius. Niekas tavęs nebars. Blogiausias skaičius – tas, kurio nėra.\n\nSeptynios paprastos taisyklės, ir šiandien tu sakai „sutinku“. Video žiūri prie stalo, ne mašinoje. Užsirašai tai, kas svarbu. Užduotis darai tą pačią dieną, o jei nepadarai – sąžiningai tai pasakai. Per skambučius su sponsoriumi tavo kamera įjungta. Jei užstrigai pokalbyje, siunti ekrano nuotrauką į savo grupę. Produkto mokslo ir marketingo plano pats neaiškini – tam yra oficialūs video ir tavo sponsorius. O apie sveikatą ir pinigus sakai tik tai, ką išmoksti šiame kurse.\n\nPer dešimt dienų aptarsim tavo „kodėl“ ir tavo kontaktus, kaip pradėti pokalbius, keturias kasdienes penkiolikos minučių veiklas, paprastas prezentacijas, follow-up ir kaip mokyti savo naujus partnerius.\n\nPrieš kitą video padaryk pirmas užduotis: prisijunk prie savo komandos grupės, sutik su septyniomis taisyklėmis ir pažiūrėk kompanijos prezentaciją nuo pradžios iki galo. Iki kito žingsnio.",
+      "en": "Hi, and welcome to the UK Balance Mastermind. For the next ten days we are going to build your business step by step, and I'll be with you in every lesson.\n\nThis mastermind has two goals. The first is that you learn to do the business yourself. Not watch it, not read about it, but actually do the four activities that create income: contacting people, inviting them, presenting, and following up. The second goal is that you can teach the same to others. That's called duplication, and it's where real freedom comes from.\n\nHere's something important: the people who join your team will mirror you. If you learn, they learn. If you're consistent, they will be consistent. So in this programme you need to be the one who learns the most. Read every day, even twenty or thirty minutes. A great start is the short leadership talk by Zinzino co-founder Ørjan Sæle, and one of three books: The Slight Edge, Go for No, or Atomic Habits.\n\nSecond thing: keep it simple. If you need a science degree to explain what we do, nobody can copy you. Our concept fits into one minute: you test, you take the oil, you test again and see your result. That's it. And whenever something needs more explanation, you don't have to do it alone. Use third-party tools: a short video, an online event, your sponsor, or a professional. If you are always the one explaining everything, duplication isn't working.\n\nHow does this course work? Every day has three short videos like this one. After each video there are a few tasks. You can look ahead any time, but the results come from doing the tasks, the same day.\n\nAnd from today we count four numbers every day. C: contacts, a new personal conversation by message, call or in person. A like or a comment doesn't count. I: invitations, an offer of help with a concrete time. P: presentations, your story or a video with an agreed time. F: follow-ups, every time you go back to someone. You count what you did, not what people answered. Ten messages and ten no's? You won. All zeros? You post the zeros. Nobody will scold you. The worst number is the one that's missing.\n\nSeven simple rules, and today you say 'I agree'. You watch the videos at a table, not in the car. You write down what matters. You do the tasks the same day, and if you don't, you say so honestly. On calls with your sponsor, your camera is on. If you're stuck in a conversation, send a screenshot to your group. You don't explain the product science or the compensation plan yourself; that's what the official videos and your sponsor are for. And about health and money you only say what you learn in this course.\n\nOver ten days we'll cover your why and your contacts, how to start conversations, the four daily fifteen-minute activities, presenting simply, follow-up, and how to teach your new partners.\n\nBefore the next video, do your first tasks: join your team's group, agree to the seven rules, and watch the company presentation from start to finish. See you in the next step."
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Prisijunk prie grupės ir sutik su 7 taisyklėmis",
+        "en": "Join your group and agree to the 7 rules"
+       },
+       "minutes": 10,
+       "steps": {
+        "lt": [
+         "Prisijunk prie savo sponsoriaus ar komandos pokalbių grupės (WhatsApp, Messenger – ką naudoja tavo komanda)",
+         "Taisyklės: video prie stalo · užrašai · užduotys tą pačią dieną · kamera įjungta · užstrigai? ekrano nuotrauka į grupę · jokio mokslo ar marketingo plano iš galvos · apie sveikatą ir pinigus – tik kaip mokoma čia",
+         "Parašyk grupėje „Sutinku“"
+        ],
+        "en": [
+         "Join your sponsor's or team's chat group (WhatsApp, Messenger — whatever your team uses)",
+         "Rules: videos at a table · notes · tasks the same day · camera on · stuck? screenshot to the group · no science or comp plan from your head · health and money only as taught here",
+         "Write 'I agree' in the group"
+        ]
+       },
+       "deliverable": {
+        "lt": "Tu esi komandos grupėje ir sutikai su 7 taisyklėmis.",
+        "en": "You're in your team's group and you've agreed to the 7 rules."
+       }
+      },
+      {
+       "title": {
+        "lt": "Pažiūrėk kompanijos prezentaciją",
+        "en": "Watch the company presentation"
+       },
+       "minutes": 30,
+       "steps": {
+        "lt": [
+         "Atsidaryk verslo prezentaciją Zinzino Play (nuoroda žemiau)",
+         "Pažiūrėk iki galo",
+         "Užsirašyk viską, ko nesupratai"
+        ],
+        "en": [
+         "Open the Business Presentation on Zinzino Play (link below)",
+         "Watch it to the end",
+         "Write down anything you didn't understand"
+        ]
+       },
+       "deliverable": {
+        "lt": "Prezentacija pažiūrėta ir užrašytas bent vienas klausimas.",
+        "en": "Presentation watched and at least one question written down."
+       }
+      },
+      {
+       "title": {
+        "lt": "Išsirink pirmą knygą ir kalbą",
+        "en": "Pick your first book and talk"
+       },
+       "minutes": 10,
+       "steps": {
+        "lt": [
+         "Pažiūrėk Leadership philosophy with Ørjan Sæle (nuoroda žemiau)",
+         "Išsirink vieną knygą: The Slight Edge (Jeff Olson), Go for No (Andrea Waltz & Richard Fenton) arba Atomic Habits (James Clear)",
+         "Nuspręsk, kada skaitysi kasdien, nors 20 minučių"
+        ],
+        "en": [
+         "Watch Leadership philosophy with Ørjan Sæle (link below)",
+         "Choose one book: The Slight Edge (Jeff Olson), Go for No (Andrea Waltz & Richard Fenton) or Atomic Habits (James Clear)",
+         "Decide when you will read daily, even 20 minutes"
+        ]
+       },
+       "deliverable": {
+        "lt": "Knyga išsirinkta, o kasdienis skaitymo laikas – tavo kalendoriuje.",
+        "en": "Book chosen and a daily reading time in your calendar."
+       }
+      }
+     ],
+     "links": [
+      {
+       "zp": 271,
+       "title": {
+        "lt": "Verslo prezentacija",
+        "en": "Business Presentation"
+       },
+       "min": 31
+      },
+      {
+       "zp": 86,
+       "title": {
+        "lt": "Balance koncepcija",
+        "en": "Balance Concept explained"
+       },
+       "min": 5,
+       "mp4": {
+        "lt": "https://cdn.zinzino.com/zinzino-play-videos/product/balance-concept/balance-concept-lt-lt.mp4"
+       }
+      },
+      {
+       "zp": 463,
+       "title": {
+        "lt": "Lyderystės filosofija su Ørjan Sæle",
+        "en": "Leadership philosophy with Ørjan Sæle"
+       },
+       "min": 7
+      }
+     ]
+    },
+    {
+     "id": "d1s2",
+     "title": {
+      "lt": "Tavo „kodėl“ ir tavo kasdienis laikas",
+      "en": "Your why and your daily time"
+     },
+     "video": {},
+     "slides": {
+      "lt": [
+       "„7 kodėl“: septynis kartus paklausk „kodėl man tai svarbu?“",
+       "7-as atsakymas = tavo „raudonas mygtukas“",
+       "Žmonės meta, kai nežino savo „kodėl“",
+       "Nuspręsk realų kasdienį laiką",
+       "15 minučių ≈ 30 trumpų žinučių ≈ 600 kontaktų per mėnesį"
+      ],
+      "en": [
+       "The 7 whys: ask 'why is this important to me?' seven times",
+       "The 7th answer = your red button",
+       "People quit when they don't know their why",
+       "Decide a realistic daily time",
+       "15 minutes ≈ 30 short messages ≈ 600 contacts a month"
+      ]
+     },
+     "script": {
+      "lt": "Šiame video rasim priežastį, dėl kurios tęsi, kai bus sunku. Nes kažkuriuo metu bus sunku, ir tai normalu.\n\nKiekvienas, kuris kuria verslą, pereina keturis etapus: entuziazmas, abejonės, sprendimas ir tikslai. Dauguma žmonių nuo entuziazmo nueina į abejones ir tada meta. Vienintelis dalykas, kuris praneša tave per abejones, – aiškus „kodėl“.\n\nTai štai pratimas. Jis vadinasi „7 kodėl“. Pasiimk lapą popieriaus ir parašyk vieną sakinį: kodėl aš noriu daryti šį verslą? Tada paklausk savęs: kodėl man tai svarbu? Užrašyk atsakymą. Tada užduok tą patį klausimą apie tą atsakymą. Ir vėl. Iš viso septynis kartus. Pirmi atsakymai dažniausiai paviršutiniški: papildomi pinigai, atostogos. Per penktą, šeštą, septintą „kodėl“ prieini prie kažko tikro. Tavo šeima. Tavo laisvė. Įrodyti kažką sau.\n\nSeptintą atsakymą paversk vienu trumpu sakiniu. Tai tavo „raudonas mygtukas“. Kai motyvacija nukrenta, o ji nukris, tu paspaudi tą mygtuką: perskaitai sakinį ir žengi dar vieną žingsnį. Jei sunku tai padaryti vienam, paprašyk savo partnerio ar sponsoriaus, kad paklaustų tavęs „7 kodėl“ garsiai.\n\nAntras sprendimas: kiek laiko kasdien skirsi šiam verslui? Būk realistas. Penkiolika minučių, valanda, trys valandos. Tai daug pasako apie tai, kiek tau tai svarbu. Ir nenuvertink penkiolikos minučių. Per penkiolika susikaupusių minučių gali išsiųsti apie trisdešimt trumpų žinučių. Tai šimtas penkiasdešimt per savaitę ir apie šešis šimtus per mėnesį. Maži kasdieniai veiksmai susideda, o tokį ritmą gali pakartoti bet kas tavo komandoje.\n\nTavo užduotys dabar: padaryk „7 kodėl“ ir užrašyk savo „raudono mygtuko“ sakinį. Tada užrašyk, kiek laiko kasdien skirsi, ir pasidalink tuo su sponsoriumi. Iki kito video.",
+      "en": "In this video we'll find the reason you'll keep going when it gets hard. Because it will get hard at some point, and that's normal.\n\nEveryone who builds a business goes through four stages: enthusiasm, doubt, decision and goals. Most people go from enthusiasm to doubt and then quit. The only thing that carries you through doubt is a clear why.\n\nSo here's the exercise. It's called the seven whys. Take a piece of paper and write one sentence: why do I want to do this business? Then ask yourself: why is this important to me? Write the answer. Then ask the same question about that answer. And again. Seven times in total. The first answers are usually on the surface: extra money, a holiday. By the fifth, sixth, seventh why, you get to something real. Your family. Your freedom. Proving something to yourself.\n\nTurn that seventh answer into one short sentence. That's your red button. When motivation drops, and it will, you press that button: you read the sentence and you take one more step. If it's hard to do alone, ask your partner or your sponsor to ask you the seven whys out loud.\n\nSecond decision: how much time will you give this business every day? Be realistic. Fifteen minutes, one hour, three hours. It says a lot about how important this is to you. And don't underestimate fifteen minutes. In fifteen focused minutes you can send around thirty short messages. That's a hundred and fifty a week and around six hundred a month. Small daily actions add up, and that rhythm is something anyone in your team can copy.\n\nYour tasks now: do the seven whys and write your red button sentence. Then write your daily time commitment and share it with your sponsor. See you in the next video."
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Rask savo „kodėl“ („7 kodėl“)",
+        "en": "Find your why (7 whys)"
+       },
+       "minutes": 30,
+       "steps": {
+        "lt": [
+         "Parašyk vieną sakinį: kodėl darau šį verslą",
+         "Paklausk „kodėl man tai svarbu?“ ir atsakyk – 7 kartus",
+         "7-ą atsakymą paversk vienu „raudono mygtuko“ sakiniu"
+        ],
+        "en": [
+         "Write one sentence: why I do this business",
+         "Ask 'why is this important to me?' and answer it, 7 times",
+         "Turn the 7th answer into one 'red button' sentence"
+        ]
+       },
+       "deliverable": {
+        "lt": "Tavo tikslo sakinys, 7 atsakymai ir vienas „raudono mygtuko“ sakinys.",
+        "en": "Your purpose sentence, 7 answers and one red-button sentence."
+       }
+      },
+      {
+       "title": {
+        "lt": "Nuspręsk savo kasdienį laiką",
+        "en": "Decide your daily time"
+       },
+       "minutes": 5,
+       "steps": {
+        "lt": [
+         "Pažiūrėk į įprastą savo dieną",
+         "Pasirink realų laiką (pradžiai bent 3–4 × 15 min.)",
+         "Susidėk blokus į kalendorių dienos metu, su priminimu: Kontaktai, Kvietimai, Istorija, Follow-up",
+         "Nusiųsk savo kalendoriaus nuotrauką sponsoriui"
+        ],
+        "en": [
+         "Look at a normal day",
+         "Choose a realistic time (start with at least 3–4 × 15 min)",
+         "Put the blocks in your calendar in the daytime, with an alert: Contacts, Invitations, Story, Follow-up",
+         "Send a photo of your calendar to your sponsor"
+        ]
+       },
+       "deliverable": {
+        "lt": "Kasdieniai blokai tavo kalendoriuje, pasidalinta su sponsoriumi.",
+        "en": "Daily blocks in your calendar, shared with your sponsor."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d1s3",
+     "title": {
+      "lt": "Tavo 50 vardų sąrašas ir tavo istorija",
+      "en": "Your list of 50 and your story"
+     },
+     "video": {},
+     "slides": {
+      "lt": [
+       "Užrašyk 50 vardų – dar nekontaktuok",
+       "Išbraukei vieną vardą – pridėk naują",
+       "Padalink valandą: 4 × 15 min.",
+       "Tavo istorija: kas buvo prieš, kaip radai, kodėl likai, kas pasikeitė",
+       "Nusifilmuok telefonu per 1–3 bandymus"
+      ],
+      "en": [
+       "Write 50 names — don't contact them yet",
+       "Remove one name, add a new one",
+       "Split your hour: 4 × 15 min",
+       "Your story: before, how you found it, why you stayed, what changed",
+       "Record it on your phone in 1–3 takes"
+      ]
+     },
+     "script": {
+      "lt": "Šiandien dar du dalykai: tavo sąrašas ir tavo istorija.\n\nPirma – sąrašas. Atsidaryk užrašus ar lentelę ir užrašyk penkiasdešimt vardų. Šeima, draugai, kolegos, žmonės iš sporto klubo, iš mokyklos, iš socialinių tinklų. Nevertink jų ir dar nieko nekontaktuok. Su šiuo sąrašu dirbsim ateinančiomis dienomis. Ir viena taisyklė ateičiai: kiekvieną kartą, kai išbrauki vardą iš sąrašo, pridedi naują. Tavo sąrašas niekada nesibaigia.\n\nKai pradėsi dirbti, padalink savo verslo laiką į keturias lygias dalis. Jei turi valandą: penkiolika minučių naujiems kontaktams, penkiolika kvietimams, penkiolika prezentacijoms ar susitikimams, penkiolika follow-up. Būtent per follow-up dauguma žmonių ir suklumpa. Nėra follow-up – nėra verslo.\n\nDabar tavo istorija. Šiame versle žmonės neprisimena mokslo. Jie prisimena istoriją. Todėl tu turi mokėti papasakoti savąją. Atsakyk į keturis klausimus. Pirmas: ką aš dariau anksčiau arba ką darau dabar? Antras: kaip susipažinau su Zinzino? Trečias: kodėl likau? Ir ketvirtas: kaip tai pakeitė mano gyvenimą arba kaip pakeis?\n\nPasiimk telefoną, įsijunk kamerą ir atsakyk į tuos keturis klausimus. Nuo vieno iki trijų bandymų, ir viskas. Nesiek tobulumo. Tikra, šiek tiek netobula istorija visada geresnė už nugludintą scenarijų. Vėliau pasidarysi trisdešimties sekundžių versiją, dviejų minučių versiją ir ilgesnę – susitikimams.\n\nTavo užduotys: užrašyk savo 50 vardų sąrašą, nusifilmuok savo istoriją ir nusiųsk ją sponsoriui. Kai baigsi, pirma diena įveikta. Šaunuolis. Rytoj kalbėsim apie kontaktus.",
+      "en": "Two more things today: your list and your story.\n\nFirst the list. Open your notes or a spreadsheet and write fifty names. Family, friends, colleagues, people from the gym, from school, from social media. Don't judge them and don't contact anyone yet. We'll work with this list in the coming days. And one rule for the future: every time you take a name off the list, you add a new one. Your list never runs out.\n\nWhen you start working, split your business time into four equal parts. If you have an hour: fifteen minutes for new contacts, fifteen for invitations, fifteen for presentations or meetings, fifteen for follow-up. Follow-up is where most people fail. No follow-up, no business.\n\nNow your story. In this business, people don't remember the science. They remember a story. So you need to be able to tell yours. Answer four questions. One: what did I do before, or what do I do now? Two: how was I introduced to Zinzino? Three: why did I stay? And four: how has it changed my life, or how will it change it?\n\nTake your phone, turn on the camera, and answer those four questions. One to three takes, that's it. Don't aim for perfection. A real, slightly imperfect story beats a polished script every time. Later you'll make a thirty-second version, a two-minute version, and a longer one for meetings.\n\nYour tasks: write your list of fifty, record your story and send it to your sponsor. When you're done, you've finished day one. Well done. Tomorrow we talk about contacts."
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Užrašyk 50 vardų sąrašą",
+        "en": "Write a 50-name list"
+       },
+       "minutes": 60,
+       "steps": {
+        "lt": [
+         "Atsidaryk užrašus ar lentelę",
+         "Surašyk 50 žmonių, su kuriais galėtum pasikalbėti",
+         "Įtrauk šeimą, draugus, pažįstamus, socialinius tinklus"
+        ],
+        "en": [
+         "Open notes or a spreadsheet",
+         "List 50 people you could talk to",
+         "Include family, friends, acquaintances, social media"
+        ]
+       },
+       "deliverable": {
+        "lt": "Sąrašas su 50 vardų.",
+        "en": "A list with 50 names."
+       }
+      },
+      {
+       "title": {
+        "lt": "Nusifilmuok savo istoriją",
+        "en": "Record your story"
+       },
+       "minutes": 20,
+       "steps": {
+        "lt": [
+         "Atsakyk į 4 klausimus prieš kamerą",
+         "Nufilmuok per 1–3 bandymus",
+         "Nusiųsk video savo sponsoriui"
+        ],
+        "en": [
+         "Answer the 4 questions on camera",
+         "Record in 1–3 takes",
+         "Send the video to your sponsor"
+        ]
+       },
+       "deliverable": {
+        "lt": "Istorijos video nusiųstas sponsoriui.",
+        "en": "A story video sent to your sponsor."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "lt": "Kontaktai: neribotas sąrašas ir žmonių poreikiai",
+    "en": "Contacts: an unlimited list and people's needs"
+   },
+   "goal": {
+    "lt": "Sąžiningai įvertink savo darbą, pamatyk, kad kontaktų yra neribotai, suskirstyk juos į keturias grupes ir išmok girdėti šešis poreikius.",
+    "en": "Review your work honestly, see that contacts are unlimited, sort them into four groups and learn to listen for the six needs."
+   },
+   "steps": [
+    {
+     "id": "d2s1",
+     "title": {
+      "lt": "Užduočių peržiūra ir keturi etapai",
+      "en": "Review your tasks and the four stages"
+     },
+     "video": {},
+     "slides": {
+      "lt": [
+       "Ar padariau?",
+       "Kaip dėl to jaučiuosi?",
+       "Ką galėjau padaryti geriau?",
+       "Keturi etapai: entuziazmas → abejonės → sprendimas → tikslai",
+       "Abejonės – normalu. Spausk savo „raudoną mygtuką“"
+      ],
+      "en": [
+       "Did I do it?",
+       "How do I feel about it?",
+       "What could I have done better?",
+       "Four stages: enthusiasm → doubt → decision → goals",
+       "Doubt is normal — press your red button"
+      ]
+     },
+     "script": {
+      "lt": "Sveikas atvykęs į antrą dieną. Pradėkim taip, kaip pradėsim kiekvieną dieną: nuo sąžiningos peržiūros.\n\nKiekvienai vakarykštei užduočiai atsakyk į tris klausimus. Ar padariau – taip ar ne? Kaip dėl to jaučiuosi? Ir ką galėjau padaryti geriau? Viskas. Jokių pasiteisinimų, jokios dramos. Šis mažas įprotis labai greitai parodo, koks tavo santykis su savo verslu. Jei vis randi priežasčių nedaryti užduočių, tai irgi informacija.\n\nDabar pakalbėkim apie tai, ką pereina kiekvienas žmogus. Šiame versle yra keturi etapai. Entuziazmas: viskas įdomu. Tada abejonės: kažkas pasako „ne“, draugas pasijuokia, rezultatų dar nematai. Tada sprendimas: nusprendi, kad vis tiek tai darysi. Ir galiausiai tikslai: išsikeli aiškius tikslus ir eini link jų.\n\nDauguma žmonių sukasi tarp entuziazmo ir abejonių, o tada meta. Skirtumas tarp tų, kurie meta, ir tų, kurie kažką pastato, – ne talentas. Jie abejonių etape prisimena, kodėl pradėjo. Todėl vakarykštis „raudono mygtuko“ sakinys toks svarbus. Padėk jį ten, kur matysi kasdien: telefono ekrane, ant veidrodžio, ant šaldytuvo.\n\nIr žodis apie istorijas. Kai pasakoju žmonėms, kaip atėjau į šį verslą, aš neparduodu jiems produkto. Pasakoju, koks buvo mano gyvenimas, kaip kažkas buvo kantrus su manim ir kas pasikeitė. Labai dažnai žmogus, kuris kažką pakvietė, draugiškai darė follow-up mėnesius, kartais metus. Laimi kantrybė ir santykis. Turėk tai omeny rytojui.\n\nTavo užduotys: atsakyk į tris peržiūros klausimus kiekvienai pirmos dienos užduočiai ir pabaik tai, ko dar nepadarei. Tada padėk savo „raudono mygtuko“ sakinį ten, kur jį matysi.",
+      "en": "Welcome to day two. Let's start the way we'll start every day: with an honest review.\n\nFor each task from yesterday, answer three questions. Did I do it, yes or no? How do I feel about it? And what could I have done better? That's it. No excuses, no drama. This little habit shows you very quickly how you relate to your business. If you keep finding reasons not to do the tasks, that's information too.\n\nNow let's talk about something every single person goes through. There are four stages in this business. Enthusiasm: everything is exciting. Then doubt: someone says no, a friend laughs, you see no results yet. Then decision: you decide you're doing this anyway. And finally goals: you set clear goals and go for them.\n\nMost people loop between enthusiasm and doubt, and then quit. The difference between those who quit and those who build something is not talent. It's that in the doubt phase they remember why they started. That's why yesterday's red button sentence matters so much. Put it somewhere you see it every day: your phone screen, your mirror, your fridge.\n\nAnd a word on stories. When I tell people how I came into this business, I don't sell them a product. I tell them what my life was like, how someone was patient with me, and what changed. Very often the person who introduced someone followed up for months, sometimes years, in a friendly way. Patience and relationship win. Keep that in mind for tomorrow.\n\nYour tasks: answer the three review questions for each day-one task, and finish anything you haven't done yet. Then put your red button sentence where you'll see it."
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Peržiūrėk 1 dieną trimis klausimais",
+        "en": "Review day 1 with three questions"
+       },
+       "minutes": 10,
+       "steps": {
+        "lt": [
+         "Kiekvienai užduočiai: ar padariau?",
+         "Kaip dėl to jaučiuosi?",
+         "Ką galėjau padaryti geriau?"
+        ],
+        "en": [
+         "For each task: did I do it?",
+         "How do I feel about it?",
+         "What could I have done better?"
+        ]
+       },
+       "deliverable": {
+        "lt": "Trys atsakymai kiekvienai 1 dienos užduočiai.",
+        "en": "Three answers for each day-1 task."
+       }
+      },
+      {
+       "title": {
+        "lt": "Padaryk savo „raudoną mygtuką“ matomą",
+        "en": "Make your red button visible"
+       },
+       "minutes": 10,
+       "steps": {
+        "lt": [
+         "Užrašyk savo „raudono mygtuko“ sakinį",
+         "Padėk jį telefono ekrane, ant veidrodžio ar šaldytuvo"
+        ],
+        "en": [
+         "Write your red-button sentence",
+         "Put it on your phone screen, mirror or fridge"
+        ]
+       },
+       "deliverable": {
+        "lt": "Tavo sakinys yra ten, kur jį matai kasdien.",
+        "en": "Your sentence is somewhere you see it daily."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d2s2",
+     "title": {
+      "lt": "Neriboti kontaktai ir keturios grupės",
+      "en": "Unlimited contacts and the four groups"
+     },
+     "video": {},
+     "slides": {
+      "lt": [
+       "„Neturiu kontaktų“ – tai įsitikinimas, ne faktas",
+       "Interesų grupėse – tūkstančiai žmonių",
+       "Labai karšti: šeima · Karšti: draugai",
+       "Šalti: pažįstami, su kuriais nekalbėjai metų metus · Labai šalti: nepažįstami",
+       "Neatsako? Nusiųsk paveikslėlį „Kantriai laukiu tavo atsakymo“"
+      ],
+      "en": [
+       "'I have no contacts' is a belief, not a fact",
+       "Interest groups hold thousands of people",
+       "Very warm: family · Warm: friends",
+       "Cold: known but not spoken to for years · Very cold: strangers",
+       "No reply? Send 'I'm patiently waiting for your reply' picture"
+      ]
+     },
+     "script": {
+      "lt": "Daug žmonių man sako: aš intravertas, pažįstu nedaug žmonių. Štai gera žinia. Kai kurie sėkmingiausi žmonės šioje profesijoje – intravertai, kurie pradėjo visai be kontaktų. „Neturiu kontaktų“ – tai istorija, kurią pats sau pasakoji. Pasaulyje žmonių yra neribotai.\n\nPagalvok apie socialinius tinklus. Vien sveikatos ir gyvenimo būdo grupėse yra tūkstančiai narių. Kiekvienas žmogus, kuris tave seka, palaikino tavo įrašą ar atsiuntė draugystės kvietimą, – tai kontaktas. Padėkok jam ir tiesiog paklausk, kaip jis tave rado. Tai pokalbio pradžia.\n\nDabar suskirstykim tavo sąrašą į keturias grupes, nes kiekvienai grupei reikia kitokios pirmos žinutės. Labai karšti: tavo šeima. Karšti: tavo draugai. Šalti: žmonės, kuriuos pažįsti, bet su kuriais nekalbėjai metų metus. Ir labai šalti: nepažįstami arba žmonės, kuriuos tik seki internete.\n\nPereik per savo penkiasdešimt vardų ir prie kiekvieno pažymėk: labai karštas, karštas, šaltas ar labai šaltas. Klubus, klinikas ar įmones sąraše pažymėk atskirai. Su jais dirbsim vėliau.\n\nDar vienas praktinis triukas. Kai kažkas neatsako, nesivaikyk jo ilgomis žinutėmis. Nusiųsk paprastą, draugišką paveikslėlį su užrašu, pavyzdžiui, „Kantriai laukiu tavo atsakymo“. Tai lengva, žmonės nusišypso, ir atsakymų gerokai padaugėja.\n\nIr prisimink knygą Go for No. Kiekvienas „ne“ tave kažko išmoko. Jei negirdi jokių „ne“, tiesiog kalbiesi su per mažai žmonių.\n\nTavo užduotys: papildyk sąrašą iki penkiasdešimties, jei dar nepapildei, ir prie kiekvieno vardo pažymėk vieną iš keturių grupių. Tada pasidaryk arba išsisaugok savo „kantriai laukiu“ paveikslėlį.",
+      "en": "Many people tell me: I'm an introvert, I don't know many people. Here's the good news. Some of the most successful people in this profession are introverts who started with no contacts at all. 'I have no contacts' is a story you are telling yourself. There is an unlimited supply of people in the world.\n\nThink about social media. Health and lifestyle groups alone have thousands of members. Every person who follows you, likes your post or sends a friend request is a contact. Thank them and simply ask how they found you. That's the beginning of a conversation.\n\nNow let's organise your list into four groups, because each group needs a different first message. Very warm: your family. Warm: your friends. Cold: people you know but haven't spoken to for years. And very cold: strangers, or people you only follow online.\n\nGo through your fifty names and mark each one: very warm, warm, cold or very cold. Clubs, clinics or companies on your list, mark separately. We'll handle those later.\n\nOne more practical trick. When someone doesn't reply, don't chase them with long messages. Send a simple, friendly picture that says something like 'I'm patiently waiting for your reply.' It's light, it makes people smile, and the reply rate jumps.\n\nAnd remember the book Go for No. Every no teaches you something. If you're not hearing any no's, you're simply not talking to enough people.\n\nYour tasks: bring your list to fifty if it isn't there yet and mark every name with one of the four groups. Then make or save your 'patiently waiting' picture."
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Suskirstyk sąrašą į keturias grupes",
+        "en": "Sort your list into four groups"
+       },
+       "minutes": 30,
+       "steps": {
+        "lt": [
+         "Papildyk sąrašą iki 50",
+         "Pažymėk kiekvieną: labai karštas, karštas, šaltas, labai šaltas",
+         "Įmones ir klubus pažymėk atskirai"
+        ],
+        "en": [
+         "Bring the list up to 50",
+         "Mark each: very warm, warm, cold, very cold",
+         "Mark companies and clubs separately"
+        ]
+       },
+       "deliverable": {
+        "lt": "50 vardų sąrašas su pažymėtomis grupėmis.",
+        "en": "A 50-name list with groups marked."
+       }
+      },
+      {
+       "title": {
+        "lt": "Paruošk follow-up paveikslėlį",
+        "en": "Prepare your follow-up picture"
+       },
+       "minutes": 10,
+       "steps": {
+        "lt": [
+         "Rask arba sukurk draugišką paveikslėlį „Kantriai laukiu tavo atsakymo“",
+         "Išsisaugok jį telefone"
+        ],
+        "en": [
+         "Find or create a friendly 'patiently waiting for your reply' image",
+         "Save it on your phone"
+        ]
+       },
+       "deliverable": {
+        "lt": "Paveikslėlis išsaugotas ir paruoštas siųsti.",
+        "en": "Picture saved and ready to send."
+       }
+      }
+     ],
+     "links": [
+      {
+       "zp": 467,
+       "title": {
+        "lt": "Susidaryk sąrašą",
+        "en": "Build your list"
+       },
+       "min": 8
+      }
+     ]
+    },
+    {
+     "id": "d2s3",
+     "title": {
+      "lt": "Šeši poreikiai ir „Ar norėtum mano pagalbos?“",
+      "en": "The six needs and 'Would you like my help?'"
+     },
+     "video": {},
+     "slides": {
+      "lt": [
+       "Šeši poreikiai: sveikata · pinigai · laikas · bendruomenė · saviugda · pripažinimas",
+       "Pirma klausyk, užsirašyk, ką girdi",
+       "Pakartok, ką išgirdai",
+       "„Kiek supratau… ar teisingai? Ar norėtum mano pagalbos su tuo?“ – ir lauk",
+       "Po TAIP: konkreti diena ir „du laikai“"
+      ],
+      "en": [
+       "Six needs: health · money · time · community · self-development · recognition",
+       "Listen first, write down what you hear",
+       "Repeat what you heard",
+       "'As I understand… is that right? Would you like my help with that?' — then wait",
+       "After a YES: a concrete day and two time options"
+      ]
+     },
+     "script": {
+      "lt": "Tai viena svarbiausių pamokų visame kurse. Prieš kviesdamas ką nors į susitikimą, turi žinoti, ar iš tikrųjų gali jam padėti.\n\nŽmonės turi šešis pagrindinius poreikius, kurių mes klausomės. Sveikata: sau ar žmogui, kurį myli. Pinigai: jiems reikia daugiau arba jie nori padėti uždirbti kitiems. Laikas: jie nuolat užsiėmę. Bendruomenė: jie jaučiasi vieniši. Saviugda: jie nori augti ir mokytis. Ir pripažinimas: jie nesijaučia vertinami darbe ar namie.\n\nTai kaip tai sužinoti? Kuri santykį. Žinutės, balso žinutės, skambutis, kava. Klausinėji apie jų gyvenimą ir tikrai klausaisi. Užsirašyk, ką jie tau pasakoja. Gal užteks vieno pokalbio, o gal reikės kelių. Tai normalu. Blogiausia, ką gali padaryti, – „pirk mano dramblį“ metodas, kai jau pirmoje žinutėje kiši produktą. Tada tampi įkyriu pardavėju, ir žmonės bėga.\n\nKai išgirsti poreikį, pakeiti vaidmenį. Tu jau ne pardavėjas – tu žmogus, kuris gali padėti. Pakartok, ką išgirdai, ir pasitikslink: „Kiek supratau, norėtum daugiau laiko su vaikais. Ar teisingai?“ O kai atsako „taip“, užduok vieną paprastą klausimą: „Ar norėtum mano pagalbos su tuo?“\n\nTada nustok kalbėti. Neužpildyk tylos. Jei sako „taip“, iš karto susitark tikrą susitikimą ir visada pasiūlyk du laikus: „Kada tau patogiau – antradienį dvyliktą ar trečiadienį septintą?“ Vieną laiką lengva atmesti, du laikai – tai pasirinkimas. Jei sako „ne“, irgi gerai. Padėkok, o kaip su tuo dirbti, išmoksi vėliau kurse.\n\nŠeimos nariams gali net pasakyti: „Mokausi kažko naujo, gal galėtum paklausyti ir padėti man pasipraktikuoti?“ Žmonės mėgsta padėti.\n\nTavo užduotys: užsirašyk šešis poreikius ant kortelės ir šios savaitės pokalbiuose jų klausykis. Rytoj pradedam rašyti žinutes tavo sąrašui.",
+      "en": "This is one of the most important lessons in the whole course. Before you ever invite someone to a meeting, you need to know whether you can actually help them.\n\nPeople have six basic needs we listen for. Health: for themselves or for someone they love. Money: they need more, or they want to help others earn. Time: they're always busy. Community: they feel alone. Self-development: they want to grow and learn. And recognition: they don't feel appreciated at work or at home.\n\nSo how do you find out? You build a relationship. Messages, voice notes, a call, a coffee. You ask questions about their life and you really listen. Write down what they tell you. This might take one conversation, or it might take several. That's fine. The worst thing you can do is the 'buy my elephant' approach, where you push the product in the first message. That makes you a pushy salesperson, and people run.\n\nWhen you hear a need, you switch roles. You're no longer a salesperson; you're someone who can help. Repeat what you heard and check it: 'As I understand, you'd like more time with your kids. Is that right?' And when they say yes, ask one simple question: 'Would you like my help with that?'\n\nThen stop talking. Don't fill the silence. If they say yes, book a proper meeting right away, and always offer two times: 'Does Tuesday at twelve or Wednesday at seven suit you better?' One time is easy to refuse; two times is a choice. If they say no, that's fine too. Thank them, and you'll learn how to handle that later in the course.\n\nFor family members, you can even say: 'I'm learning something new, could you listen and help me practise?' People love to help.\n\nYour tasks: write the six needs on a card, and in your conversations this week, listen for them. Tomorrow we start messaging your list."
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Išmok šešis poreikius",
+        "en": "Learn the six needs"
+       },
+       "minutes": 10,
+       "steps": {
+        "lt": [
+         "Užsirašyk šešis poreikius ant kortelės ar užrašuose",
+         "Išmok klausimą: „Ar norėtum mano pagalbos?“"
+        ],
+        "en": [
+         "Write the six needs on a card or in your notes",
+         "Learn the question: 'Would you like my help?'"
+        ]
+       },
+       "deliverable": {
+        "lt": "Šeši poreikiai ir klausimas – mintinai.",
+        "en": "Six needs and the question known by heart."
+       }
+      },
+      {
+       "title": {
+        "lt": "Pradėk skaityti Go for No",
+        "en": "Start reading Go for No"
+       },
+       "minutes": 45,
+       "steps": {
+        "lt": [
+         "Gauk knygą Go for No",
+         "Perskaityk pirmus skyrius",
+         "Užsirašyk, kaip pakeisi savo požiūrį į atsisakymus"
+        ],
+        "en": [
+         "Get the book Go for No",
+         "Read the first chapters",
+         "Write how you'll change your attitude to rejection"
+        ]
+       },
+       "deliverable": {
+        "lt": "Viena užrašyta įžvalga apie atsisakymus.",
+        "en": "One written insight about rejection."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "lt": "Kvietimas: pirma žinutė ir pirmas prieštaravimas",
+    "en": "Inviting: the first message and the first objection"
+   },
+   "goal": {
+    "lt": "Parašyk žmogišką pirmą žinutę kiekvienai grupei, palaikyk pokalbį, kol išgirsi poreikį, ir atsakyk į klausimą „ar tai piramidė?“.",
+    "en": "Write a human first message to every group, keep the conversation going until you hear a need, and answer 'is this a pyramid?'."
+   },
+   "steps": [
+    {
+     "id": "d3s1",
+     "title": {
+      "lt": "Pirma žinutė",
+      "en": "The first message"
+     },
+     "video": {},
+     "slides": {
+      "lt": [
+       "Trumpai ir žmogiškai: „Labas, kaip sekasi?“",
+       "Šalti: primink, iš kur vienas kitą pažįstat",
+       "Labai šalti: pirma tapk jų gerbėju (like, komentarai)",
+       "Jokių ilgų DI parašytų tekstų",
+       "Maždaug 1 iš 10 galiausiai susitiks arba prisijungs"
+      ],
+      "en": [
+       "Short and human: 'Hey, how are you?'",
+       "Cold: remind them how you know each other",
+       "Very cold: become their fan first (likes, comments)",
+       "No long AI-written texts",
+       "Roughly 1 in 10 will eventually meet or join"
+      ]
+     },
+     "script": {
+      "lt": "Šiandien pradedam rašyti žmonėms. Ir būtent ties pirma žinute dauguma per daug galvoja.\n\nRašyk trumpai ir žmogiškai. Šeimai ir draugams: „Labas, kaip sekasi?“ Viskas. Jokios ilgos pastraipos, jokios nuorodos, jokio produkto. Ilgi, tobuli tekstai atrodo kaip šlamštas, ir žmonės atsijungia.\n\nŠaltam kontaktui, žmogui, su kuriuo nekalbėjai metų metus, pirma primink, iš kur pažįstat vienas kitą: „Labas, Sandra, ar mane prisimeni? Kartu dirbom viešbutyje. Kaip tau dabar sekasi?“\n\nLabai šaltam kontaktui, nepažįstamam, iš karto nerašyk. Pirma tapk jo gerbėju. Palaikink jo įrašus, palik nuoširdų komentarą, padėkok už kažką, kuo pasidalino. Po kelių dienų žinutė atrodys natūrali, o ne atsitiktinė.\n\nO kas, jei atsako „Viskas gerai, ačiū“? Nepanikuok ir nepradėk pardavinėti. Papasakok kažką tikro apie save ir paklausk ko nors apie jo gyvenimą: vaikus, kelionę, darbą. Pokalbis – ne tardymas. Klausykis užuominų: jis užsiėmęs, pavargęs, trūksta pinigų. Tai poreikiai, apie kuriuos kalbėjom vakar.\n\nMaišyk savo žinutes. Kai kurias rašyk ranka, kitoms naudok paruoštas frazes ir nesiųsk lygiai to paties teksto penkiasdešimčiai žmonių iš eilės, kad platforma tavęs neužblokuotų.\n\nIr turėk omeny skaičius. Maždaug vienas iš dešimties kontaktų galiausiai su tavim susitiks arba prisijungs. Taigi tu ieškai ne vieno tobulo pokalbio. Tu ieškai pastovaus srauto.\n\nJei nežinai, ką atsakyti pokalbyje, padaryk ekrano nuotrauką ir nusiųsk sponsoriui. Tam jis ir yra.\n\nTavo užduotis: nusiųsk pirmą žinutę kiekvienam žmogui iš savo sąrašo, kiekvienai grupei – tinkamą pradžią.",
+      "en": "Today we start reaching out. And the first message is where most people overthink it.\n\nKeep it short and human. For family and friends: 'Hey, how are you?' That's it. No long paragraph, no link, no product. Long, perfect texts look like spam and people switch off.\n\nFor a cold contact, someone you haven't spoken to in years, first remind them how you know each other: 'Hi Sarah, do you remember me? We worked together at the hotel. How are you doing these days?'\n\nFor a very cold contact, a stranger, don't message straight away. First become their fan. Like their posts, leave a genuine comment, thank them for something they shared. After a few days, a message feels natural, not random.\n\nNow, what happens when they reply 'I'm fine, thanks'? Don't panic and don't pitch. Give a real answer about yourself and ask them something about their life: their kids, their trip, their work. A conversation is not an interrogation. Listen for clues: they're busy, they're tired, money is tight. Those are the needs we talked about yesterday.\n\nMix your messages. Write some by hand, use prepared lines for others, and don't send the exact same text to fifty people in a row, so the platform doesn't block you.\n\nAnd keep the numbers in mind. Roughly one in ten contacts will eventually meet you or join. So you're not looking for one perfect conversation. You're looking for a steady flow.\n\nIf you don't know what to reply in a chat, take a screenshot and send it to your sponsor. That's what they're there for.\n\nYour task: send a first message to every person on your list, using the right opener for each group."
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Parašyk kiekvienam kontaktui iš sąrašo",
+        "en": "Message every contact on your list"
+       },
+       "minutes": 60,
+       "steps": {
+        "lt": [
+         "Šeima ir draugai: „Labas, kaip sekasi?“",
+         "Šalti: primink, iš kur vienas kitą pažįstat",
+         "Labai šalti: pradėk nuo like ir nuoširdžių komentarų",
+         "Užstrigai? Ekrano nuotrauką – sponsoriui"
+        ],
+        "en": [
+         "Family & friends: 'Hey, how are you?'",
+         "Cold: remind them how you know each other",
+         "Very cold: start with likes and genuine comments",
+         "Stuck? Screenshot it to your sponsor"
+        ]
+       },
+       "deliverable": {
+        "lt": "Pirma žinutė ar komentaras nusiųsti kiekvienam vardui iš sąrašo.",
+        "en": "A first message or comment sent to every name on your list."
+       }
+      },
+      {
+       "title": {
+        "lt": "Išsisaugok savo pradžios frazes",
+        "en": "Save your opening lines"
+       },
+       "minutes": 20,
+       "steps": {
+        "lt": [
+         "Užrašuose parašyk 3–4 pradžios frazes skirtingoms grupėms",
+         "Nusistatyk kasdienį kontaktų skaičių, kurį tikrai pasieksi (5, 10, 20)"
+        ],
+        "en": [
+         "Write 3–4 opening lines for different groups in your notes",
+         "Set a daily contact number you will really hit (5, 10, 20)"
+        ]
+       },
+       "deliverable": {
+        "lt": "Pradžios frazės išsaugotos, kasdienis skaičius nustatytas.",
+        "en": "Opening lines saved and a daily number set."
+       }
+      }
+     ],
+     "links": [
+      {
+       "zp": 466,
+       "title": {
+        "lt": "Kontaktų paieška",
+        "en": "Prospecting"
+       },
+       "min": 11
+      }
+     ]
+    },
+    {
+     "id": "d3s2",
+     "title": {
+      "lt": "Nuo pokalbio iki pagalbos – su kantrybe",
+      "en": "From chatting to helping — with patience"
+     },
+     "video": {},
+     "slides": {
+      "lt": [
+       "Pirma santykis ir klausimai",
+       "Išgirdai poreikį → „Ar norėtum mano pagalbos?“",
+       "Like ar sekimas = leidimas parašyti",
+       "Geriausi partneriai dažnai prisijungia po ~10 susitikimų",
+       "The Slight Edge: lengva padaryti, lengva ir nepadaryti"
+      ],
+      "en": [
+       "Relationship and questions first",
+       "Hear a need → 'Would you like my help?'",
+       "A like or a follow = permission to message",
+       "The best partners often join after ~10 meetings",
+       "The Slight Edge: easy to do, easy not to do"
+      ]
+     },
+     "script": {
+      "lt": "Vakar išmokai klausimą „Ar norėtum mano pagalbos?“ Šiandien panaudokim jį tikruose pokalbiuose.\n\nŠtai eiga. Pradedi nuo žmogiškos žinutės. Paklausi apie jo gyvenimą. Klausaisi. Kai išgirsti vieną iš šešių poreikių, pakartoji jį ir paklausi: „Ar norėtum mano pagalbos?“ Tada lauki. Kai jis sako „taip“, tu jau nebeparduodi. Tu – padedantis profesionalas, ir susitari atskirą susitikimą, kad parodytum, kaip gali padėti.\n\nNeskubėk. Jei pokalbyje liko penkios minutės, nebandyk visko paaiškinti. Susitark tikrą laiką. Daug geriausių šio verslo partnerių prisijungė maždaug po dešimties susitikimų. Dešimties! Taigi kantrybė čia ne silpnybė – tai strategija.\n\nIr nelauk pasyviai, kol žmonės tave suras. Socialiniai tinklai rodo tavo įrašus tik mažai daliai tavo auditorijos. Bet kiekvienas like, komentaras ar sekimas – tai leidimas parašyti žinutę. Padėkok ir paklausk, kas patraukė dėmesį.\n\nIr nevertink rezultatų po penkių kontaktų. Padaryk šimtą, tada pažiūrėk, kur užstringi. Pirma žinutė? Follow-up? Klausimas apie pagalbą? Taip ir tobulėji.\n\nBūtent apie tai yra knyga The Slight Edge. Maži dalykai, daromi kasdien. Lengva padaryti ir lygiai taip pat lengva nepadaryti. Viena diena žinučių nieko nereiškia. Trys šimtai šešiasdešimt penkios dienos žinučių padaro tave profesionalu.\n\nTavo užduotys: gauk knygą The Slight Edge ir išsirink vieną kasdienį veiksmą, kurį kartosi nepraleisdamas. Ir pradėk raportuoti savo keturis skaičius: dienos pabaigoje parašyk grupėje vieną eilutę, štai taip: „D3, Ona, K 12, Kv 3, P 1, F 4, ND: padaryta.“ Nepadarei užduočių? „ND: ne, rytoj.“ Pasiteisinimų nereikia.",
+      "en": "Yesterday you learned the question 'Would you like my help?' Today let's use it in real conversations.\n\nHere's the flow. You start with a human message. You ask about their life. You listen. When you hear one of the six needs, you reflect it back, and you ask: 'Would you like my help?' Then you wait. When they say yes, you are no longer selling. You are a helping professional, and you book a separate meeting to show them how you can help.\n\nDon't rush this. If you have five minutes left in a call, don't try to explain everything. Book a proper time. Many of the best partners in this business joined after something like ten meetings. Ten! So patience isn't a weakness here; it's the strategy.\n\nAlso, don't wait passively for people to find you. Social platforms only show your posts to a small part of your audience. But every like, comment or follow is permission to send a message. Thank them and ask what caught their attention.\n\nAnd don't judge your results after five contacts. Do a hundred, then look at where you get stuck. Is it the first message? The follow-up? The question about help? That's how you improve.\n\nThis is what the book The Slight Edge is all about. Small things done every day. Easy to do, and just as easy not to do. One day of messages means nothing. Three hundred and sixty-five days of messages makes you a professional.\n\nYour tasks: get The Slight Edge and choose one daily action you'll repeat without skipping. And start reporting your four numbers: at the end of each day post one line in your group, like this: 'D3, Anna, C 12, I 3, P 1, F 4, tasks done.' Didn't do the tasks? 'Tasks: no, tomorrow.' No excuses needed."
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Išsirink savo Slight Edge įprotį",
+        "en": "Choose your Slight Edge habit"
+       },
+       "minutes": 30,
+       "steps": {
+        "lt": [
+         "Gauk Jeff Olson knygą The Slight Edge",
+         "Užrašyk vieną kasdienį veiksmą, kurio niekada nepraleisi",
+         "Pradėk šiandien"
+        ],
+        "en": [
+         "Get The Slight Edge by Jeff Olson",
+         "Write one daily action you'll never skip",
+         "Start today"
+        ]
+       },
+       "deliverable": {
+        "lt": "Vienas kasdienis įprotis užrašytas ir pradėtas.",
+        "en": "One daily habit written down and started."
+       }
+      },
+      {
+       "title": {
+        "lt": "Nusiųsk pirmą dienos raportą",
+        "en": "Send your first daily report"
+       },
+       "minutes": 5,
+       "steps": {
+        "lt": [
+         "Suskaičiuok šiandienos K (kontaktai), Kv (kvietimai), P (prezentacijos), F (follow-up)",
+         "Parašyk grupėje vieną eilutę: D3 | Vardas | K _ | Kv _ | P _ | F _ | ND: padaryta",
+         "Nuo šiol – kasdien"
+        ],
+        "en": [
+         "Count today's C (contacts), I (invitations), P (presentations), F (follow-ups)",
+         "Post one line in your group: D3 | Name | C _ | I _ | P _ | F _ | Tasks: done",
+         "From now on, every day"
+        ]
+       },
+       "deliverable": {
+        "lt": "Pirmo dienos raporto eilutė parašyta grupėje.",
+        "en": "First daily report line posted in your group."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d3s3",
+     "title": {
+      "lt": "Klinikos, įmonės ir „Ar tai piramidė?“",
+      "en": "Clinics, companies and 'Is this a pyramid?'"
+     },
+     "video": {},
+     "slides": {
+      "lt": [
+       "Organizacijoms: 2–4 eilučių el. laiškas su prašymu skirti 15–20 minučių",
+       "Nekalbėk apie kompaniją, kol nežinai poreikio",
+       "Venk „Ar ieškai galimybių?“",
+       "Piramidė: nėra tikro produkto, neteisėta",
+       "Taip, tai tinklinis marketingas – sakyk tai atvirai"
+      ],
+      "en": [
+       "Organisations: a 2–4 line email asking for 15–20 minutes",
+       "Don't talk about the company before you know the need",
+       "Avoid 'Are you looking for an opportunity?'",
+       "Pyramid scheme: no real product, illegal",
+       "Yes, it's network marketing — say it openly"
+      ]
+     },
+     "script": {
+      "lt": "Šiame video dvi temos: kaip prieiti prie organizacijų ir prieštaravimas, kurį girdi visi.\n\nKlubai, sporto salės, klinikos, mažos įmonės. Parašyk labai trumpą el. laišką, dvi–keturias eilutes. Pavyzdžiui: „Laba diena, dirbu su testu paremta mitybos koncepcija iš Skandinavijos. Labai norėčiau penkiolikos–dvidešimties minučių parodyti, kas tai yra ir ar tai galėtų būti naudinga jūsų nariams.“ To užtenka. Viską paaiškinsi susitikime. Gali paprašyti DI įrankio padėti parašyti juodraštį, o tada perrašyk taip, kad skambėtų kaip tu.\n\nVienas patarimas: pradėk nuo žmonių, ne nuo didelių projektų. Didelė klinika – puiku, bet tam reikia už tavęs stovinčios komandos ir sistemos. Pirma paprasti žmonės ir mažos įmonės, didesni ateis vėliau.\n\nDabar prieštaravimas: „Ar tai tinklinis marketingas? Ar čia ne piramidė?“ Būk ramus. Šis prieštaravimas yra kiekvienoje šalyje. Dažniausiai žmogus pats negali paaiškinti skirtumo, tad paklausk: „Ar norėtum išgirsti, koks skirtumas?“\n\nPiramidė yra neteisėta: nėra tikro produkto, o pinigai ateina iš registracijų. Zinzino – tiesioginės prekybos kompanija. Žmonės perka produktus, nes juos naudoja, ir gali tiesiog likti klientais. Partneriai uždirba komisinius nuo pardavimų – savo ir savo komandos. Taigi taip, tai tinklinis marketingas, ir tu tai sakai atvirai. Niekada nesakyk „čia ne tinklinis marketingas“. Zinzino akcijos kotiruojamos Nasdaq First North Stokholme. Tada pasiūlyk: „Gal parodyti trumpą video, kaip tai veikia?“ Ir prisimink: kurti komandą – tai pasirinkimas, o ne privaloma.\n\nDar dvi taisyklės. Nekalbėk apie kompaniją, kol nežinai žmogaus poreikio. Ir niekada nepradėk nuo „Ar ieškai galimybių?“ Tai iš karto sukelia įtarimą.\n\nTavo užduotys: parašyk trumpą el. laišką vienai organizacijai iš savo sąrašo ir jį išsiųsk. Ir savais žodžiais užrašyk, kuo skiriasi piramidė nuo tiesioginės prekybos.",
+      "en": "Two topics in this video: reaching organisations, and the objection everyone hears.\n\nClubs, gyms, clinics, small companies. Write a very short email, two to four lines. Something like: 'Hello, I work with a test-based nutrition concept from Scandinavia. I'd love fifteen to twenty minutes to show you what it is and whether it could be useful for your members.' That's enough. You'll explain everything at the meeting. You can ask an AI tool to help you draft it, then make it sound like you.\n\nOne tip: start with people, not with big projects. A big clinic is great, but it needs a team and a system behind you. Ordinary people and small businesses first; the bigger ones come later.\n\nNow the objection: 'Is this network marketing? Isn't that a pyramid?' Stay calm. This objection exists in every country. Usually the person can't explain the difference, so ask: 'Would you like to hear the difference?'\n\nA pyramid scheme is illegal: there's no real product and the money comes from sign-ups. Zinzino is a direct selling company. People buy products because they use them, and they can simply stay customers. Partners earn commission on sales, their own and their team's. So yes, it is network marketing, and you say that openly. Never say 'this isn't network marketing.' Zinzino is listed on Nasdaq First North in Stockholm. Then offer: 'Shall I show you a short video on how it works?' And remember: building a team is a choice, not a requirement.\n\nTwo more rules. Don't talk about the company until you know the person's need. And never open with 'Are you looking for an opportunity?' It makes people suspicious immediately.\n\nYour tasks: draft a short email to one organisation from your list and send it. And write, in your own words, the difference between a pyramid scheme and direct sales."
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Parašyk vienai organizacijai",
+        "en": "Email one organisation"
+       },
+       "minutes": 30,
+       "steps": {
+        "lt": [
+         "Pasirink sporto salę, klubą ar kliniką",
+         "Parašyk 2–4 eilučių el. laišką su prašymu skirti 15–20 minučių",
+         "Parodyk jį sponsoriui, tada išsiųsk"
+        ],
+        "en": [
+         "Pick a gym, club or clinic",
+         "Draft a 2–4 line email asking for 15–20 minutes",
+         "Show it to your sponsor, then send it"
+        ]
+       },
+       "deliverable": {
+        "lt": "Trumpas el. laiškas išsiųstas organizacijai.",
+        "en": "A short email sent to an organisation."
+       }
+      },
+      {
+       "title": {
+        "lt": "Atsakyk į prieštaravimą apie piramidę",
+        "en": "Answer the pyramid objection"
+       },
+       "minutes": 30,
+       "steps": {
+        "lt": [
+         "Savais žodžiais užrašyk: piramidė ir tiesioginė prekyba",
+         "Pasipraktikuok pasakyti tai šeimos nariui"
+        ],
+        "en": [
+         "Write in your own words: pyramid vs direct sales",
+         "Practise saying it to a family member"
+        ]
+       },
+       "deliverable": {
+        "lt": "Užrašytas atsakymas, vieną kartą pasakytas garsiai.",
+        "en": "A written answer practised out loud once."
+       }
+      }
+     ],
+     "links": [
+      {
+       "zp": 146,
+       "title": {
+        "lt": "Kaip tai veikia?",
+        "en": "How does it work?"
+       },
+       "min": 2,
+       "mp4": {
+        "lt": "https://cdn.zinzino.com/zinzino-play-videos/business/how-does-it-work/how-does-it-work-lt-lt.mp4"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "lt": "Keturios kasdienės 15 minučių veiklos",
+    "en": "The four daily 15-minute activities"
+   },
+   "goal": {
+    "lt": "Kasdien atlik keturis susikaupusius 15 minučių blokus – kontaktai, follow-up, kvietimai į renginius, klientų priežiūra – ir sek savo skaičius.",
+    "en": "Run four focused 15-minute blocks every day — contacts, follow-ups, event invitations, customer care — and track your numbers."
+   },
+   "steps": [
+    {
+     "id": "d4s1",
+     "title": {
+      "lt": "15 minučių kontaktų, 15 minučių follow-up",
+      "en": "15 minutes of contacts, 15 minutes of follow-ups"
+     },
+     "video": {},
+     "slides": {
+      "lt": [
+       "Laikmatis įjungtas, trukdžiai išjungti",
+       "Kontaktai: tikslas ~20 per 15 minučių",
+       "Follow-up: pereik per savo pokalbius",
+       "Neatsakyti = palik neperskaitytus → tavo darbų sąrašas",
+       "Priminimas kalendoriuje kitam kontaktui"
+      ],
+      "en": [
+       "Timer on, distractions off",
+       "Contacts: target ~20 in 15 minutes",
+       "Follow-ups: go through your threads",
+       "Unanswered = leave unread → your to-do list",
+       "Calendar reminder for the next contact"
+      ]
+     },
+     "script": {
+      "lt": "Nuo šiandien skaičiuojam. Kiekviena veikla tampa skaičiumi, nes tai, kas matuojama, ir padaroma.\n\nTavo verslo diena susideda iš keturių penkiolikos minučių blokų. Šiame video – pirmi du.\n\nPirmas blokas: nauji kontaktai. Nusistatyk penkiolikos minučių laikmatį. Pranešimai išjungti, jokio naršymo socialiniuose tinkluose, nieko kito. Eik per savo sąrašą iš eilės, nesirinkinėk, kas „tinka“. Penkiolika minučių tu tik pradedi pokalbius. Atsakymai palauks tavo follow-up bloko. Pažįstamam: „Labas, kaip sekasi?“ Naujam žmogui: „Pamačiau tavo įrašą sveikatos grupėje, nedaug apie tave žinau, kaip sekasi?“ Nesustok, kol laikmatis neskambės. Dauguma pasiekia apie dvidešimt kontaktų. Užsirašyk skaičių.\n\nAntras blokas: follow-up. Atsidaryk Messenger, WhatsApp, Instagram, ką naudoji. Pereik per savo pokalbius. Kas neatsakė – gauna tavo draugišką „kantriai laukiu tavo atsakymo“ paveikslėlį. Kas atsakė – tęsk pokalbį ir primink, kur sustojot: „Praeitą kartą pasakojai apie naują darbą. Kaip sekasi?“\n\nMažas triukas: neatsakytus pokalbius palik pažymėtus kaip neperskaitytus. Jie tampa tavo darbų sąrašu. O žmonėms, kuriems reikia laiko, įsidėk priminimą kalendoriuje kitam kontaktui – po savaitės ar po trijų mėnesių.\n\nGal galvoji: ar negali to už mane padaryti DI? Ne. DI gali padėti su juodraščiu, bet tu jį perskaitai, pakeiti ir išsiunti pats, savo vardu. Jokių automatinių atsakymų žmonėms, niekada. Ir kontaktų blokus daryk dienos metu – vėlyvas vakaras netinkamas laikas šaltoms žinutėms.\n\nTavo užduotys: šiandien padaryk vieną kontaktų bloką ir vieną follow-up bloką ir užsirašyk abu skaičius.",
+      "en": "From today, we count. Every activity becomes a number, because what gets measured gets done.\n\nYour business day is built from four fifteen-minute blocks. In this video, the first two.\n\nBlock one: new contacts. Set a fifteen-minute timer. Notifications off, no social scrolling, nothing else. Go down your list in order; don't pick who 'fits'. For fifteen minutes you only start conversations. Replies wait for your follow-up block. Someone you know: 'Hey, how are you?' Someone new: 'I saw your post in the health group, I don't know much about you, how are you doing?' Don't stop until the timer rings. Most people reach around twenty contacts. Write the number down.\n\nBlock two: follow-ups. Open Messenger, WhatsApp, Instagram, whatever you use. Go through your conversations. Anyone who hasn't replied gets your friendly 'patiently waiting for your reply' picture. Anyone who did reply, continue the conversation, and remind them where you left off: 'Last time you told me about your new job. How's it going?'\n\nA small trick: leave unanswered conversations marked as unread. They become your to-do list. And for people who need time, put a reminder in your calendar for the next contact, in a week or in three months.\n\nYou might be thinking: can't AI do this for me? No. AI can help you with a draft, but you read it, change it and send it yourself, in your own name. No automatic replies to people, ever. And do your contact blocks in the daytime; late evening is the wrong time for cold messages.\n\nYour tasks: do one block of contacts and one block of follow-ups today, and write down both numbers."
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "15 minučių naujų kontaktų",
+        "en": "15 minutes of new contacts"
+       },
+       "minutes": 15,
+       "steps": {
+        "lt": [
+         "Nusistatyk 15 minučių laikmatį",
+         "Siųsk pirmas žinutes, kol suskambės",
+         "Užsirašyk, kiek"
+        ],
+        "en": [
+         "Set a 15-minute timer",
+         "Send first messages until it rings",
+         "Write down how many"
+        ]
+       },
+       "deliverable": {
+        "lt": "Kiek naujų žmonių parašei (tikslas ~20).",
+        "en": "Number of new people messaged (target ~20)."
+       }
+      },
+      {
+       "title": {
+        "lt": "15 minučių follow-up",
+        "en": "15 minutes of follow-ups"
+       },
+       "minutes": 15,
+       "steps": {
+        "lt": [
+         "Pereik per savo pokalbius",
+         "Neatsakiusiems – paveikslėlis, su kitais tęsk pokalbį",
+         "Įsidėk priminimus kalendoriuje"
+        ],
+        "en": [
+         "Go through your conversations",
+         "Picture to non-responders, continue with the rest",
+         "Add calendar reminders"
+        ]
+       },
+       "deliverable": {
+        "lt": "Follow-up skaičius ir nustatyti priminimai.",
+        "en": "Number of follow-ups and reminders set."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d4s2",
+     "title": {
+      "lt": "15 minučių kvietimų į renginius",
+      "en": "15 minutes of event invitations"
+     },
+     "video": {},
+     "slides": {
+      "lt": [
+       "Renginys – trečiosios šalies įrankis: kalba kažkas kitas",
+       "Paruošk kvietimą, tada kopijuok ir įklijuok",
+       "Praleido? Nusiųsk įrašą, susitark, kada pažiūrės",
+       "Po to: „Kas patiko? Kas buvo naudinga?“",
+       "Tada atsakyk į klausimus ir užbaik"
+      ],
+      "en": [
+       "An event is a third-party tool — someone else speaks",
+       "Prepare the invitation, then copy-paste",
+       "Missed it? Send the recording, agree when they'll watch",
+       "After: 'What did you like? What was useful?'",
+       "Then answer questions and close"
+      ]
+     },
+     "script": {
+      "lt": "Trečias blokas: kvietimai į renginius.\n\nRenginys – vienas stipriausių tavo trečiųjų šalių įrankių. Kalba kažkas kitas: lyderis, ekspertas, gydytojas. Tau nereikia visko žinoti. Tau tereikia atvesti žmones.\n\nKas laikoma renginiu? Viskas. Online komandos prezentacija, gyvas susitikimas, eksperto webinaras, net įrašyta paskaita, kurią nusiunti nuoroda. Jei šią savaitę yra renginys, kviesk į jį žmones. Jei nėra, naudok gerą įrašytą prezentaciją.\n\nKvietimo tekstą paruošk vieną kartą, tada kopijuok ir įklijuok. Rašyk trumpai: „Labas, Tomai, ketvirtadienį septintą bus trisdešimties minučių online prezentacija apie testu paremtą mitybą, apie kurią minėjau. Ar atsiųsti nuorodą?“\n\nJei kažkas praleido, nepaleisk. Nusiųsk įrašą ir susitark, kada pažiūrės: „Ar turėsi laiko rytoj vakare? Puiku, paskambinsiu trečiadienį išgirsti, ką manai.“ Įsidėk tą skambutį į kalendorių.\n\nKai pažiūrėjo, užduok du klausimus: „Kas patiko?“ ir „Kas tau buvo naudingiausia?“ Tada atsakyk į klausimus ir paklausk, ar norėtų pradėti kaip klientas, ar sužinoti daugiau apie verslą.\n\nPastebėk modelį: tu pakvieti, renginys paaiškina, tu darai follow-up. Tai dubliuojama. Bet kas tavo komandoje gali tai daryti nuo pirmos dienos.\n\nTavo užduotis: penkiolika minučių kviesk žmones į artimiausią renginį arba siųsk įrašytą prezentaciją ir užsirašyk, kiek žmonių pakvietei.",
+      "en": "Block three: invitations to events.\n\nAn event is one of your strongest third-party tools. Someone else is speaking: a leader, an expert, a doctor. You don't have to know everything. You just have to bring people.\n\nWhat counts as an event? Everything. An online team presentation, a live meeting, an expert webinar, even a recorded lecture you send with a link. If there's an event this week, invite people to it. If there isn't, use a good recorded presentation.\n\nPrepare your invitation text once, then copy and paste. Keep it short: 'Hi Tom, on Thursday at seven there's a thirty-minute online presentation about the test-based nutrition I mentioned. Would you like the link?'\n\nIf someone misses it, don't let it go. Send the recording and agree when they'll watch it: 'Will you have time tomorrow evening? Great, I'll call you Wednesday to hear what you think.' Put that call in your calendar.\n\nAfter they've seen it, ask two questions: 'What did you like?' and 'What was most useful for you?' Then answer their questions, and ask whether they'd like to start as a customer or learn more about the business.\n\nNotice the pattern: you invite, the event explains, you follow up. That's duplicable. Anyone in your team can do it from day one.\n\nYour task: spend fifteen minutes inviting people to the next event or sending a recorded presentation, and write down how many you invited."
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "15 minučių kvietimų",
+        "en": "15 minutes of invitations"
+       },
+       "minutes": 15,
+       "steps": {
+        "lt": [
+         "Pasirink artimiausią renginį ar įrašytą prezentaciją",
+         "Paruošk trumpą kvietimą",
+         "Siųsk jį 15 minučių"
+        ],
+        "en": [
+         "Pick the next event or a recorded presentation",
+         "Prepare a short invitation",
+         "Send it for 15 minutes"
+        ]
+       },
+       "deliverable": {
+        "lt": "Pakviestų žmonių skaičius.",
+        "en": "Number of people invited."
+       }
+      },
+      {
+       "title": {
+        "lt": "Susitark skambučius po renginio",
+        "en": "Book the after-event calls"
+       },
+       "minutes": 10,
+       "steps": {
+        "lt": [
+         "Su kiekvienu pakviestu žmogumi susitark laiką pasikalbėti po renginio",
+         "Kiekvieną skambutį įsidėk į kalendorių"
+        ],
+        "en": [
+         "For each invited person, agree a time to talk after",
+         "Put every call in your calendar"
+        ]
+       },
+       "deliverable": {
+        "lt": "Follow-up skambučiai tavo kalendoriuje.",
+        "en": "Follow-up calls in your calendar."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d4s3",
+     "title": {
+      "lt": "15 minučių klientų priežiūrai",
+      "en": "15 minutes of customer care"
+     },
+     "video": {},
+     "slides": {
+      "lt": [
+       "Be priežiūros produktas atsiduria stalčiuje",
+       "Užsakymas atėjo? Padėk pasidaryti testą",
+       "Testo kodas: vardas + data, nuotrauka, el. laiškas sau",
+       "Visada turėk su savim testų",
+       "Po 120 dienų: pakartotinis testas kartu – atsiliepimai tik su raštišku sutikimu"
+      ],
+      "en": [
+       "Without care, the product ends up in a drawer",
+       "Order arrived? Help them take the test",
+       "Test code: name + date, photo, email it to themselves",
+       "Always carry test kits",
+       "After 120 days: retest together — testimonials only with written consent"
+      ]
+     },
+     "script": {
+      "lt": "Ketvirtas blokas, ir tas, kurį dauguma pamiršta: rūpinimasis savo klientais.\n\nJei kažką parduodi ir dingsti, produktas atsiduria stalčiuje, o tu atrodai kaip bet kuris kitas pardavėjas. Jei rūpiniesi žmonėmis, jie lieka, gauna rezultatus, ir daug jų vėliau tampa partneriais.\n\nTaigi kasdien penkiolika minučių savo klientams. Ar užsakymas atėjo? Jei ne, patikrink, kur jis. Jei atėjo, padėk jiems pasidaryti testą. Pasirūpink, kad ant testo kodo jie užrašytų savo vardą ir datą, nufotografuotų jį ir nusiųstų el. laišku sau, geriausia, kai tu esi šalia. Tada kodas niekada nepasimes.\n\nPrimink, kaip vartoti aliejų: laikyti šaldytuve ir gerti valgio metu ar po valgio, ne tuščiu skrandžiu. Kas kelias savaites padaryk check-in. Paklausk, kas pasikeitė, taip pat ir apie sunkumus, ne vien apie gerus dalykus. Žmonės labai vertina, kad pardavimas nebuvo pabaiga.\n\nPo šimto dvidešimties dienų jie pasidaro pakartotinį testą, ir jūs kartu pažiūrit jų skaičius. Testas – ne diagnozė: „Pažiūrėkim kartu į tavo skaičių“, niekada ne „tavo testas blogas“. Jei jie patenkinti, gali paklausti, ar norėtų pasidalinti savo patirtimi, bet tik su jų raštišku sutikimu, be sveikatos detalių ir jų pačių žodžiais.\n\nDar du įpročiai. Visada turėk su savim kelis testus. Susitikimas – ne pardavimas, tai kvietimas pasidaryti testą. O žmonės, kurie pasakė „ne“, keliauja į follow-up sąrašą. Susisiek su jais vėl po dviejų ar trijų mėnesių. Viskas keičiasi.\n\nTavo užduotis: iki rytdienos pamokos kasdien padaryk visus keturis penkiolikos minučių blokus ir vesk paprastą savo skaičių lentelę.",
+      "en": "Block four, and the one most people forget: taking care of your customers.\n\nIf you sell something and disappear, the product ends up in a drawer and you look like every other salesperson. If you take care of people, they stay, they get results, and many of them later become partners.\n\nSo every day, fifteen minutes for your customers. Has the order arrived? If not, track it. If it has, help them take the test. Make sure they write their name and the date on the test code, take a photo of it and email it to themselves, ideally while you're with them. Then the code is never lost.\n\nRemind them how to use the oil: keep it in the fridge and take it with or after a meal, not on an empty stomach. Check in every couple of weeks. Ask what has changed, including any difficulties, not just the positives. People really value that the sale wasn't the end.\n\nAfter a hundred and twenty days, they retest and you look at their numbers together. A test is not a diagnosis: 'Let's look at your number together,' never 'your test is bad.' If they're happy, you can ask whether they'd share their experience, but only with their written consent, without health details, and in their own words.\n\nTwo more habits. Always carry a few test kits. A meeting isn't a sale; it's an invitation to take the test. And people who say no go on a follow-up list. Contact them again in two or three months. Things change.\n\nYour task: run all four fifteen-minute blocks every day until tomorrow's lesson, and keep a simple table of your numbers."
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "15 minučių klientų check-in",
+        "en": "15 minutes of customer check-ins"
+       },
+       "minutes": 15,
+       "steps": {
+        "lt": [
+         "Pereik per savo klientų sąrašą",
+         "Patikrink pristatymą ir padėk su testu",
+         "Primink, kaip vartoti aliejų"
+        ],
+        "en": [
+         "Go through your customer list",
+         "Check delivery and help with the test",
+         "Remind them how to take the oil"
+        ]
+       },
+       "deliverable": {
+        "lt": "Kiek klientų padarei check-in; kiekvieno testo kodas išsaugotas.",
+        "en": "Number of customers checked; each test code saved."
+       }
+      },
+      {
+       "title": {
+        "lt": "Pradėk savo skaičių lentelę",
+        "en": "Start your numbers table"
+       },
+       "minutes": 10,
+       "steps": {
+        "lt": [
+         "Pasidaryk lentelę: kontaktai, follow-up, kvietimai, klientų check-in",
+         "Pildyk ją kiekvieną vakarą"
+        ],
+        "en": [
+         "Make a table: contacts, follow-ups, invitations, customer check-ins",
+         "Fill it in every evening"
+        ]
+       },
+       "deliverable": {
+        "lt": "Kasdienė skaičių lentelė su šiandienos skaičiais.",
+        "en": "A daily numbers table with today's figures."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "lt": "Nuoseklumas, video ir kontaktų medis",
+    "en": "Consistency, videos and the contact tree"
+   },
+   "goal": {
+    "lt": "Naudok video vietoj to, kad kartotum tą patį, ieškok žmonių keliais kanalais ir vertink rezultatus tik po pakankamo kontaktų skaičiaus.",
+    "en": "Use videos instead of repeating yourself, prospect across several channels, and judge results only after enough contacts."
+   },
+   "steps": [
+    {
+     "id": "d5s1",
+     "title": {
+      "lt": "Tegul paaiškina video",
+      "en": "Let a video do the explaining"
+     },
+     "video": {},
+     "slides": {
+      "lt": [
+       "Du video: vienas klientams, vienas partneriams (15–20 min.)",
+       "Poreikis → „Ar galiu tau padėti?“ → taip → video",
+       "Tik oficialūs Zinzino video — visada su laiku",
+       "Paklausk: „Kas tau patiko video?“",
+       "Tu nesi vienintelis įrankis"
+      ],
+      "en": [
+       "Two videos: one for customers, one for partners (15–20 min)",
+       "Need → 'Can I help you?' → yes → video",
+       "Official Zinzino videos only — always with a time",
+       "Ask: 'What did you like in the video?'",
+       "You are not the only tool"
+      ]
+     },
+     "script": {
+      "lt": "Jei kiekvienam žmogui viską aiškinsi iš naujo, po mėnesio būsi išsekęs. Ir niekas tavo komandoje negalės tavęs nukopijuoti. Todėl šiandien: tegul paaiškina video.\n\nParuošk du video. Vieną klientams, apie koncepciją ir testą. Kitą partneriams, apie verslą. Naudok tik oficialius Zinzino video. Niekada ne trečiųjų šalių video iš gydytojų ar influencerių. Sponsorius gali padėti tau išsirinkti.\n\nŠtai seka. Randi žmogaus poreikį. Klausi: „Ar galiu tau padėti?“ Jis sako „taip“. Tada sakai: „Puiku. Yra trumpas video, kuris paaiškina geriau nei aš. Gal gali pažiūrėti šiandien? O rytoj aštuntą pasikalbam ir atsakysiu į tavo klausimus.“ Kitą susitikimą susitari iš karto, dar prieš baigiant pokalbį.\n\nSusitikime pradėk taip: „Kas tau patiko video? Kas tau buvo svarbiausia?“ Jo atsakymas tiksliai pasakys, apie ką kalbėti.\n\nDar vienas svarbus dalykas. Naujas partneris, kuris pradžioje uždirba bent šiek tiek, daug dažniau lieka nei tas, kuris mėnesiais neuždirba nieko. Todėl padėk savo naujiems partneriams greitai gauti pirmą klientą. Video tai įgalina, nes nereikia būti ekspertu, kad jį nusiųstum.\n\nIr video visada siųsk su laiku: „Kada pažiūrėsi? Puiku, rytoj dvyliktą tau paskambinsiu.“ Nuoroda be laiko nėra prezentacija.\n\nTavo užduotys: išsirink arba įrašyk savo du video ir šią savaitę panaudok vieną iš jų bent su vienu žmogumi.",
+      "en": "If you explain the same thing to every person from scratch, you'll be exhausted in a month, and nobody in your team will be able to copy you. So today: let videos do the explaining.\n\nPrepare two videos. One for customers, about the concept and the test. One for partners, about the business. Use official Zinzino videos only, never third-party videos from doctors or influencers. Your sponsor can help you choose.\n\nHere's the sequence. You find the person's need. You ask: 'Can I help you?' They say yes. Then you say: 'Great. There's a short video that explains it better than I can. Can you watch it today? And let's talk tomorrow at eight to answer your questions.' You book the next meeting right then, before the conversation ends.\n\nAt that meeting, start with: 'What did you like in the video? What was most important for you?' Their answer tells you exactly what to talk about.\n\nOne more important point. A new partner who earns even a little money early on is far more likely to stay than one who earns nothing for months. So help your new partners get their first customer quickly. Videos make that possible, because they don't need to be experts to send one.\n\nAnd always send a video with a time: 'When will you watch it? Great, I'll call you tomorrow at twelve.' A link without a time doesn't count as a presentation.\n\nYour tasks: choose or record your two videos, and use one of them with at least one person this week."
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Išsirink savo du video",
+        "en": "Pick your two videos"
+       },
+       "minutes": 30,
+       "steps": {
+        "lt": [
+         "Išsirink vieną video klientams ir vieną partneriams (15–20 min.)",
+         "Išsaugok nuorodas ten, kur lengva nukopijuoti"
+        ],
+        "en": [
+         "Choose one customer video and one partner video (15–20 min)",
+         "Save the links somewhere easy to copy"
+        ]
+       },
+       "deliverable": {
+        "lt": "Dvi video nuorodos paruoštos.",
+        "en": "Two video links ready."
+       }
+      },
+      {
+       "title": {
+        "lt": "Panaudok video tikrame pokalbyje",
+        "en": "Use a video in a real conversation"
+       },
+       "minutes": 30,
+       "steps": {
+        "lt": [
+         "Rask poreikį ir gauk „taip“",
+         "Nusiųsk video",
+         "Iš karto susitark dėl kito susitikimo"
+        ],
+        "en": [
+         "Find a need and get a yes",
+         "Send the video",
+         "Book the next meeting immediately"
+        ]
+       },
+       "deliverable": {
+        "lt": "Bent vienas susitikimas suplanuotas po video išsiuntimo.",
+        "en": "At least one meeting booked after sending a video."
+       }
+      }
+     ],
+     "links": [
+      {
+       "zp": 1731,
+       "title": {
+        "lt": "Pradėk kažką savo",
+        "en": "Start something of your own"
+       },
+       "min": 2,
+       "mp4": {
+        "lt": "https://cdn.zinzino.com/zinzino-play-videos/business/start-something-of-your-own/start-something-of-your-own-lt-lt.mp4"
+       }
+      },
+      {
+       "zp": 86,
+       "title": {
+        "lt": "Balance koncepcija",
+        "en": "Balance Concept explained"
+       },
+       "min": 5,
+       "mp4": {
+        "lt": "https://cdn.zinzino.com/zinzino-play-videos/product/balance-concept/balance-concept-lt-lt.mp4"
+       }
+      },
+      {
+       "zp": 271,
+       "title": {
+        "lt": "Verslo prezentacija",
+        "en": "Business Presentation"
+       },
+       "min": 31
+      }
+     ]
+    },
+    {
+     "id": "d5s2",
+     "title": {
+      "lt": "Kontaktų medis ir skaičių žaidimas",
+      "en": "The contact tree and the numbers game"
+     },
+     "video": {},
+     "slides": {
+      "lt": [
+       "Šaknys: kompanija · Kamienas: tu · Šakos: tavo kanalai",
+       "Šakos: tavo grupė, el. laiškai, sporto klubai, gydytojai, esamos grupės",
+       "Skelbk naudingas temas, ne tik produktą",
+       "20 laiškų → 2 atsakymai; 100 → apie 10",
+       "Kasdienis darbas kuria srautą"
+      ],
+      "en": [
+       "Roots: the company · Trunk: you · Branches: your channels",
+       "Branches: your group, emails, gyms, doctors, existing groups",
+       "Post useful topics, not just the product",
+       "20 emails → 2 replies; 100 → about 10",
+       "Daily work builds a pipeline"
+      ]
+     },
+     "script": {
+      "lt": "Įsivaizduok medį. Šaknys yra kompanija. Kamienas esi tu. O šakos yra tavo kanalai žmonėms rasti.\n\nKokios gali būti tavo šakos? Tavo paties grupė, pavyzdžiui, sveikos gyvensenos grupė, kurią sukuri. El. laiškai klinikoms ar klubams. Sporto klubai ir treneriai. Gydytojai ir terapeutai. Esamos grupės Facebook ar LinkedIn. Kuo daugiau šakų, tuo stipresnis tavo medis.\n\nGrupėse nerašyk vien apie produktą. Skelbk naudingas temas ir klausimus. Tada padėkok kiekvienam, kuris pakomentavo, ir pasikalbėk su juo asmeniškai. Ten ir prasideda tikri pokalbiai.\n\nDabar skaičiai. Kai beveik niekas neatsako, lengva pagalvoti, kad tai neveikia. Bet pažiūrėk į dėsningumą. Dvidešimt laiškų gali duoti du atsakymus. Šimtas duos maždaug dešimt. Vieną dieną atsako penki, kitą niekas, paskui dešimt. Tai normalu. Svarbu, kad tęstum.\n\nGalvok apie tai kaip apie traukinius. Kiekvieną dieną išsiunti kontaktus, o jie grįžta atsakymais, susitikimais ir klientais po kelių dienų ar savaičių. Vienas traukinys po kito. Jei nustoji siųsti, traukiniai nustoja atvažiuoti. Tai tavo srautas.\n\nTrumpas patarimas sporto klubams: pradėk nuo vieno paprasto produkto, kuris atitinka jų tikslą. Daug sportuojantys žmonės dažnai valgo daug baltymų, bet labai mažai skaidulų. O treneris, išbandęs produktą, gali įrašyti trumpą atsiliepimą.\n\nTavo užduotys: surašyk savo šakas, išsirink bent dvi, su kuriomis dirbsi, ir kiekvienai sek kontaktus bei atsakymus.",
+      "en": "Picture a tree. The roots are the company. The trunk is you. And the branches are your channels for finding people.\n\nWhat can your branches be? Your own group, for example a healthy lifestyle group you create. Emails to clinics or clubs. Gyms and sports coaches. Doctors and therapists. Existing groups on Facebook or LinkedIn. The more branches you have, the stronger your tree.\n\nIn groups, don't just post about the product. Post useful topics and questions. Then thank every person who comments and talk to them one-on-one. That's where the real conversations start.\n\nNow the numbers. When almost nobody replies, it's easy to think it doesn't work. But look at the pattern. Twenty emails might give you two replies. A hundred will give you about ten. One day five people reply, the next day nobody, then ten. That's normal. What matters is that you keep going.\n\nThink of it like trains. Every day you send out contacts, and they come back as replies, meetings and customers days or weeks later, one train after another. If you stop sending, the trains stop coming. That's your pipeline.\n\nA quick tip for gyms: start with one simple product that matches their goal. People who train often eat a lot of protein but very little fibre. And a coach who has tried the product can record a short testimonial.\n\nYour tasks: list your branches, choose at least two to work on, and track contacts and replies for each."
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Nusipiešk savo kontaktų medį",
+        "en": "Draw your contact tree"
+       },
+       "minutes": 20,
+       "steps": {
+        "lt": [
+         "Surašyk galimas savo šakas",
+         "Išsirink bent dvi, nuo kurių pradėsi"
+        ],
+        "en": [
+         "List your possible branches",
+         "Choose at least two to start with"
+        ]
+       },
+       "deliverable": {
+        "lt": "Tavo medis su bent dviem aktyviomis šakomis.",
+        "en": "Your tree with at least two active branches."
+       }
+      },
+      {
+       "title": {
+        "lt": "Paskelbk grupėje ir padaryk follow-up",
+        "en": "Post in a group and follow up"
+       },
+       "minutes": 30,
+       "steps": {
+        "lt": [
+         "Paskelbk grupėje naudingą temą ar klausimą",
+         "Padėkok ir parašyk kiekvienam komentavusiam"
+        ],
+        "en": [
+         "Post a useful topic or question in a group",
+         "Thank and message every commenter"
+        ]
+       },
+       "deliverable": {
+        "lt": "Vienas įrašas ir asmeninės žinutės komentavusiems.",
+        "en": "One post and personal messages to the commenters."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d5s3",
+     "title": {
+      "lt": "90 dienų bėgimas — kažkas tavęs laukia",
+      "en": "The 90-day run — someone is waiting for you"
+     },
+     "video": {},
+     "slides": {
+      "lt": [
+       "Rezultatai dažnai matosi apie 50–70 dieną",
+       "Kanalą vertink po 50–100 kontaktų, ne po 6",
+       "Kažkas laukia būtent tavo žinutės",
+       "Sakyk „man tai sekasi silpnai… kol kas“",
+       "Pusiaukelė: suskaičiuok savo skaičius ir nusipiešk ratą"
+      ],
+      "en": [
+       "Results often show around day 50–70",
+       "Judge a channel after 50–100 contacts, not 6",
+       "Someone is waiting for exactly your message",
+       "Say 'I'm weak at this… at the moment'",
+       "Halfway: add up your numbers and draw your wheel"
+      ]
+     },
+     "script": {
+      "lt": "Pakalbėkim apie laiką. Nes būtent čia dauguma žmonių pasiduoda per anksti.\n\nKai rimti lyderiai pradeda devyniasdešimties dienų bėgimą, labai dažnai pirmomis savaitėmis jie nemato beveik nieko. Tikri kasdieniai rezultatai pradeda matytis kažkur apie penkiasdešimtą–septyniasdešimtą dieną. Todėl nevertink savęs po šešių „ne“. Pakalbėk su penkiasdešimčia, su šimtu žmonių. Tada analizuok. Jei šaka tikrai neveikia, pavyzdžiui, el. laiškai, pereik prie kitos, pavyzdžiui, grupių. Bet pirma duok jai sąžiningą šansą.\n\nŠtai kas padeda įveikti baimę parašyti. Kažkur dabar yra žmogus, kuriam trūksta pinigų, ar sveikatos, ar palaikymo, ar bendruomenės, ar pripažinimo. Ir jis laukia kažko tokio kaip tu, pats to nežinodamas. Jei žmogus, kuris tave supažindino, būtų per daug bijojęs nusiųsti tą pirmą žinutę, kur tu būtum dabar? Pasidalink šia mintimi ir su savo naujais partneriais.\n\nO kai pastebi silpnybę, pakeisk, kaip apie ją kalbi. Vietoj „man blogai sekasi ieškoti kontaktų“ sakyk „man blogai sekasi ieškoti kontaktų kol kas“. Atrodo smulkmena, bet tai keičia viską. Verslas, kuriame trūksta vienos veiklos, yra kaip automobilis su trimis ratais. Todėl skirk laiką būtent ten, kur sunkiausia.\n\nTai taip pat tavo pusiaukelė, tad suskaičiuokim. Sudėk savo keturis skaičius nuo antros dienos. Tada nusipiešk ratą iš penkių dalių: tikslai, kontaktai, kvietimai, prezentacijos, follow-up. Įvertink kiekvieną nuo vieno iki dešimties, kiek tikrai tai darai. Paklausk savęs: kiek toli nuvažiuosiu su tokiu ratu? Paimk silpniausią dalį ir įrašyk jai vieną konkretų veiksmą į rytojaus kalendorių. Kam išvis skaičiuoti? Nes po kelių dienų visada atrodo, kad niekas nepavyko. Sudėk ir pamatysi, kad pakalbėjai su penkiasdešimčia žmonių. Tai ne nieko. Vidutiniškai vienam „taip“ reikia maždaug penkių susitikimų.\n\nTavo užduotys: atlik pusiaukelės peržiūrą ir toliau daryk savo kasdienius blokus. Toliau ruošiamės prezentuoti.",
+      "en": "Let's talk about time. Because this is where most people give up too early.\n\nWhen serious leaders start a ninety-day run, very often they see almost nothing in the first weeks. Real daily results start to show somewhere around day fifty to seventy. So don't judge yourself after six no's. Talk to fifty, to a hundred people. Then analyse. If a branch really doesn't work, emails for example, switch to another, like groups. But give it a fair chance first.\n\nHere's something that helps with the fear of reaching out. Somewhere right now there's a person who lacks money, or health, or support, or community, or recognition. And they are waiting for someone like you, without knowing it. If the person who introduced you had been too afraid to send that first message, where would you be? Share that thought with your new partners too.\n\nAnd when you notice a weakness, change how you say it. Instead of 'I'm bad at prospecting,' say 'I'm bad at prospecting at the moment.' It sounds small, but it changes everything. A business with one activity missing is like a car with three wheels. So spend your time exactly where it's hardest.\n\nThis is also your halfway point, so let's count. Add up your four numbers since day two. Then draw a wheel with five parts: goals, contacts, invitations, presentations, follow-up. Rate each from one to ten, how much you really do it. Ask yourself: how far will I get on a wheel like this? Take the weakest part and put one concrete action for it in tomorrow's calendar. Why count at all? Because after a few days it always feels like nothing worked. Add it up and you'll see you talked to fifty people. That's not nothing. On average it takes around five meetings for one yes.\n\nYour tasks: do your halfway review, and keep running your daily blocks. Next we prepare to present."
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Užsirašyk 5 dienų įžvalgas",
+        "en": "Write your 5-day takeaways"
+       },
+       "minutes": 15,
+       "steps": {
+        "lt": [
+         "Užsirašyk tris dalykus, kurie tau labiausiai padėjo",
+         "Užsirašyk vieną silpnybę „kol kas“, kurią treniruosi"
+        ],
+        "en": [
+         "Write the three things that helped you most",
+         "Write one weakness 'at the moment' you'll train"
+        ]
+       },
+       "deliverable": {
+        "lt": "Trys įžvalgos ir viena „kol kas“ silpnybė.",
+        "en": "Three takeaways and one 'at the moment' weakness."
+       }
+      },
+      {
+       "title": {
+        "lt": "Pusiaukelės peržiūra",
+        "en": "Halfway review"
+       },
+       "minutes": 15,
+       "steps": {
+        "lt": [
+         "Sudėk K, Kv, P, F nuo 2 dienos + klientus ir partnerius",
+         "Nusipiešk ratą: tikslai, kontaktai, kvietimai, prezentacijos, follow-up — įvertink kiekvieną 1–10",
+         "Įrašyk vieną veiksmą silpniausiai daliai į rytojaus kalendorių",
+         "Paskelbk savo sumas ir ratą savo grupėje"
+        ],
+        "en": [
+         "Add up C, I, P, F since day 2 + customers and partners",
+         "Draw the wheel: goals, contacts, invitations, presentations, follow-up — rate each 1–10",
+         "Put one action for the weakest part in tomorrow's calendar",
+         "Post your sums and wheel in your group"
+        ]
+       },
+       "deliverable": {
+        "lt": "Sumos, ratas ir vienas veiksmas paskelbti tavo grupėje.",
+        "en": "Sums, wheel and one action posted in your group."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "lt": "Sprintas, pagrindai ir klausimas apie kompensacijų planą",
+    "en": "Sprint, basics and the compensation plan question"
+   },
+   "goal": {
+    "lt": "Atlik 10–15 minučių kontaktų sprintą, įvaldyk techninius pagrindus, kurių reikia kiekvienam partneriui, ir atsakyk į „Pirma noriu suprasti kompensacijų planą“.",
+    "en": "Run a 10–15 minute contact sprint, master the technical basics every partner needs, and handle 'I want to understand the comp plan first'."
+   },
+   "steps": [
+    {
+     "id": "d6s1",
+     "title": {
+      "lt": "10 minučių kontaktų sprintas",
+      "en": "The 10-minute contact sprint"
+     },
+     "video": {},
+     "slides": {
+      "lt": [
+       "10–15 minučių, kamera ir garsas išjungti",
+       "Tikslas: 20–30 žinučių",
+       "Neatsako? Nusiųsk paveikslėlį — dauguma jį atidaro",
+       "Atidarė, bet tyli? Balso žinutė arba skambutis",
+       "Net neatidarė? Pažymėk kaip neaktyvų"
+      ],
+      "en": [
+       "10–15 minutes, camera and sound off",
+       "Target: 20–30 messages",
+       "No reply? Send the picture — most people open it",
+       "Opened but silent? Voice note or call",
+       "Didn't even open? Mark as inactive"
+      ]
+     },
+     "script": {
+      "lt": "Šiandien pradedam nuo sprinto. Dešimt–penkiolika minučių, viskas išjungta, ir rašai kuo daugiau naujų žmonių.\n\nViename komandos susitikime trisdešimt žmonių tai darė kartu. Vienas žmogus per dešimt minučių išsiuntė trisdešimt dvi žinutes. Vidurkis buvo dvidešimt. Kartu per dešimt minučių komanda pasiekė apie šešis šimtus žmonių. Įsivaizduok tai kiekvieną dieną. Kontaktai nustoja būti problema.\n\nTaigi nusistatyk laikmatį ir pirmyn. Skaičiuok savo žinutes. Tada iki rytojaus tęsk tuos pokalbius ir užduok savo klausimus, kad rastum poreikius.\n\nToliau, tie, kurie neatsako. Tu jau turi savo paveikslėlį. Nusiųsk jį. Dauguma žmonių atidaro paveikslėlį, net kai ignoruoja tekstą. Jei atidarė, bet neatsakė, pabandyk balso žinutę ar skambutį. Arba tiesiog su šypsena paklausk: „Kur slepiesi?“ Jei net neatidarė paveikslėlio, kol kas pažymėk kaip neaktyvų ir eik toliau.\n\nRitmas kiekvieną dieną tas pats: susikaupus, dieną, suskaičiuota.\n\nIr dar vienas dalykas apie mąstyseną. Sąrašų darymas, planavimas, stalo tvarkymas — tai nėra pinigus generuojančios veiklos. Pinigai ateina iš kalbėjimo su žmonėmis ir pokalbių judinimo į priekį. Neperkrauk savęs mintimis. Truputis veiksmo yra masinio veiksmo priešingybė. Po metų pamatysi, kad tai, kas atrodė daug, buvo tik pradžia.\n\nTavo užduotys: atlik vieną sprintą ir užsirašyk savo skaičių, tada nusiųsk paveikslėlį visiems, kurie neatsakė.",
+      "en": "Today we start with a sprint. Ten to fifteen minutes, everything off, and you message as many new people as you can.\n\nAt one team meeting, thirty people did this together. One person sent thirty-two messages in ten minutes. The average was twenty. Together, in ten minutes, the team reached around six hundred people. Imagine that every day. Contacts stop being a problem.\n\nSo set your timer and go. Count your messages. Then, until tomorrow, continue those conversations and ask your questions to find needs.\n\nNext, the non-responders. You already have your picture. Send it. Most people will open a picture even when they ignore text. If they opened it but didn't reply, try a voice note or a call, or simply ask, 'Where are you hiding?' with a smile. If they didn't even open the picture, mark them as inactive for now and move on.\n\nThe rhythm stays the same every day: focused, in the daytime, counted.\n\nAnd one more thing about mindset. Making lists, planning, organising your desk: those are not money-generating activities. Money comes from talking to people and moving conversations forward. Don't overthink it. A bit of action is the opposite of massive action. A year from now you'll see that what felt like a lot was only the beginning.\n\nYour tasks: do one sprint and write down your number, then send the picture to everyone who hasn't replied."
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Atlik 10–15 minučių sprintą",
+        "en": "Do a 10–15 minute sprint"
+       },
+       "minutes": 15,
+       "steps": {
+        "lt": [
+         "Viskas išjungta, laikmatis įjungtas",
+         "Rašyk naujiems žmonėms, kol suskambės",
+         "Užsirašyk savo skaičių"
+        ],
+        "en": [
+         "Everything off, timer on",
+         "Message new people until it rings",
+         "Write down your number"
+        ]
+       },
+       "deliverable": {
+        "lt": "Sprinto skaičius (tikslas 20–30).",
+        "en": "Sprint count (target 20–30)."
+       }
+      },
+      {
+       "title": {
+        "lt": "Follow-up su paveikslėliu neatsakiusiems",
+        "en": "Picture follow-up for non-responders"
+       },
+       "minutes": 20,
+       "steps": {
+        "lt": [
+         "Surask visus, kurie neatsakė",
+         "Nusiųsk paveikslėlį",
+         "Atidarė? Balso žinutė arba skambutis. Neatidarė? Pažymėk kaip neaktyvų"
+        ],
+        "en": [
+         "Find everyone who hasn't replied",
+         "Send the picture",
+         "Opened? Voice note or call. Not opened? Mark inactive"
+        ]
+       },
+       "deliverable": {
+        "lt": "Visi neatsakę gavo paveikslėlį; atidarymai ir atsakymai užrašyti.",
+        "en": "All non-responders received a picture; opens and replies noted."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d6s2",
+     "title": {
+      "lt": "Techniniai pagrindai, kurių reikia kiekvienam partneriui",
+      "en": "The technical basics every partner needs"
+     },
+     "video": {},
+     "slides": {
+      "lt": [
+       "Prisijunk prie savo Back Office",
+       "Tavo parduotuvės nuoroda + marketingo taisyklės",
+       "Užregistruok klientą ir partnerį",
+       "Turėk prezentaciją savo kompiuteryje",
+       "Zoom: perimk host teises ir dalinkis ekranu"
+      ],
+      "en": [
+       "Log in to your back office",
+       "Your own shop link + the marketing rules",
+       "Register a customer and a partner",
+       "Have the presentation on your computer",
+       "Zoom: take host and share your screen"
+      ]
+     },
+     "script": {
+      "lt": "Šis video praktinis. Yra penki techniniai pagrindai, kuriuos turi įvaldyti kiekvienas partneris, o nauji žmonės jų beveik niekada nežino. Jei juos moki, gali jų ir išmokyti.\n\nPirma: prisijunk prie savo Back Office. Žinok, kur kas yra: užsakymai, klientai, komanda, failų biblioteka.\n\nAntra: tavo parduotuvės nuoroda, zinzino.com ir po jos tavo ID. ID rasi Back Office prie savo vardo. Išsaugok ją telefone; žmonėms visada siųsk savo nuorodą. O Back Office dokumentų bibliotekoje surask oficialias prezentacijos skaidres ir „Marketing rules and ethic guidelines“. Vieną kartą perskaityk taisykles; jos pasako, ką gali ir ko negali sakyti.\n\nTrečia: mokėk užregistruoti klientą ir užregistruoti partnerį. Pasipraktikuok, kad galėtum tai daryti ramiai, kai žmogus sėdi šalia ar yra skambutyje.\n\nKetvirta: turėk kompanijos prezentaciją atsisiųstą į savo kompiuterį, paruoštą atidaryti bet kuriuo momentu.\n\nPenkta: Zoom. Mokėk pradėti susitikimą, perimti host teises ir dalintis ekranu su prezentacija. Skamba paprastai, bet tiek daug pirmų prezentacijų pasimeta techninėse problemose.\n\nKai moki visus penkis, gali parodyti naujam partneriui per dvidešimt minučių. Tai didelė dubliavimo dalis: ne tik tai, ką sakom, bet ir tai, kad kiekvienas tikrai moka pagrindus.\n\nIr prisimink šios programos struktūrą. Pirma ir antra dienos: tavo „kodėl“ ir tavo kontaktai. Trečia–penkta dienos: pokalbiai, poreikiai, kvietimai. Dabar: sistema ir prezentavimas. Žmonės visada nori pirma išbandyti savo būdą. Šis mastermind tiesiog sutrumpina tą etapą. Kiekvienas turi pats paragauti veiklų, o ne tik žiūrėti į profesionalus.\n\nTavo užduotis: pereik visus penkis pagrindus ir pažymėk kiekvieną, kai gali jį atlikti be pagalbos.",
+      "en": "This video is practical. There are five technical basics every partner has to master, and new people almost never know them. If you know them, you can teach them.\n\nOne: log in to your back office. Know where things are: orders, customers, team, the file library.\n\nTwo: your own shop link, zinzino.com followed by your ID. You find the ID in your back office next to your name. Save it in your phone; you always send people your own link. And in the back office document library, find the official presentation slides and the 'Marketing rules and ethic guidelines'. Read the rules once; they tell you what you may and may not say.\n\nThree: know how to register a customer and how to register a partner. Practise it, so you can do it calmly while someone is sitting next to you or on a call.\n\nFour: have the company presentation downloaded on your computer, ready to open at any moment.\n\nFive: Zoom. Know how to start a meeting, take host, and share your screen with the presentation. It sounds simple, but so many first presentations get lost in technical problems.\n\nWhen you can do all five, you can show a new partner in twenty minutes. That's a big part of duplication: not just what we say, but making sure everyone can actually do the basics.\n\nAnd remember the structure of this programme. Days one and two: your why and your contacts. Days three to five: conversations, needs, invitations. Now: the system and presenting. People always want to try their own way first. This mastermind simply shortens that phase. Everyone has to taste the activities themselves, not just watch the professionals.\n\nYour task: go through all five basics and tick each one off when you can do it without help."
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Patikrink penkis pagrindus",
+        "en": "Check the five basics"
+       },
+       "minutes": 30,
+       "steps": {
+        "lt": [
+         "Prisijungimas prie Back Office",
+         "Tavo parduotuvės nuoroda (zinzino.com/tavo ID) išsaugota telefone",
+         "Užregistruok klientą ir partnerį — mokėjimo duomenis visada įveda pats žmogus",
+         "Prezentacijos skaidrės ir Marketing rules surastos dokumentų bibliotekoje",
+         "Zoom: host teisės + ekrano dalinimasis"
+        ],
+        "en": [
+         "Back office login",
+         "Your shop link (zinzino.com/your ID) saved in your phone",
+         "Register a customer and a partner — the payment is always entered by the person themselves",
+         "Presentation slides and Marketing rules found in the document library",
+         "Zoom: host + screen share"
+        ]
+       },
+       "deliverable": {
+        "lt": "Visi penki atlikti; galėtum parodyti naujokui.",
+        "en": "All five done; you could show a newcomer."
+       }
+      }
+     ],
+     "links": [
+      {
+       "zp": 1498,
+       "title": {
+        "lt": "Sveiki atvykę į Back Office",
+        "en": "Welcome to the Back Office"
+       },
+       "min": 4
+      },
+      {
+       "zp": 1497,
+       "title": {
+        "lt": "Partnerio įrankiai Back Office",
+        "en": "Back Office partner tools"
+       },
+       "min": 6
+      },
+      {
+       "zp": 1492,
+       "title": {
+        "lt": "Kaip užregistruoti klientą",
+        "en": "How to enroll a new Customer"
+       },
+       "min": 2
+      },
+      {
+       "zp": 1786,
+       "title": {
+        "lt": "Kaip užregistruoti partnerį (ES)",
+        "en": "How to enroll a Partner (EU)"
+       },
+       "min": 5
+      }
+     ]
+    },
+    {
+     "id": "d6s3",
+     "title": {
+      "lt": "„Pirma noriu suprasti kompensacijų planą“",
+      "en": "'I want to understand the comp plan first'"
+     },
+     "video": {},
+     "slides": {
+      "lt": [
+       "Niekas nesupranta plano pirmą dieną — jis išmokstamas pakeliui",
+       "Tai gali reikšti „nesidomiu“ arba „man reikia laiko“",
+       "Nusiųsk „How do I get paid?“ (2 min.) — visą planą tik jei nori",
+       "Nustatyk follow-up datą",
+       "Jie gali pradėti kaip klientai"
+      ],
+      "en": [
+       "Nobody understands the plan on day one — it's learned along the way",
+       "It may mean 'not interested' or 'I need time'",
+       "Send 'How do I get paid?' (2 min) — full plan only if they want it",
+       "Set a follow-up date",
+       "They can start as a customer"
+      ]
+     },
+     "script": {
+      "lt": "Labai dažna situacija: kažkas sako: „Neregistruosiu, kol pilnai nesuprasiu kompensacijų plano.“\n\nPirma, atsipalaiduok. Beveik niekas pradžioje nesupranta viso kompensacijų plano. Lyderiai, kurie tai daro jau dešimt metų, pasakys, kad tik keli žmonės jį kada nors suprato iš karto. Tai dalykas, kurį išmoksti pakeliui, kai gauni pirmus komisinius.\n\nAntra, įsiklausyk, kas slypi už to sakinio. Kartais tai iš tikrųjų reiškia „nesidomiu“. Kartais — „man reikia laiko“. Abu variantai normalūs.\n\nTaigi štai ką darai. Nusiųsk jam trumpą oficialų video „How do I get paid?“. Jis trumpesnis nei dvi minutės. O jei nori visko, ir viso kompensacijų plano video. Paklausk: „Kiek laiko tau reikia jį peržiūrėti?“ Tada susitark dėl follow-up datos, pavyzdžiui, po dviejų savaičių, ir įsirašyk į kalendorių. Tuo tarpu jis gali tiesiog pradėti kaip klientas, pasidaryti testą ir išbandyti produktą. Daug partnerių pradėjo būtent taip.\n\nO jei pastebi, kad vieno žmogaus dvejonė tau atrodo didelis dalykas, tai paprastai reiškia, kad tavo srautas per mažas. Kai kalbi su pakankamai daug žmonių, vienas „dar ne“ tavęs visai nestresuoja. Atsakymas beveik visada tas pats: susisiek su daugiau žmonių.\n\nIr išmok verslą paaiškinti per vieną minutę, kad niekada neimprovizuotum: „Gauni platintojo teises ir uždirbi komisinius iš savo pardavimų. Jei nori kurti komandą, o tai nebūtina, uždirbi ir iš savo komandos pardavimų. O kad nereikėtų būti pardavėju, yra mokymai ir sistema, kaip šios dešimt dienų.“ Niekada nesakyk sumų iš galvos.\n\nTęsk savo kasdienį ciklą, kol jis taps įpročiu: kontaktas, ryšio užmezgimas, poreikio radimas, klausimas „Ar norėtum mano pagalbos?“, susitikimo suplanavimas ir skaičių užrašymas.\n\nTavo užduotis: parašyk savo trumpą atsakymą į klausimą apie kompensacijų planą ir vieną kartą pasipraktikuok jį garsiai.",
+      "en": "A very common situation: someone says, 'I won't register until I fully understand the compensation plan.'\n\nFirst, relax. Almost nobody understands the full compensation plan at the start. Leaders who've been doing this for ten years will tell you that only a handful of people ever understood it right away. It's something you learn along the way, as you earn your first commissions.\n\nSecond, listen to what's behind the sentence. Sometimes it really means 'I'm not interested.' Sometimes it means 'I need time.' Both are fine.\n\nSo here's what you do. Send them the short official video 'How do I get paid?', it's under two minutes, and if they want everything, the full compensation plan video. Ask: 'How much time do you need to look at it?' Then agree a follow-up date, for example in two weeks, and put it in your calendar. Meanwhile they can simply start as a customer, take the test and experience the product. Many partners started exactly like that.\n\nAnd if you notice that one person's hesitation feels like a big deal for you, that usually means your pipeline is too small. When you're talking to enough people, one 'not yet' doesn't stress you at all. The answer is almost always: contact more people.\n\nAnd learn the business in one minute, so you never improvise: 'You get distributor rights and earn commission on your own sales. If you want to build a team, and that's optional, you also earn on your team's sales. And so you don't have to be a salesperson, there's training and a system, like these ten days.' Never quote amounts from your head.\n\nKeep your daily cycle going until it becomes a habit: contact, build rapport, find the need, ask 'Would you like my help?', book a meeting, and record your numbers.\n\nYour task: write your own short answer to the comp plan question and practise it out loud once."
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Paruošk atsakymą apie kompensacijų planą",
+        "en": "Prepare your comp-plan answer"
+       },
+       "minutes": 15,
+       "steps": {
+        "lt": [
+         "Parašyk trumpą atsakymą savo žodžiais",
+         "Išsirink video, kurį siųsi",
+         "Pasipraktikuok garsiai"
+        ],
+        "en": [
+         "Write a short answer in your own words",
+         "Choose the video you'll send",
+         "Practise it out loud"
+        ]
+       },
+       "deliverable": {
+        "lt": "Parašytas atsakymas ir paruošta video nuoroda.",
+        "en": "Written answer and video link ready."
+       }
+      },
+      {
+       "title": {
+        "lt": "Išlaikyk kasdienį ciklą",
+        "en": "Keep the daily cycle"
+       },
+       "minutes": 30,
+       "steps": {
+        "lt": [
+         "Kontaktas, ryšys, poreikis, „Ar norėtum mano pagalbos?“",
+         "Suplanuok susitikimus",
+         "Užsirašyk savo skaičius"
+        ],
+        "en": [
+         "Contact, rapport, need, 'Would you like my help?'",
+         "Book meetings",
+         "Record your numbers"
+        ]
+       },
+       "deliverable": {
+        "lt": "Šiandienos skaičiai užrašyti.",
+        "en": "Today's numbers recorded."
+       }
+      }
+     ],
+     "links": [
+      {
+       "zp": 145,
+       "title": {
+        "lt": "Kaip man mokama? (trumpai)",
+        "en": "How do I get paid? (short)"
+       },
+       "min": 2,
+       "mp4": {
+        "lt": "https://cdn.zinzino.com/zinzino-play-videos/business/how-do-i-get-paid/how-do-i-get-paid-lt-lt.mp4"
+       }
+      },
+      {
+       "zp": 267,
+       "title": {
+        "lt": "Kompensacijų planas — pilnas, nebūtina (dabartinis planas)",
+        "en": "Compensation Plan — full, optional (current plan)"
+       },
+       "min": 40
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "lt": "„Proveržio grupė“ ir tavo pirma prezentacija",
+    "en": "The breakthrough group and your first presentation"
+   },
+   "goal": {
+    "lt": "Sukurk „proveržio grupę“ kasdieniams skaičiams, naudok iššūkius ir pripažinimą ir pasiruošk savo pirmai 15 minučių prezentacijai.",
+    "en": "Set up a daily-numbers breakthrough group, use challenges and recognition, and prepare your first 15-minute presentation."
+   },
+   "steps": [
+    {
+     "id": "d7s1",
+     "title": {
+      "lt": "„Proveržio grupė“",
+      "en": "The breakthrough group"
+     },
+     "video": {},
+     "slides": {
+      "lt": [
+       "Atskira grupė tiems, kurie įsipareigoja 90 dienų",
+       "Iki vidurnakčio: kontaktai, follow-up, prezentacijos, susitikimai, kvietimai",
+       "Nuliai irgi skelbiami",
+       "Kiekviename check-in pirma skaičiai",
+       "Lyderis mato ir padeda"
+      ],
+      "en": [
+       "A separate group for those committed to 90 days",
+       "By midnight: contacts, follow-ups, presentations, meetings, invitations",
+       "Zeros are posted too",
+       "Numbers first in every check-in",
+       "The leader sees and helps"
+      ]
+     },
+     "script": {
+      "lt": "Šiandien išmoksi sukurti grupę, kuri skatina kasdienį veiksmą. Mes ją vadinam „proveržio grupe“.\n\nTai atskira pokalbių grupė, tik tiems, kurie įsipareigoja devyniasdešimt dienų kasdieniam darbui. Ne visai tavo komandai. Tik norintiems, darantiems ir alkaniems.\n\nTaisyklės paprastos. Kiekvieną dieną iki vidurnakčio kiekvienas paskelbia savo skaičius: nauji kontaktai, follow-up, prezentacijos, suplanuoti susitikimai, kvietimai. Net jei nulis, skelbi nulį. Kiekviename check-in pirma eina skaičiai, o lyderis juos surašo į vieną bendrą lentelę, kurią mato visi. O jei praleidi kelias dienas, jokios dramos: tiesiog prisijungi prie kitos grupės.\n\nKodėl tai veikia? Nes niekam nereikia nieko barti. Skaičiai motyvuoja patys. Kai matai, kad kiti skelbia dvidešimt kontaktų, nenori skelbti nulio. O kaip lyderis tiksliai matai, kas juda, o kam reikia pagalbos.\n\nTai išsprendžia ir dažną problemą. Dažnai daugiausia laiko skiriam naujiems žmonėms, kurie daug nedaro, o mūsų aktyviausi žmonės gauna per mažai dėmesio. „Proveržio grupė“ leidžia daugiau laiko skirti tiems, kurie dirba.\n\nGali prisijungti prie „proveržio grupės“ savo komandoje arba pats sukurti ją net su dviem trim įsipareigojusiais partneriais. Pradėk nuo savęs: skelbk savo skaičius kiekvieną dieną, kad ir kas būtų.\n\nTavo užduotis: prisijunk prie „proveržio grupės“ arba sukurk ją, susitarkit dėl taisyklių ir šįvakar paskelbk savo pirmus skaičius.",
+      "en": "Today you learn how to create a group that drives daily action. We call it the breakthrough group.\n\nIt's a separate chat group, only for people who commit to ninety days of daily work. Not your whole team. Only the willing, the doing and the hungry.\n\nThe rules are simple. Every day, by midnight, everyone posts their numbers: new contacts, follow-ups, presentations, meetings booked, invitations. Even if it's zero, you post the zero. In every check-in, numbers come first, and the leader writes them into one shared table that everyone can see. And if you miss a few days, no drama: you simply join the next group.\n\nWhy does this work? Because nobody needs to scold anyone. The numbers motivate by themselves. When you see others posting twenty contacts, you don't want to post a zero. And as the leader, you can see exactly who is moving and who needs help.\n\nIt also solves a common problem. We often spend most of our time on new people who aren't doing much, and our most active people get too little attention. The breakthrough group lets you give more of your time to those who do the work.\n\nYou can join a breakthrough group in your team, or start one yourself with even two or three committed partners. Start with yourself: post your numbers every day, no matter what.\n\nYour task: join or create a breakthrough group, agree the rules, and post your first numbers tonight."
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Prisijunk prie „proveržio grupės“ arba sukurk ją",
+        "en": "Join or create a breakthrough group"
+       },
+       "minutes": 30,
+       "steps": {
+        "lt": [
+         "Sukurk pokalbių grupę tiems, kurie įsipareigoja 90 dienų",
+         "Susitarkit dėl 4–5 kasdienių skaičių",
+         "Taisyklės: skelbti iki vidurnakčio, nuliai irgi, kiekviename check-in pirma skaičiai",
+         "Lyderis: veda vieną bendrą skaičių lentelę"
+        ],
+        "en": [
+         "Create a chat group for those committing to 90 days",
+         "Agree the 4–5 daily numbers",
+         "Rules: post by midnight, zeros included, numbers first in every check-in",
+         "Leader: keep one shared numbers table"
+        ]
+       },
+       "deliverable": {
+        "lt": "Grupė su taisyklėmis ir paskelbti tavo pirmi skaičiai.",
+        "en": "A group with rules and your first numbers posted."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d7s2",
+     "title": {
+      "lt": "Iššūkiai ir pripažinimas",
+      "en": "Challenges and recognition"
+     },
+     "video": {},
+     "slides": {
+      "lt": [
+       "Visada turėk iššūkį: dienos, savaitės, mėnesio",
+       "Pasiūlyk savo komandai „90 dienų iššūkį“",
+       "Viešai pripažink proveržius",
+       "Leisk žmonėms įrašyti, kas jiems pasikeitė",
+       "Rezultatai pritraukia kitus"
+      ],
+      "en": [
+       "Always have a challenge: daily, weekly, monthly",
+       "Offer your team a 90-day challenge",
+       "Recognise breakthroughs publicly",
+       "Let people record what changed for them",
+       "Results attract others"
+      ]
+     },
+     "script": {
+      "lt": "Kad žmonės judėtų toliau, jiems reikia dviejų dalykų: iššūkio ir pripažinimo.\n\nIššūkis duoda energijos. Visada turėtų vykti bent vienas: dienos tikslas, savaitės tikslas, mėnesio tikslas. Ir tikslas visada yra veiklos skaičius, kurį kontroliuoji pats: kontaktai, prezentacijos, follow-up. Niekada ne rangas ir niekada ne „nusipirk ką nors, kad pasiektum rangą“. Rangai ateina tik iš tikrų klientų. Įsipareigojusiems partneriams labai gerai veikia „90 dienų iššūkis“. Devyniasdešimt dienų yra pakankamai ilgai, kad pamatytum tikrus rezultatus, ir pakankamai trumpai, kad išliktum susikaupęs.\n\nPripažinimas toks pat svarbus. Dauguma žmonių darbe ar namuose nesulaukia daug pripažinimo. Prisimink, tai vienas iš šešių poreikių. Kai kas nors tavo komandoje padaro proveržį — pirmas klientas, pirmi dešimt kontaktų per dieną, pirma prezentacija — švęsk tai. Viešai. Paprašyk jo įrašyti trumpą video apie tai, kas jam pasikeitė. Tai nieko nekainuoja, o reiškia labai daug.\n\nIr štai gražus šalutinis poveikis. Kai platesnė komanda grupėje mato rezultatus ir šventimą, kiti irgi nori prisijungti. Nieko nereikia stumti.\n\nPripažinimas veikia ir tau pačiam. Kiekvienos savaitės pabaigoje pažiūrėk į savo skaičius ir pripažink savo progresą. Ne tobulumą, o progresą.\n\nTavo užduotys: nusistatyk „90 dienų iššūkį“ su aiškiais skaičiais ir šią savaitę pripažink bent vieną žmogų, savo komandoje ar tarp klientų.",
+      "en": "People need two things to keep going: a challenge and recognition.\n\nA challenge gives energy. There should always be one running: a daily goal, a weekly goal, a monthly goal. And a goal is always an activity number you control yourself: contacts, presentations, follow-ups. Never a rank, and never 'buy something to reach a rank'. Ranks come only from real customers. For your committed partners, a ninety-day challenge works really well. Ninety days is long enough to see real results and short enough to stay focused.\n\nRecognition is just as important. Most people don't get much recognition at work or at home. Remember, it's one of the six needs. When someone in your team has a breakthrough, their first customer, their first ten contacts in a day, their first presentation, celebrate it. Publicly. Ask them to record a short video about what changed for them. It costs nothing and it means a lot.\n\nAnd here's the beautiful side effect. When the wider team sees the results and the celebration in the group, others want to join. Nobody has to be pushed.\n\nRecognition also works on yourself. At the end of each week, look at your own numbers and acknowledge your progress. Not perfection, progress.\n\nYour tasks: set yourself a ninety-day challenge with clear numbers, and recognise at least one person this week, in your team or among your customers."
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Nusistatyk savo „90 dienų iššūkį“",
+        "en": "Set your 90-day challenge"
+       },
+       "minutes": 15,
+       "steps": {
+        "lt": [
+         "Išsirink kasdienius skaičius, kuriuos pasieksi 90 dienų",
+         "Užsirašyk pradžios ir pabaigos datą",
+         "Pasidalink juo su savo sponsoriumi"
+        ],
+        "en": [
+         "Choose daily numbers you'll hit for 90 days",
+         "Write the start and end date",
+         "Share it with your sponsor"
+        ]
+       },
+       "deliverable": {
+        "lt": "Užrašytas „90 dienų iššūkis“, kuriuo pasidalinta su sponsoriumi.",
+        "en": "A written 90-day challenge shared with your sponsor."
+       }
+      },
+      {
+       "title": {
+        "lt": "Pripažink ką nors",
+        "en": "Recognise someone"
+       },
+       "minutes": 10,
+       "steps": {
+        "lt": [
+         "Surask vieną žmogų, kuris padarė progresą",
+         "Pasidžiauk tuo grupėje arba asmeniškai"
+        ],
+        "en": [
+         "Find one person who made progress",
+         "Celebrate it in the group or personally"
+        ]
+       },
+       "deliverable": {
+        "lt": "Vienas pripažinimas išreikštas.",
+        "en": "One recognition given."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d7s3",
+     "title": {
+      "lt": "Pasiruošk savo pirmai prezentacijai",
+      "en": "Prepare your first presentation"
+     },
+     "video": {},
+     "slides": {
+      "lt": [
+       "Produktas: 10 minučių · Verslas: 20 minučių — matomas laikmatis",
+       "Išsirink dalį, kuri tau sunkesnė",
+       "Tik oficialios skaidrės: gali praleisti skaidrę, bet niekada nepridėk savo „faktų“",
+       "Nesi tikras? „Geras klausimas, pasitikslinsiu.“",
+       "Grįžtamasis ryšys: viena pagyra + viena pataisa"
+      ],
+      "en": [
+       "Product: 10 minutes · Business: 20 minutes — visible timer",
+       "Choose the part that's harder for you",
+       "Official slides only: you may skip a slide, never add your own 'facts'",
+       "Not sure? 'Good question, I'll check.'",
+       "Feedback: one praise + one correction"
+      ]
+     },
+     "script": {
+      "lt": "Dabar tavo eilė prezentuoti. Ir taip, tu tai gali.\n\nYra dvi dalys, kurias gali prezentuoti: produktas, dešimt minučių, arba verslas, dvidešimt minučių. Štai taisyklė: išsirink dalį, kuri tau sunkesnė. Taip tu augi. Turėk matomą laikmatį; kai lieka trys minutės, kažkas pasako „trys“.\n\nPirma taisyklė: ką matau, tą sakau. Tik oficialios skaidrės iš Back Office dokumentų bibliotekos. Skaidrę praleisti gali. Perrašyti jos, pridėti savo „faktų“ ar kurti savo skaidrių negali. Antra taisyklė: nesakyk nieko, kuo nesi tikras. „Geras klausimas, pasitikslinsiu ir tau atsakysiu.“ Trečia taisyklė: galvok apie žmogų, ne apie save. Dėmesys trunka dešimt–penkiolika minučių, todėl kuo paprasčiau, tuo geriau. Viršiji laiką? Išmesk dvi skaidres.\n\nRepetuok su laikmačiu. Garsiai, ne mintyse. Vieną kartą nusifilmuok telefonu ir peržiūrėk. Jausis nepatogiai, bet tai greičiausias būdas tobulėti.\n\nTada prezentuok: savo sponsoriui, savo partneriui, mažai komandos narių grupei per Zoom. Grįžtamasis ryšys visada yra vienas dalykas, kuris buvo geras, ir vienas, kurį reikia pataisyti. O bet kokie teiginiai apie sveikatą ar pinigus tikrinami pirmiausia.\n\nPrisimink dubliavimo modelį, kurį išmoksi šio kurso pabaigoje: pirma žiūri, tada darai, kol kažkas žiūri, tada darai vienas. Šiandien pereini į antrą žingsnį.\n\nTavo užduotis: paruošk ir surepetuok penkiolikos minučių sunkesnės dalies prezentaciją, pristatyk ją bent vienam žmogui ir užsirašyk grįžtamąjį ryšį.",
+      "en": "Now it's your turn to present. And yes, you can do this.\n\nThere are two parts you can present: the product, ten minutes, or the business, twenty minutes. Here's the rule: choose the part that's harder for you. That's how you grow. Keep a visible timer; when three minutes are left, someone says 'three'.\n\nRule number one: what I see, I say. Official slides only, from the back office document library. You may skip a slide. You may not rewrite one, add your own 'facts' or build your own slides. Rule two: don't say anything you're not sure of. 'Good question, I'll check and come back to you.' Rule three: think about the person, not about yourself. Attention lasts ten to fifteen minutes, so simpler is better. Over time? Drop two slides.\n\nRehearse with a timer. Out loud, not in your head. Record yourself on your phone once and watch it back. It feels uncomfortable, but it's the fastest way to improve.\n\nThen present it: to your sponsor, to your partner, to a small group of teammates on Zoom. Feedback is always one thing that was good and one thing to correct, and any health or money statements are checked first.\n\nRemember the duplication model you'll learn at the end of this course: first you watch, then you do while someone watches, then you do it alone. Today you're moving into step two.\n\nYour task: prepare and rehearse a fifteen-minute presentation of the harder part, deliver it to at least one person, and write down the feedback."
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Paruošk 15 minučių prezentaciją",
+        "en": "Prepare a 15-minute presentation"
+       },
+       "minutes": 90,
+       "steps": {
+        "lt": [
+         "Išsirink sunkesnę dalį: produktas (10 min.) arba verslas (20 min.)",
+         "Atsidaryk oficialias skaidres",
+         "Perskaityk savo dalį garsiai su laikmačiu; antrą kartą įsirašyk ir perklausyk"
+        ],
+        "en": [
+         "Choose the harder part: product (10 min) or business (20 min)",
+         "Open the official slides",
+         "Read your part out loud with a timer; record the second run and listen back"
+        ]
+       },
+       "deliverable": {
+        "lt": "Tavo dalis surepetuota per jai skirtą laiką.",
+        "en": "Your part rehearsed within its time."
+       }
+      },
+      {
+       "title": {
+        "lt": "Prezentuok ir surink grįžtamąjį ryšį",
+        "en": "Present and collect feedback"
+       },
+       "minutes": 30,
+       "steps": {
+        "lt": [
+         "Prezentuok savo sponsoriui arba komandos nariams",
+         "Gauk vieną pagyrą + vieną pataisą (pirma teiginiai)",
+         "Užsirašyk grįžtamąjį ryšį"
+        ],
+        "en": [
+         "Present to your sponsor or teammates",
+         "Get one praise + one correction (statements first)",
+         "Write the feedback down"
+        ]
+       },
+       "deliverable": {
+        "lt": "Prezentacija pristatyta ir grįžtamojo ryšio užrašai išsaugoti.",
+        "en": "Presentation delivered and feedback notes saved."
+       }
+      }
+     ],
+     "links": [
+      {
+       "zp": 271,
+       "title": {
+        "lt": "Verslo prezentacija",
+        "en": "Business Presentation"
+       },
+       "min": 31
+      },
+      {
+       "zp": 86,
+       "title": {
+        "lt": "Balance koncepcija",
+        "en": "Balance Concept explained"
+       },
+       "min": 5,
+       "mp4": {
+        "lt": "https://cdn.zinzino.com/zinzino-play-videos/product/balance-concept/balance-concept-lt-lt.mp4"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "lt": "Paprasta prezentacija",
+    "en": "The simple presentation"
+   },
+   "goal": {
+    "lt": "Sukurk trumpą (15–20 min.), istorija paremtą prezentaciją, kurią galėtų nukopijuoti bet kuris naujas partneris.",
+    "en": "Build a short (15–20 min), story-driven presentation that any new partner can copy."
+   },
+   "steps": [
+    {
+     "id": "d8s1",
+     "title": {
+      "lt": "Pradėk nuo žmogaus ir nuo smalsumo",
+      "en": "Open with the person and with curiosity"
+     },
+     "video": {},
+     "slides": {
+      "lt": [
+       "Pradėk nuo žmogaus: jo darbas, gyvenimas, savijauta",
+       "Tavo istorija 4 sakiniais",
+       "Paklausk, kiek jis turi laiko: 10 ar 20 minučių",
+       "„Ar žinai savo omega-3 skaičių? Taip ar ne?“",
+       "Niekada nepradėk nuo baimės, ligų ar ligoninių"
+      ],
+      "en": [
+       "Start with the person: their work, life, how they feel",
+       "Your story in 4 sentences",
+       "Ask how much time they have: 10 or 20 minutes",
+       "'Do you know your omega-3 number? Yes or no?'",
+       "Never start with fear, illness or hospitals"
+      ]
+     },
+     "script": {
+      "lt": "Sukurkim prezentaciją, kuri veikia paprastiems žmonėms ir kurią gali nukopijuoti bet kas iš tavo komandos.\n\nJi prasideda dar prieš pirmą skaidrę. Pradėk nuo žmogaus. Ką jis veikia? Kaip jaučiasi dėl darbo, sveikatos, pinigų? Tada trumpai papasakok savo „prieš“ ir „po“. Taip atsiranda ryšys.\n\nUžduok vieną praktišką klausimą: „Kiek turi laiko?“ Jei dešimt minučių – duok trumpą versiją. Jei dvidešimt – pilną. Geriau jausti žmogų, nei visiems primesti vieną griežtą formatą.\n\nDabar pradėk temą, ir niekada ne nuo baimės. Jokių ligoninių, jokios ligų statistikos, jokių baisių istorijų. Pradėk nuo savęs, keturi sakiniai, ir gali pridėti: „Iš šono atrodžiau sveikas, bet nežinojau, kas vyksta viduje.“ Tada vienas klausimas: „Ar žinai savo omega-3 skaičių? Taip ar ne?“ Grupėje per Zoom paprašyk parašyti atsakymą į chat'ą ir palauk.\n\nBeveik niekas nežino. Ir būtent tame esmė: „Net jei atrodai sveikas, savo skaičiaus nežinai, kol jo nepamatuoji.“ Dabar jiems smalsu, ir tau nereikėjo nieko įtikinėti.\n\nIš čia pereini prie koncepcijos: savo balansą gali pamatuoti paprastu testu namuose.\n\nTavo užduotis: parašyk savo pradžią iš keturių sakinių ir pasipraktikuok su omega-3 klausimu.",
+      "en": "Let's build a presentation that works for ordinary people and that anyone in your team can copy.\n\nIt starts before the first slide. Start with the person. What do they do? How do they feel about their work, their health, their money? Then share your own before and after, briefly. That's rapport.\n\nAsk one practical question: 'How much time do you have?' If they have ten minutes, give the short version. If they have twenty, the full one. Reading the person is better than forcing one fixed format on everyone.\n\nNow open the topic, and never with fear. No hospitals, no illness statistics, no scary stories. Start with yourself, four sentences, and you can add: 'From the outside I looked healthy, but I didn't know what was going on inside.' Then one question: 'Do you know your omega-3 number? Yes or no?' In a group on Zoom, ask them to write it in the chat, and wait for the answers.\n\nAlmost nobody knows. And that's the whole point: 'Even if you look healthy, you don't know your number until you measure it.' Now they're curious, and you didn't have to convince them of anything.\n\nFrom there, you move into the concept: you can measure your balance with a simple test at home.\n\nYour task: write your four-sentence opening and practise it with the omega-3 question."
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Parašyk savo pradžią",
+        "en": "Write your opening"
+       },
+       "minutes": 15,
+       "steps": {
+        "lt": [
+         "Tavo istorija 4 sakiniais (jokių ligų, jokio „mane išgydė“)",
+         "Pridėk: „Ar žinai savo omega-3 skaičių?“",
+         "Pasakyk tai garsiai 3 kartus"
+        ],
+        "en": [
+         "Your story in 4 sentences (no illness, no 'it cured me')",
+         "Add: 'Do you know your omega-3 number?'",
+         "Say it out loud 3 times"
+        ]
+       },
+       "deliverable": {
+        "lt": "90 sekundžių pradžia, kurią gali pasakyti mintinai.",
+        "en": "A 90-second opening you can say from memory."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d8s2",
+     "title": {
+      "lt": "Koncepcija paprastais žodžiais",
+      "en": "The concept in plain words"
+     },
+     "video": {},
+     "slides": {
+      "lt": [
+       "Žinok savo skaičių – santykio skaidrę skaityk taip, kaip parašyta",
+       "Testas namuose → nepriklausoma laboratorija → tavo rezultatas",
+       "BalanceOil: sudėtis iš skaidrės",
+       "Vienintelis sakinys apie sveikatą: patvirtintas EPA/DHA teiginys",
+       "120 dienų, pakartotinis testas – „Mes nežadam – mes pamatuojam.“"
+      ],
+      "en": [
+       "Know your number — read the ratio slide as written",
+       "Home test → independent lab → your own result",
+       "BalanceOil: composition from the slide",
+       "The only health sentence: the approved EPA/DHA claim",
+       "120 days, retest — 'We don't promise, we measure'"
+      ]
+     },
+     "script": {
+      "lt": "Štai visa koncepcija paprastais žodžiais. Tokia paprasta, kad naujas partneris gali ją pasakyti, kelis kartus išgirdęs.\n\nŽinok savo skaičių. Dauguma žmonių žino savo svorį, gal kraujospūdį, bet ne savo omega-6 ir omega-3 balansą. Santykio skaidrę perskaityk tiksliai taip, kaip parašyta, o prie testų žemėlapio paklausk: „Kaip manai, kurioje grupėje esi tu?“\n\nTestas daromas namuose. Keli kraujo lašai iš piršto galiuko, išsiunčiami su kodu į nepriklausomą laboratoriją VITAS Norvegijoje. Gauni savo skaičius. Testuok, o ne spėliok. Gali pasakyti savo pirmo testo skaičių. Tik skaičių.\n\nTada BalanceOil: sudėtis iš skaidrės. Ir patvirtintų teiginių skaidrė, perskaityta žodis į žodį: „EPA ir DHA prisideda prie normalios širdies veiklos, kai per dieną suvartojama 250 mg EPA ir DHA.“ Tai vienintelis sakinys apie sveikatą. Nieko nepridedi: jokio „to neužtenka“, jokio „mūsų geresnis“.\n\nTada šimtas dvidešimt dienų: „Po šimto dvidešimties dienų pasitestuoji dar kartą ir palygini prieš ir po. Mes nežadam – mes pamatuojam.“\n\nIr užbaigi: „Ką išgirdai? Pasidaryk testą, sužinok savo skaičius ir nuspręsk, ką nori daryti toliau. O jei tavo skaičius jau geras, papasakok, ką darai. Gal mes pasimokysim iš tavęs.“ Ir paskutinis sakinys, visada: „Svarbu: tai maisto papildas. Jis negydo ligų ir nepakeičia vaistų.“ Visa kita – formos, mokslas, kainos, kiti produktai – tik jei kas nors paklausia.\n\nTavo užduotis: pasipraktikuok šią dešimties minučių produkto dalį su oficialiomis skaidrėmis ir laikmačiu.",
+      "en": "Here's the whole concept in plain words. Simple enough that a new partner can say it after hearing it a few times.\n\nKnow your number. Most people know their weight, maybe their blood pressure, but not their omega-6 to omega-3 balance. Read the ratio slide exactly as it is written, and at the test map ask: 'Which group do you think you're in?'\n\nThe test is done at home. A few drops of blood from a fingertip, sent with a code to an independent laboratory, VITAS in Norway. You get your own numbers. Test, don't guess. You may say your own first test number. Just the number.\n\nThen BalanceOil: the composition from the slide. And the approved claims slide, read word for word: 'EPA and DHA contribute to the normal function of the heart, with a daily intake of 250 milligrams of EPA and DHA.' That is the only health sentence. Nothing added: not 'that's not enough', not 'ours is better'.\n\nThen a hundred and twenty days: 'After a hundred and twenty days you test again and compare before and after. We don't promise, we measure.'\n\nAnd you close: 'What did you hear? Take the test, find out your numbers and decide what you want to do next. And if your number is already good, tell us what you do. Maybe we'll learn from you.' And the last sentence, always: 'Important: this is a food supplement. It does not cure diseases and does not replace medicines.' Everything else, the forms, the science, prices, other products, only if someone asks.\n\nYour task: practise this ten-minute product part with the official slides and a timer."
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Repetuok 10 minučių produkto dalį",
+        "en": "Rehearse the 10-minute product part"
+       },
+       "minutes": 25,
+       "steps": {
+        "lt": [
+         "Istorija + omega-3 klausimas → santykio skaidrė → testas → BalanceOil + patvirtintas teiginys → 120 dienų → uždarymas",
+         "Baik žodžiais: „Tai maisto papildas. Jis negydo ligų ir nepakeičia vaistų.“",
+         "Pasimatuok laiką: 10 minučių"
+        ],
+        "en": [
+         "Story + omega-3 question → ratio slide → test → BalanceOil + approved claim → 120 days → close",
+         "End with: 'This is a food supplement. It does not cure diseases and does not replace medicines.'",
+         "Time it: 10 minutes"
+        ]
+       },
+       "deliverable": {
+        "lt": "Produkto dalis pristatyta per 10 minučių su baigiamuoju sakiniu.",
+        "en": "The product part delivered in 10 minutes with the closing sentence."
+       }
+      }
+     ],
+     "links": [
+      {
+       "zp": 86,
+       "title": {
+        "lt": "Balance koncepcija",
+        "en": "Balance Concept explained"
+       },
+       "min": 5,
+       "mp4": {
+        "lt": "https://cdn.zinzino.com/zinzino-play-videos/product/balance-concept/balance-concept-lt-lt.mp4"
+       }
+      },
+      {
+       "zp": 143,
+       "title": {
+        "lt": "Kaip pasidaryti BalanceTest",
+        "en": "How to take the BalanceTest"
+       },
+       "min": 2,
+       "mp4": {
+        "lt": "https://cdn.zinzino.com/zinzino-play-videos/product/how-to-take-the-balance-test/how-to-take-the-balance-test-lt-lt.mp4"
+       }
+      },
+      {
+       "zp": 1326,
+       "title": {
+        "lt": "Kaip skaityti BalanceTest rodiklius",
+        "en": "Reading the BalanceTest markers"
+       },
+       "min": 2,
+       "mp4": {
+        "lt": "https://cdn.zinzino.com/zinzino-play-videos/product/reading-the-balance-test-markers/reading-the-balance-test-markers-lt-lt.mp4"
+       }
+      }
+     ]
+    },
+    {
+     "id": "d8s3",
+     "title": {
+      "lt": "Dešimt kartų paprasčiau – ir verslo dalis",
+      "en": "Ten times simpler — and the business part"
+     },
+     "video": {},
+     "slides": {
+      "lt": [
+       "Taip paprasta, kad kiekvienas partneris galėtų pakartoti",
+       "Pirma tavo istorija, paskui tavo skaičiai",
+       "Verslas: atvirai – tinklinė prekyba su komanda, jokių sumų",
+       "„Kiek tu uždirbi?“ → oficialus pajamų atskleidimas",
+       "Paprastos prezentacijos sukuria daugiau pristatančiųjų"
+      ],
+      "en": [
+       "Simple enough for every partner to repeat",
+       "Your story first, your numbers second",
+       "Business: openly direct selling with a team — no amounts",
+       "'How much do you earn?' → the official income disclosure",
+       "Simple decks create more presenters"
+      ]
+     },
+     "script": {
+      "lt": "Štai vienas vertingiausių atsiliepimų visoje šioje programoje: kai savo prezentaciją padarei paprastą, padaryk ją dešimt kartų paprastesnę.\n\nDaug pristatančiųjų yra labai profesionalūs, bet rodo per daug: techniniai terminai, visi skaičiai, rangai, pinigai, komandų schemos. Paprastam žmogui tai skamba kaip didelis spaudimas, ir jis nori išeiti. Žmonės prisijungia dėl istorijos, su kuria save sieja, o ne dėl lentelės.\n\nTodėl verslo dalis, dvidešimt minučių, yra sąžininga ir paprasta. Pirma paklausk: „Parašyk į chat'ą vieną žodį: ko norėtum daugiau savo gyvenime?“ Ir sustok. Leisk jiems parašyti. Tada tavo istorija apie verslą, kodėl tu čia, be titulų ir be sumų. Tada kompanija ir modelis, tik tai, kas yra skaidrėje: žmonės perka produktus, kuriuos naudoja kasdien; tu neturi parduotuvės, nesamdai darbuotojų ir nelaikai sandėlio. Tada kaip uždirbama: oficiali atlygio plano skaidrė, perskaityta taip, kaip parašyta, o šalia – oficialus pajamų atskleidimas. Pasakyk atvirai: „Taip, tai tinklinė prekyba.“ Tai verslas su komanda. Jokių sumų iš galvos, jokio „jei turėtum šimtą partnerių“. Tada kaip pradėti, ir aiškiai: „Jei mėgsti savo darbą ir nenori būti partneriu, gali būti tiesiog klientas.“\n\nO kai kas nors paklausia „Kiek tu uždirbi?“, skaičiaus nesakai, net ir mažo: „Pajamos labai skiriasi ir priklauso nuo to, kiek ir kaip dirbi. Zinzino skelbia oficialų pajamų atskleidimą. Parodysiu, ką partneriai realiai uždirba skirtinguose lygiuose. Aš esu pradžioje ir dar mokausi.“ Tada parodyk dokumentą.\n\nKodėl tai taip svarbu? Dubliavimas. Kai prezentacija sudėtinga, komandoje pristato tik du ar trys žmonės. Kai ji paprasta, kiekvienas naujas partneris galvoja: „Aš irgi galiu.“ Ir taip komanda auga, net jei tu nesi kiekviename susitikime.\n\nTavo užduotys: supaprastink savo prezentaciją iki penkiolikos–dvidešimties minučių su tavo istorija pradžioje ir nusiųsk naujam partneriui trumpą, paprastą prezentacijos vaizdo įrašą, iš kurio jis galėtų mokytis.",
+      "en": "Here's one of the most valuable pieces of feedback in this whole programme: once you've made your presentation simple, make it ten times simpler.\n\nMany presenters are very professional, but they show too much: technical terms, every number, ranks, money, team charts. For an ordinary person that sounds like a lot of pressure, and they want to leave. People join because of a story they relate to, not because of a table.\n\nSo the business part, twenty minutes, is honest and simple. First ask: 'Write one word in the chat: what would you like more of in your life?' And stop. Let them write. Then your story about the business, why you're here, no titles and no amounts. Then the company and the model, only what's on the slide: people buy products they use every day; you don't run a shop, hire staff or keep a warehouse. Then how you earn: the official compensation slide, read as written, with the official income disclosure next to it. Say it openly: this is a direct selling business with a team. No sums from your head, no 'if you had a hundred partners'. Then how to start, and clearly: 'If you love your job and don't want to be a partner, you can simply be a customer.'\n\nAnd when someone asks 'How much do you earn?', you don't give a number, not even a small one: 'Income varies a lot and depends on how much and how you work. Zinzino publishes an official income disclosure. I'll show you what partners really earn at different levels. I'm at the beginning and still learning.' Then show the document.\n\nWhy does this matter so much? Duplication. When a presentation is complex, only two or three people in a team ever present. When it's simple, every new partner thinks, 'I can do this too.' And that's how a team grows without you being in every meeting.\n\nYour tasks: simplify your presentation to fifteen to twenty minutes with your story at the start, and send a short, simple presentation video to a new partner they can learn from."
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Supaprastink savo prezentaciją",
+        "en": "Simplify your presentation"
+       },
+       "minutes": 90,
+       "steps": {
+        "lt": [
+         "Produktas 10 min.: istorija, klausimas, santykis, testas, BalanceOil, 120 dienų, baigiamasis sakinys",
+         "Verslas 20 min.: „ko nori?“, tavo istorija, modelis, oficiali atlygio plano skaidrė + pajamų atskleidimas, kaip pradėti",
+         "Jokių sumų, jokių rangų, jokio „jei turėtum 100 partnerių“",
+         "Pasimatuok abiejų dalių laiką"
+        ],
+        "en": [
+         "Product 10 min: story, question, ratio, test, BalanceOil, 120 days, closing sentence",
+         "Business 20 min: 'what do you want?', your story, model, official comp slide + income disclosure, how to start",
+         "No amounts, no ranks, no 'if you had 100 partners'",
+         "Time both parts"
+        ]
+       },
+       "deliverable": {
+        "lt": "Abi dalys per 30 minučių, tik su oficialiomis skaidrėmis.",
+        "en": "Both parts within 30 minutes, with official slides only."
+       }
+      },
+      {
+       "title": {
+        "lt": "Duok naujam partneriui pavyzdį kopijuoti",
+        "en": "Give a new partner a model to copy"
+       },
+       "minutes": 30,
+       "steps": {
+        "lt": [
+         "Išsirink arba įrašyk trumpą, paprastą prezentaciją",
+         "Nusiųsk ją naujam partneriui, kad peržiūrėtų kelis kartus"
+        ],
+        "en": [
+         "Choose or record a short, simple presentation",
+         "Send it to a new partner to watch several times"
+        ]
+       },
+       "deliverable": {
+        "lt": "Paprasta pavyzdinė prezentacija nusiųsta bent vienam partneriui.",
+        "en": "A simple model presentation sent to at least one partner."
+       }
+      }
+     ],
+     "links": [
+      {
+       "zp": 145,
+       "title": {
+        "lt": "Kaip man mokama? (trumpai)",
+        "en": "How do I get paid? (short)"
+       },
+       "min": 2,
+       "mp4": {
+        "lt": "https://cdn.zinzino.com/zinzino-play-videos/business/how-do-i-get-paid/how-do-i-get-paid-lt-lt.mp4"
+       }
+      },
+      {
+       "zp": 271,
+       "title": {
+        "lt": "Verslo prezentacija",
+        "en": "Business Presentation"
+       },
+       "min": 31
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "lt": "Istorijos, du keliai ir klausimai apie sveikatą",
+    "en": "Stories, the two paths and health questions"
+   },
+   "goal": {
+    "lt": "Pasakok trumpas tikras istorijas, pasiūlyk kliento arba partnerio kelią ir saugiai atsakyk į klausimus apie sveikatą be gydymo teiginių.",
+    "en": "Tell short real stories, offer the customer or partner path, and answer health questions safely without cure claims."
+   },
+   "steps": [
+    {
+     "id": "d9s1",
+     "title": {
+      "lt": "Istorijos laimi širdis",
+      "en": "Stories win hearts"
+     },
+     "video": {},
+     "slides": {
+      "lt": [
+       "Kiekvienam susitikimui turėk paruoštas 2–3 istorijas",
+       "Prieš → testas → kas pasikeitė",
+       "Kitų žmonių istorijos – tik su raštišku sutikimu",
+       "Jokių gydymo teiginių – niekada: „Kiekvieno rezultatas skirtingas“",
+       "Kantrus follow-up – irgi istorija"
+      ],
+      "en": [
+       "Have 2–3 stories ready for every meeting",
+       "Before → the test → what changed",
+       "Other people's stories only with written consent",
+       "No cure claims — ever: 'Everyone's result is different'",
+       "Patient follow-up is a story too"
+      ]
+     },
+     "script": {
+      "lt": "Svarbiausia prezentacijos dalis nėra skaidrė. Tai gera istorija.\n\nKiekvienam susitikimui turėk paruoštas dvi ar tris istorijas. Savo: kaip atradai produktą ir kodėl prisijungei. Ir vieną ar dvi iš klientų ar partnerių, visada su jų leidimu. Kiekviena istorija eina ta pačia paprasta linija: situacija prieš, testas ir kas pasikeitė.\n\nKiekviena istorija – trumpiau nei dvi minutės. Ir būk atsargus su žodžiais. Niekada „mane išgydė“, „padėjo nuo“, „praėjo“. Kalbi tik apie tai, ką jauti ir ką matai: „Mano pirmas testas parodė tokį skaičių. Po šimto dvidešimties dienų – tokį.“ Ir baigi: „Tai mano patirtis. Kiekvieno rezultatas skirtingas.“ Kitų žmonių istorijos – tik su jų raštišku sutikimu ir be ligų pavadinimų.\n\nYra ir kita istorijų rūšis, kurią verta pasakoti. Daug lyderių šiame versle prisijungė tik po to, kai kažkas kantriai darė su jais follow-up ilgą laiką – kas kelis mėnesius, kartais metų metus. Niekada nespaudė, tik draugiškai: „Kaip sekasi? Kas naujo?“, kol atėjo tinkamas laikas. Tai pasako tavo kandidatams kai ką svarbaus: tau rūpi santykis, o ne greitas pardavimas.\n\nIš to – užduotis. Sudaryk sąrašą visų, kurie pasakė „ne“ arba „ne dabar“. Pasižymėk, kada paskutinį kartą kalbėjot. Ir suplanuok kitą kontaktą po trijų mėnesių. Kai susisieksi, pirma pasidomėk jais. Iškart nepristatinėk.\n\nTavo užduotys: parašyk ir pasimatuok dvi istorijas ir sudaryk savo trijų mėnesių follow-up sąrašą.",
+      "en": "The most important part of a presentation isn't a slide. It's a good story.\n\nHave two or three stories ready for every meeting. Your own: how you found the product and why you joined. And one or two from customers or partners, always with their permission. Each story follows the same simple line: the situation before, the test, and what changed.\n\nKeep each story under two minutes. And be careful with words. Never 'it cured me', 'it helped with', 'it went away'. You talk only about what you feel and what you see: 'My first test showed this number. After a hundred and twenty days it showed this.' And end with: 'That's my experience. Everyone's result is different.' Other people's stories only with their written consent, without names of illnesses.\n\nHere's another kind of story worth telling. Many leaders in this business only joined after someone followed up with them patiently for a long time, every few months, sometimes for years. Never pushy, just a friendly, 'How are you? What's new?' until the timing was right. That tells your prospects something important: you're in it for the relationship, not a quick sale.\n\nWhich leads to a task. Make a list of everyone who said no or not now. Note when you last spoke. And schedule the next contact three months later. When you reach out, show interest in them first. Don't pitch straight away.\n\nYour tasks: write and time two stories, and build your three-month follow-up list."
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Paruošk 2–3 istorijas",
+        "en": "Prepare 2–3 stories"
+       },
+       "minutes": 45,
+       "steps": {
+        "lt": [
+         "Parašyk savo istoriją (prieš, testas, pokytis)",
+         "Parašyk 1–2 klientų istorijas su sutikimu",
+         "Papasakok kiekvieną garsiai, trumpiau nei per 3 minutes"
+        ],
+        "en": [
+         "Write your own story (before, test, change)",
+         "Write 1–2 customer stories with consent",
+         "Tell each one out loud, under 3 minutes"
+        ]
+       },
+       "deliverable": {
+        "lt": "Bent dvi istorijos, kiekviena papasakota trumpiau nei per 3 minutes.",
+        "en": "At least two stories, each told in under 3 minutes."
+       }
+      },
+      {
+       "title": {
+        "lt": "Sudaryk 3 mėnesių follow-up sąrašą",
+        "en": "Build a 3-month follow-up list"
+       },
+       "minutes": 30,
+       "steps": {
+        "lt": [
+         "Surašyk visus, kurie pasakė „ne“ arba „ne dabar“",
+         "Pasižymėk paskutinio kontakto datą",
+         "Suplanuok kitą kontaktą po 3 mėnesių"
+        ],
+        "en": [
+         "List everyone who said no or not now",
+         "Note the last contact date",
+         "Schedule the next contact in 3 months"
+        ]
+       },
+       "deliverable": {
+        "lt": "Bent 10 žmonių su kitais kontaktais tavo kalendoriuje.",
+        "en": "At least 10 people with next contacts in your calendar."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d9s2",
+     "title": {
+      "lt": "„Aš jau vartoju žuvų taukus“ ir uždarymas",
+      "en": "'I already take fish oil' and the close"
+     },
+     "video": {},
+     "slides": {
+      "lt": [
+       "Nesiginčyk – pasiūlyk testą",
+       "Testas parodo, ar jų dabartinis produktas veikia",
+       "Trys pasirinkimai, visi gerai: nieko · testas ir produktas · pažiūrėti verslą",
+       "„Man viskas gerai, jei pasakysi ne“",
+       "Kiekvienas svečias išeina su skambučio laiku"
+      ],
+      "en": [
+       "Don't argue — offer a test",
+       "The test shows whether their current product works",
+       "Three choices, all fine: nothing · test and product · look at the business",
+       "'I'm fine if you say no'",
+       "Every guest leaves with a call time"
+      ]
+     },
+     "script": {
+      "lt": "Šiame vaizdo įraše du dalykai: dažniausias prieštaravimas dėl produkto ir kaip užbaigti prezentaciją.\n\nPrieštaravimas: „Aš jau vartoju žuvų taukus.“ Puiku! Nesiginčyk ir nekritikuok jų produkto. Tiesiog pasakyk: „Šaunu, kad tau tai rūpi. Gal nori pažiūrėti, ar jie veikia? Pasitestuokim.“ Testas atsako į klausimą už tave. Jei balansas jau geras – nuostabu. Jei ne, jie norės sužinoti kodėl.\n\nDabar prezentacijos pabaiga, svarbiausios trys minutės. Pirma: „Ką išgirdai? Kas tau labiausiai patiko?“ Ir palauk. Tyla – normalu. Tada: „Turite tris pasirinkimus, ir visi trys yra gerai. Nieko nedaryti – visiškai normalu. Pasidaryti testą ir išbandyti produktą. Arba pažiūrėti verslą. Kas tau artimiau?“ Tada: „Man tikrai viskas gerai, jei pasakysi ne. Tiesiog noriu žinoti, kas tau tinka.“ O savo svečiui: „Ačiū, kad atėjai! Paskambinsiu rytoj. Kada patogiau – per pietus ar vakare?“ Svečias be skambučio laiko reiškia, kad prezentacija nebaigta.\n\nJei klausia apie pinigų grąžinimo garantiją ar nemokamus produktus, pirma pasitikrink galiojančias oficialias sąlygas, o nemokamus produktus minėk tik kartu su jų sąlygomis, tiksliai kaip oficialioje skaidrėje.\n\nTavo užduotis: pasipraktikuok abu: atsakymą apie žuvų taukus ir uždarymą su dviem keliais. Sakyk juos garsiai, kol skambės natūraliai.",
+      "en": "Two things in this video: the most common product objection, and how to close a presentation.\n\nThe objection: 'I already take fish oil.' Great! Don't argue and don't criticise their product. Just say: 'That's great that you care about it. Would you like to see whether it's working? Let's test it.' The test answers the question for you. If their balance is already good, wonderful. If not, they'll want to know why.\n\nNow, the end of the presentation, the most important three minutes. First: 'What did you hear? What did you like most?' And wait. Silence is fine. Then: 'You have three choices, and all three are fine. Do nothing, completely normal. Take the test and try the product. Or look at the business. Which is closer to you?' Then: 'I'm really fine if you say no. I just want to know what suits you.' And to your own guest: 'Thanks for coming! I'll call you tomorrow. Is lunchtime or evening better?' A guest without a call time means the presentation isn't finished.\n\nIf they ask about the money-back guarantee or free products, check the current official terms first, and only mention free products together with their conditions, exactly as on the official slide.\n\nYour task: practise both: the fish-oil answer and the two-path close. Say them out loud until they feel natural."
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Pasipraktikuok atsakymą apie žuvų taukus",
+        "en": "Practise the fish-oil answer"
+       },
+       "minutes": 10,
+       "steps": {
+        "lt": [
+         "Išmok: „Gal nori pažiūrėti, ar jie veikia? Pasitestuokim.“",
+         "Vieną kartą suvaidink su partneriu"
+        ],
+        "en": [
+         "Learn: 'Would you like to see whether it's working? Let's test it.'",
+         "Role-play it once with a partner"
+        ]
+       },
+       "deliverable": {
+        "lt": "Atsakymas išbandytas vaidinant.",
+        "en": "Answer practised in a role-play."
+       }
+      },
+      {
+       "title": {
+        "lt": "Pasipraktikuok uždarymą",
+        "en": "Practise the close"
+       },
+       "minutes": 15,
+       "steps": {
+        "lt": [
+         "„Ką išgirdai? Kas tau labiausiai patiko?“",
+         "„Turite tris pasirinkimus, ir visi trys yra gerai“ – „Kas tau artimiau?“",
+         "Leidimas pasakyti ne + skambučio laikas kiekvienam svečiui"
+        ],
+        "en": [
+         "'What did you hear? What did you like most?'",
+         "Three choices — all fine — 'Which is closer to you?'",
+         "Permission to say no + a call time for every guest"
+        ]
+       },
+       "deliverable": {
+        "lt": "Uždarymą gali pasakyti mintinai.",
+        "en": "You can deliver the close from memory."
+       }
+      }
+     ],
+     "links": [
+      {
+       "zp": 1500,
+       "title": {
+        "lt": "Zinzino4Free paaiškinimas",
+        "en": "Zinzino4Free explained"
+       },
+       "min": 2
+      }
+     ]
+    },
+    {
+     "id": "d9s3",
+     "title": {
+      "lt": "Klausimai apie sveikatą: „Tai maistas, ne vaistas“",
+      "en": "Health questions: 'It's food, not medicine'"
+     },
+     "video": {},
+     "slides": {
+      "lt": [
+       "„Kai yra liga ir vaistai, sprendžia tik jūsų gydytojas“",
+       "Mes apie ligas nepatariame – paaiškinam testą ir produktą",
+       "Kaip vartoti: visada pagal etiketę",
+       "Niekada: ligų pavadinimai, dozės, vaikai, nėštumas",
+       "Sveikata niekada nėra argumentas"
+      ],
+      "en": [
+       "'When there's illness and medicine, only your doctor decides'",
+       "We don't advise on illnesses — we explain the test and the product",
+       "How to use: always according to the label",
+       "Never: illness names, doses, children, pregnancy",
+       "Health is never an argument"
+      ]
+     },
+     "script": {
+      "lt": "Anksčiau ar vėliau kas nors paklaus: „Mano mama sunkiai serga. Ar ji gali tai vartoti?“ Tai, kaip atsakai, labai svarbu – tam žmogui ir tau, nes teiginiai apie sveikatą gali atnešti rimtų teisinių problemų.\n\nIšmok šį sakinį: „Aš ne gydytojas. Tai maistas, ne vaistas.“ Pasakyk aiškiai ir ramiai.\n\nIr paruoštas atsakymas, žodis į žodį: „Ačiū, kad klausiate. Matau, kad jums rūpi. Kai yra liga ir vaistai, sprendžia tik jūsų gydytojas. Mes apie ligas nepatariame. Galiu papasakoti, ką matuoja testas ir kas yra produkte.“ Jei kas nors pasidalina savo sveikatos istorija: „Ačiū, kad pasidalinot. Kiekvieno patirtis skirtinga, ir mes nežadam rezultatų. Todėl ir testuojam.“ Ir eini toliau. Jokių dozių, jokių „protokolų“, jokių kitų žmonių pavyzdžių. Jei tavo svečias yra gydytojas, neaiškink mokslo; pasiūlyk susitikimą su savo sponsoriumi, kuris turi oficialią medžiagą specialistams.\n\nNiekada nesakyk, kad produktas gydo, išgydo ar apsaugo nuo ligos. Jokių ligų pavadinimų šalia produkto, nieko apie vaikų diagnozes, nėštumą, vėžį ir panašiai. Kaip vartoti? „Pagal etiketę.“ O jei pats dirbi sveikatos srityje: žmonės tavimi pasitiki, ir būtent todėl čia nekalbi apie ligas ar dozes iš savo darbo.\n\nIr niekada nenaudok sveikatos kaip argumento: jokio „kodėl ne, jei tavo sveikata prasta?“, jokio „tavo mamai to reikia“. Kai kažkas artimas serga, palinki jiems stiprybės, ir tą dieną apie produktą nekalbi.\n\nPaskutinis dalykas: būk aktyvus kiekvieną dieną. Vienas kontaktas, vienas skambutis, vienas knygos puslapis, viena minutė mankštos. Žmonės seka tais, kurie matomai gyvena taip, kaip kalba.\n\nTavo užduotys: išmok atsakymą apie sveikatą mintinai ir vieną kartą jį suvaidink. Ir pradėk septynių dienų dienos minimumo žurnalą.",
+      "en": "Sooner or later someone will ask: 'My mother has a serious illness. Can she use this?' How you answer matters a lot, for that person and for you, because health claims can bring serious legal trouble.\n\nLearn this line: 'I'm not a doctor. This is food, not medicine.' Say it clearly and calmly.\n\nAnd the prepared answer, word for word: 'Thank you for asking. I can see you care. When there's an illness and medicines, only your doctor decides. We don't advise on illnesses. I can tell you what the test measures and what's in the product.' If someone shares their health story: 'Thank you for sharing. Everyone's experience is different and we don't promise results. That's why we test.' And you move on. No doses, no 'protocols', no other people's examples. If your guest is a doctor, don't explain science; offer a meeting with your sponsor, who has the official material for professionals.\n\nNever say a product treats, cures or prevents a disease. No illness names next to the product, nothing about children's diagnoses, pregnancy, cancer and the like. How to use it? 'According to the label.' And if you work in healthcare yourself: people trust you, which is exactly why you don't talk about illnesses or doses from your work here.\n\nAnd never use health as an argument: not 'why not, if your health is poor?', not 'your mum needs this'. When someone close to them is ill, you wish them well, and that day you don't talk about the product.\n\nLast thing: be active every day. One contact, one call, one page of a book, one minute of exercise. People follow those who visibly live what they talk about.\n\nYour tasks: learn the health answer by heart and role-play it once. And start a seven-day log of your daily minimum."
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Išmok atsakymą apie sveikatą",
+        "en": "Learn the health answer"
+       },
+       "minutes": 20,
+       "steps": {
+        "lt": [
+         "Išmok paruoštą atsakymą žodis į žodį",
+         "Išmok atsakymą į svečio sveikatos istoriją",
+         "Abu vieną kartą suvaidink"
+        ],
+        "en": [
+         "Learn the prepared answer word for word",
+         "Learn the answer to a guest's health story",
+         "Role-play both once"
+        ]
+       },
+       "deliverable": {
+        "lt": "Atsakymas išmoktas mintinai ir vieną kartą išbandytas.",
+        "en": "Answer known by heart and practised once."
+       }
+      },
+      {
+       "title": {
+        "lt": "Pradėk dienos minimumo žurnalą",
+        "en": "Start a daily-minimum log"
+       },
+       "minutes": 10,
+       "steps": {
+        "lt": [
+         "Kasdien: vienas kontaktas ar skambutis, vienas puslapis, viena minutė mankštos",
+         "Užsirašyk kiekvieną vakarą 7 dienas"
+        ],
+        "en": [
+         "Each day: one contact or call, one page, one minute of exercise",
+         "Log it every evening for 7 days"
+        ]
+       },
+       "deliverable": {
+        "lt": "Pradėtas 7 dienų žurnalas.",
+        "en": "A 7-day log started."
+       }
+      }
+     ],
+     "links": [
+      {
+       "zp": 1107,
+       "title": {
+        "lt": "Atsiliepimai ir sveikatos teiginiai",
+        "en": "Testimonials & health claims"
+       },
+       "min": 12
+      }
+     ]
+    },
+    {
+     "id": "d9s4",
+     "title": {
+      "lt": "Sakyk / nesakyk – saugumo sąrašas",
+      "en": "Say / don't say — the safety list"
+     },
+     "video": {},
+     "slides": {
+      "lt": [
+       "Maisto papildas – niekada „gydo“, „padeda nuo“, „apsaugo nuo“",
+       "Vienintelis sakinys apie sveikatą: patvirtintas EPA/DHA teiginys",
+       "Jokių pajamų sumų – parodyk oficialų pajamų atskleidimą",
+       "„Taip, tai tinklinė prekyba.“ · niekada neslėpk, su kuo dirbi",
+       "DI – tik juodraščiams · kortelių duomenys ir slaptažodžiai: niekada"
+      ],
+      "en": [
+       "Food supplement — never 'cures', 'helps with', 'prevents'",
+       "Only health sentence: the approved EPA/DHA claim",
+       "No income amounts — show the official income disclosure",
+       "'Yes, it's network marketing' · never hide who you work with",
+       "AI only for drafts · card details and passwords: never"
+      ]
+     },
+     "script": {
+      "lt": "Zinzino produktai yra maisto papildai. Vienas neteisingas sakinys gali kainuoti skundą, užblokuotą profilį ar tavo partnerystę. Kai kurios mūsų komandos taisyklės yra griežtesnės nei oficialios, ir tai sąmoningai.\n\nSveikata. Nesakom „išgydė“, „gydo“, „padeda nuo“, „praėjo“, „uždegimas“, „prevencija“ ar „žudikas numeris vienas“. Sakom „jaučiuosi…“ ir „mano testas parodė…“. Vienintelis sakinys apie sveikatą – patvirtintas teiginys iš skaidrės: „EPA ir DHA prisideda prie normalios širdies veiklos, kai per dieną suvartojama 250 mg EPA ir DHA.“ Jokių ligų pavadinimų šalia produkto ar testo, jokių vaikų diagnozių, nėštumo, vėžio ir panašiai. Jokių dozių: kaip vartoti – „pagal etiketę“. Jokių „stebuklų“, jokio svorio metimo, jokių pažadų: „Mes nežadam – mes pamatuojam.“ Jokios baimės, jokių „reanimacijos“ istorijų. Jokių receptų, kitų žmonių testų rezultatų ar trečiųjų šalių gydytojų vaizdo įrašų; tik oficialūs Zinzino vaizdo įrašai ir skaidrės. Jokių sportininkų ar klubų pavadinimų. Apie gydytojus – visada pagarbiai.\n\nPinigai. Jokių pajamų sumų – nei savo, nei kitų, net ir mažų: „Pajamos labai skiriasi; štai oficialus pajamų atskleidimas.“ Niekada „pasyvios pajamos“, „be lubų“, „daugiau niekada nedirbsi kitam“ ar „uždirbk mokymų metu“. Nemokami produktai – tik su sąlygomis iš oficialios skaidrės. Jokių kalbų apie akcijas ar investicijas. Atlygio planas – tik iš oficialios skaidrės ar vaizdo įrašo. Niekada rangas kaip tikslas, niekada „nusipirk, kad pasiektum rangą“.\n\nAtvirumas. „Taip, tai tinklinė prekyba.“ Niekada neslepi, kad dirbi su Zinzino. Jokio „tik šiandien“, jokio „vėliau bus per vėlu“, jokios sveikatos kaip spaudimo: visi trys pasirinkimai yra gerai, ir „ne“ irgi normalu. Niekada neprašai kortelės duomenų ar slaptažodžių; žmogus moka pats. Kitų žmonių atsiliepimai – tik su raštišku sutikimu. Prezentacijos įrašas komandai keliauja tik patikrintas, be sveikatos duomenų ir su sutikimu.\n\nIr DI: tik juodraščiams. Perskaitai, pakeiti ir išsiunti pats, savo vardu. Jokių automatinių atsakymų žmonėms, ir niekada neįkeli kitų žmonių pokalbių į DI.\n\nVisa kita – „Marketing rules and ethic guidelines“ tavo Back Office dokumentų bibliotekoje.",
+      "en": "Zinzino products are food supplements. One wrong sentence can cost a complaint, a blocked profile or your partnership. Some of our team rules are stricter than the official ones, on purpose.\n\nHealth. We don't say 'cured', 'treats', 'helps with', 'it went away', 'inflammation', 'prevention' or 'killer number one'. We say 'I feel…' and 'my test showed…'. The only health sentence is the approved claim from the slide. No illness names next to the product or the test, no children's diagnoses, pregnancy, cancer and the like. No doses: how to use it is 'according to the label'. No 'miracle', no weight loss, no promises: 'We don't promise, we measure.' No fear, no 'resuscitation' stories. No prescriptions, other people's test results or third-party videos from doctors; only official Zinzino videos and slides. No athletes' or clubs' names. Always respectful about doctors.\n\nMoney. No income amounts, yours or anyone else's, not even small ones: 'Income varies a lot; here is the official income disclosure.' Never 'passive income', 'no ceiling', 'you'll never work for anyone again' or 'earn during the training'. Free products only with the conditions on the official slide. No stock or investment talk. The compensation plan only from the official slide or video. Never a rank as a goal, never 'buy to reach a rank'.\n\nOpenness. 'Yes, it's network marketing.' You never hide that you work with Zinzino. No 'today only', no 'later it'll be too late', no health as pressure: all three choices are fine, and no is normal too. You never ask for card details or passwords; the person pays themselves. Other people's testimonials only with written consent. A presentation recording goes to the team only after it's checked, without health data and with consent.\n\nAnd AI: only for drafts. You read it, change it and send it yourself, in your own name. No automatic replies to people, and you never paste other people's conversations into AI.\n\nFor everything else: the 'Marketing rules and ethic guidelines' in your back office document library."
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Išmok saugumo sąrašą",
+        "en": "Learn the safety list"
+       },
+       "minutes": 20,
+       "steps": {
+        "lt": [
+         "Perskaityk sąrašą du kartus",
+         "Pažymėk 3 sakinius, kuriuos anksčiau sakydavai, ir parašyk, ką sakysi vietoj jų",
+         "Dokumentų bibliotekoje susirask „Marketing rules and ethic guidelines“"
+        ],
+        "en": [
+         "Read the list twice",
+         "Mark 3 sentences you used to say — and write what you'll say instead",
+         "Find 'Marketing rules and ethic guidelines' in the document library"
+        ]
+       },
+       "deliverable": {
+        "lt": "Trys seni sakiniai pakeisti saugiais.",
+        "en": "Three old sentences replaced with safe ones."
+       }
+      }
+     ],
+     "links": [
+      {
+       "zp": 1086,
+       "title": {
+        "lt": "Naujos marketingo ir etikos taisyklės",
+        "en": "New marketing rules & ethics"
+       },
+       "min": 26
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "lt": "Follow-up, prieštaravimai ir dubliavimas",
+    "en": "Follow-up, objections and duplication"
+   },
+   "goal": {
+    "lt": "Gauk aiškius „taip“ arba „ne“ atsakymus, įsivesk follow-up sistemą, atsakyk į prieštaravimus, 90 dienų lydėk naujus partnerius ir išmokyk juos mokyti kitus.",
+    "en": "Get clear yes or no answers, run a follow-up system, handle objections, onboard partners for 90 days and teach them to teach."
+   },
+   "steps": [
+    {
+     "id": "d10s1",
+     "title": {
+      "lt": "Follow-up: gauk aiškų „taip“ arba „ne“",
+      "en": "Follow-up: get a clear yes or no"
+     },
+     "video": {},
+     "slides": {
+      "lt": [
+       "Per 24–48 valandas – skambutis ar balso žinutė, niekada „na?“",
+       "„Turiu pagalvoti“ → apie ką, ir data dabar",
+       "Tiltas iš 5 lentų: kompanija · industrija · produktas · kaip uždirbama · jo tikslas",
+       "Duok leidimą pasakyti ne",
+       "Ne → „Kas mėnesį ar kas tris?“"
+      ],
+      "en": [
+       "Within 24–48 hours — a call or voice note, never 'so?'",
+       "'I need to think' → what about, and a date now",
+       "The bridge: company · industry · product · how you earn · their goal",
+       "Give permission to say no",
+       "No → 'Every month or every three?'"
+      ]
+     },
+     "script": {
+      "lt": "Sveikas atvykęs į paskutinę dieną. Ir baigiam veikla, dėl kurios visos kitos atsiperka: follow-up.\n\nBe follow-up kontaktai, kvietimai ir prezentacijos beveik neturi prasmės. Follow-up tikslas paprastas: aiškus „taip“ arba aiškus „ne“. „Gal“ – ne atsakymas. Paskambink per dvidešimt keturias–keturiasdešimt aštuonias valandas, vėliau žmonės pamiršta. Skambutis ar balso žinutė, niekada žinutė „na?“. „Ačiū už tavo laiką vakar. Ką išgirdai? Kas tau labiausiai įstrigo? Kas tau artimiau: pasidaryti testą ir išbandyti produktą, pažiūrėti verslą ar kol kas nei viena, nei kita?“\n\nĮsivaizduok tiltą iš penkių lentų. Kad pereitų, abejojančiam žmogui reikia penkių atsakymų: kompanija – ar galiu ja pasitikėti? Industrija – ar čia yra vietos man? Produktas – ar jis man tinka? Kaip uždirbama – ne kiek, o kaip. Ir jo paties tikslas. Neaiškink visko iš karto. Paklausk: „Kas dar neaišku – kompanija, produktas ar kaip tai veikia?“ Tada apie trūkstamą lentą pakalbėk kitą kartą.\n\nKai kas nors sako „Turiu pagalvoti“ – tai normalu. Bet iš karto susitark dėl kito pokalbio ir paklausk: „Apie ką konkrečiai norėtum pagalvoti?“ Dažnai gali atsakyti vietoje.\n\nJei kas nors vis atidėlioja, vėl ir vėl, duok jam leidimą pasakyti ne. Pasakyk: „Iš mūsų pokalbių atrodo, kad tau sunku man pasakyti ne. Gali drąsiai tai pasakyti, nieko blogo neatsitiks, ir liksim draugais.“ Nustebsi, kaip dažnai tai atpalaiduoja tikrą atsakymą, kartais – „taip“.\n\nJei atsakymas „ne“, padėkok: „Ačiū, kad atvirai, tikrai, viskas gerai. Gal žinai ką nors, kam tai galėtų būti aktualu?“ Ir paklausk: „Kaip dažnai norėtum, kad pasiteirausiu, kaip sekasi – kas mėnesį ar kas tris?“ Jei nežino – kas tris. Iš karto įrašyk į kalendorių ir likit draugais. O jei kas nors elgiasi nemandagiai, neprivalai to kęsti: „Man svarbu, kad kalbėtumės pagarbiai. Jei dabar ne laikas, galim čia ir sustoti.“\n\nKad niekada nieko nepamirštum, naudok kalendorių. Kiekvieną verslo susitikimą įrašyk su kodiniu žodžiu, pavyzdžiui, „Zinzino“, ir žmogaus vardu. Po susitikimo susikurk follow-up įvykį tinkamai datai. Kartą per savaitę paieškok „follow-up“ ir pamatysi visą savo sąrašą.\n\nTavo užduotys: susikurk follow-up sistemą savo kalendoriuje ir panaudok leidimo pasakyti ne techniką su trimis žmonėmis, kurie atidėlioja.",
+      "en": "Welcome to the last day. And we finish with the activity that makes all the others pay off: follow-up.\n\nWithout follow-up, contacting, inviting and presenting are almost pointless. The goal of follow-up is simple: a clear yes or a clear no. 'Maybe' is not an answer. Call within twenty-four to forty-eight hours, later people forget. A call or a voice note, never a 'so?' message. 'Thanks for your time yesterday. What did you hear? What stuck with you most? What's closer to you: taking the test and trying the product, looking at the business, or neither for now?'\n\nThink of a bridge with five planks. To cross, a doubtful person needs five answers: the company, can I trust it? The industry, is there a place for me? The product, does it suit me? How you earn, not how much but how. And their own goal. Don't explain them all at once. Ask: 'What's still unclear, the company, the product or how it works?' Then talk about the missing plank next time.\n\nWhen someone says 'I need to think about it,' that's fine. But agree on the next conversation right away, and ask: 'What exactly would you like to think about?' Often you can answer it on the spot.\n\nIf someone keeps postponing, again and again, give them permission to say no. Say: 'From our conversations, it seems hard for you to tell me no. You can say it freely, nothing bad will happen, and we'll stay friends.' You'll be surprised how often that releases a real answer, sometimes a yes.\n\nIf it's a no, thank them: 'Thanks for being open, really, that's fine. Do you know anyone this could be relevant for?' And ask: 'How often would you like me to check in, every month or every three?' If they don't know, every three. Put it in the calendar immediately and stay friends. And if someone is rude, you don't have to put up with it: 'It matters to me that we speak respectfully. If now isn't the time, we can stop here.' \n\nTo never forget anyone, use your calendar. Log every business meeting with a code word, for example 'Zinzino', and the person's name. After a meeting, create a follow-up event on the right date. Once a week, search for 'follow-up' and you'll see your whole list.\n\nYour tasks: set up your follow-up system in your calendar, and use the permission-to-say-no technique with three people who have been postponing."
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Susikurk follow-up kalendorių",
+        "en": "Set up your follow-up calendar"
+       },
+       "minutes": 45,
+       "steps": {
+        "lt": [
+         "Išsirink vieną kodinį žodį visiems verslo susitikimams",
+         "Įrašyk susitikimus kaip „Susitikimas – vardas – kodinis žodis“",
+         "Susikurk follow-up įvykius, įskaitant po 3 mėnesių kiekvienam „ne“"
+        ],
+        "en": [
+         "Choose one code word for all business meetings",
+         "Log meetings as 'Meet – name – code word'",
+         "Create follow-up events, incl. 3 months for every no"
+        ]
+       },
+       "deliverable": {
+        "lt": "Bent 10 kalendoriaus įvykių su tavo kodiniu žodžiu ir follow-up.",
+        "en": "At least 10 calendar events with your code word and follow-ups."
+       }
+      },
+      {
+       "title": {
+        "lt": "Leidimas pasakyti ne",
+        "en": "Permission to say no"
+       },
+       "minutes": 60,
+       "steps": {
+        "lt": [
+         "Išsirink 3 žmones, kurie vis atidėlioja",
+         "Duok jiems leidimą pasakyti ne",
+         "Gauk aiškų atsakymą; paklausk „kas mėnesį ar kas tris?“ ir įrašyk į kalendorių"
+        ],
+        "en": [
+         "Pick 3 people who keep postponing",
+         "Give them permission to say no",
+         "Get a clear answer; ask 'every month or every three?' and put it in your calendar"
+        ]
+       },
+       "deliverable": {
+        "lt": "Aiškūs atsakymai bent iš 3 žmonių.",
+        "en": "Clear answers from at least 3 people."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d10s2",
+     "title": {
+      "lt": "Prieštaravimai ir 90 dienų lydėjimas",
+      "en": "Objections and 90-day onboarding"
+     },
+     "video": {},
+     "slides": {
+      "lt": [
+       "Daugiau susitikimų = daugiau prieštaravimų – normalu",
+       "1) Užsirašyk ir sugrįžk · 2) Paskambink kolegai per garsiakalbį",
+       "3) Pasikviesk sponsorių · 4) Mokykis iš savo mentoriaus",
+       "Prieštaravimų formulė: suprask → ką turi omenyje? → 2–3 sakiniai → kitas žingsnis",
+       "Keturi etapai: entuziazmas, abejonė, sprendimas, tikslai"
+      ],
+      "en": [
+       "More meetings = more objections — normal",
+       "1) Write it down and come back · 2) Call a colleague on speaker",
+       "3) Bring your sponsor · 4) Learn from your mentor",
+       "Formula: understand → what do you mean? → 2–3 sentences → next step",
+       "Four stages: enthusiasm, doubt, decision, goals"
+      ]
+     },
+     "script": {
+      "lt": "Kuo daugiau žmonių sutinki, tuo daugiau prieštaravimų išgirsi. Tai ne problema. Tai įrodymas, kad dirbi.\n\nKai nežinai atsakymo, turi keturis variantus. Pirma: būk sąžiningas. „Geras klausimas, aš dar gana naujas. Leisk užsirašyti, ir aš tau sugrįšiu su atsakymu.“ Ir tada tikrai sugrįžk. Antra: paskambink patyrusiam kolegai ir įjunk garsiakalbį. Trečia: į kitą susitikimą pasikviesk savo sponsorių. Ir ketvirta, ilgasis kelias: kiekvieną kartą klausk savo mentoriaus, kol atsakymus žinosi pats.\n\nKiekvienam prieštaravimui – viena formulė. Suprask: „Gerai, kad klausi.“ Paklausk, ką turi omenyje: dažnai žmogus galvoja apie ką kita. Atsakyk trumpai, du ar trys sakiniai. Ir kitas žingsnis: vaizdo įrašas, testas, susitikimas ar data, plius leidimas pasakyti ne. Niekada neapsimetinėk protingesnis, nei esi; „Aš dar mokausi“ – visiškai geras atsakymas.\n\nSusidaryk savo prieštaravimų sąrašą. Užsirašyk dešimt prieštaravimų, kuriuos girdi dažniausiai: kaina, verslo modelis, „omega-3 galiu nusipirkti vaistinėje“ ir panašiai. Šalia kiekvieno parašyk trumpą atsakymą. Ilgainiui tai taps vienu vertingiausių tavo dokumentų.\n\nDabar lydėjimas. Kai kas nors sako „taip“, tu paruoši krepšelį, o jis susimoka pats, savo paskyroje. Niekada neprašai kortelės duomenų ar slaptažodžių. Naujas klientas: patikrink, ar užsakymas apmokėtas, paprašyk testo kortelės nuotraukos, kartu peržiūrėkit rezultatus ir pasiteirauk po vieno, dviejų ir trijų mėnesių. Naujas partneris – kaip kūdikis: palik jį savaitei be dėmesio, ir jo nebėra. Tą pačią dieną pasveikink jį savo komandos grupėje ir nustatyk jo mastermind pradžią. Per keturiasdešimt aštuonias valandas: kartu surašykit pirmus dvidešimt vardų ir patikrinkit penkis dalykus: ar jis gali prisijungti prie Back Office, ar turi savo parduotuvės nuorodą, ar moka užregistruoti klientą, ar prezentacija yra jo kompiuteryje ir ar moka per Zoom bendrinti ekraną.\n\nAtsimink keturis etapus: entuziazmas, abejonė, sprendimas, tikslai. Tavo naujas partneris pereis visus keturis. Kai ateis abejonė, tu esi šalia. O kai jis pagaliau užsirašys savo tikslus, truputį pasitrauk ir leisk jam skristi.\n\nTavo užduotys: parašyk savo dešimties prieštaravimų sąrašą su atsakymais ir įsivertink save nuo vieno iki dešimt pagal keturias veiklas. Tada kitas dvi savaites treniruok silpniausią.",
+      "en": "The more people you meet, the more objections you'll hear. That's not a problem. It's proof you're working.\n\nWhen you don't know the answer, you have four options. One: be honest. 'Good question, I'm fairly new. Let me write it down and come back to you.' And then really come back. Two: call an experienced colleague and put them on speaker. Three: bring your sponsor to the next meeting. And four, the long road: ask your mentor every time until you know the answers yourself.\n\nFor every objection, one formula. Understand: 'Good that you ask.' Ask what they mean: often they mean something else. Answer briefly, two or three sentences. And a next step: a video, the test, a meeting or a date, plus permission to say no. Never pretend to be smarter than you are; 'I'm still learning' is a perfectly good answer.\n\nBuild your own objection list. Write down the ten objections you hear most: the price, the business model, 'I can buy omega-3 at the pharmacy,' and so on. Write a short answer next to each. Over time this becomes one of your most valuable documents.\n\nNow onboarding. When someone says yes, you prepare the basket, and they pay themselves in their own account. You never ask for card details or passwords. A new customer: check the order is paid, ask for a photo of the test card, look at the results together, and check in after one, two and three months. A new partner is like a baby: neglect them for a week and they're gone. On the same day, welcome them in your team group and set their mastermind start. Within forty-eight hours: write their first twenty names together, and check five things: can they log in to the back office, do they have their own shop link, can they register a customer, is the presentation on their computer, and can they share their screen on Zoom.\n\nRemember the four stages: enthusiasm, doubt, decision, goals. Your new partner will go through all four. When they hit doubt, you're there. And when they finally write down their own goals, step aside a little and let them fly.\n\nYour tasks: write your list of ten objections with answers, and rate yourself from one to ten on the four activities. Then spend the next two weeks training your weakest one."
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Tavo 10 dažniausių prieštaravimų",
+        "en": "Your top 10 objections"
+       },
+       "minutes": 60,
+       "steps": {
+        "lt": [
+         "Užsirašyk 10 prieštaravimų, kuriuos girdi dažniausiai",
+         "Šalia kiekvieno parašyk trumpą atsakymą",
+         "Išsisaugok patyrusio kolegos numerį pagalbai"
+        ],
+        "en": [
+         "Write the 10 objections you hear most",
+         "Write a short answer next to each",
+         "Save an experienced colleague's number for backup"
+        ]
+       },
+       "deliverable": {
+        "lt": "Dokumentas su 10 prieštaravimų ir atsakymų.",
+        "en": "A document with 10 objections and answers."
+       }
+      },
+      {
+       "title": {
+        "lt": "Treniruok silpniausią veiklą",
+        "en": "Train your weakest activity"
+       },
+       "minutes": 30,
+       "steps": {
+        "lt": [
+         "Įsivertink save 1–10: kontaktai, kvietimai, prezentacijos, follow-up",
+         "Išsirink žemiausią",
+         "Daryk jos daug kasdien 14 dienų"
+        ],
+        "en": [
+         "Rate yourself 1–10: contacting, inviting, presenting, following up",
+         "Pick the lowest",
+         "Do lots of it daily for 14 days"
+        ]
+       },
+       "deliverable": {
+        "lt": "Užrašytas įsivertinimas ir 14 dienų planas silpniausiai veiklai.",
+        "en": "A written rating and a 14-day plan for your weakest activity."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d10s3",
+     "title": {
+      "lt": "Dubliavimas – ir kas toliau",
+      "en": "Duplication — and what's next"
+     },
+     "video": {},
+     "slides": {
+      "lt": [
+       "„Aš darau – tu žiūri“ · „Tu darai – aš šalia“ · „Tu darai vienas“",
+       "Tavo pirma grupė: dalyvis → ko-vedėjas → vedi pats",
+       "Tikslai = veiklos skaičiai, kuriuos kontroliuoji, niekada ne rangai",
+       "Refleksija: pirma skaičiai, paskui jausmai",
+       "„Kas ves savo pirmą grupę be manęs – ir kada?“"
+      ],
+      "en": [
+       "I do, you watch · You do, I'm next to you · You do it alone",
+       "Your first group: participant → co-host → you lead",
+       "Goals = activity numbers you control, never ranks",
+       "Reflection: numbers first, then feelings",
+       "'Who will run their first group without me — and when?'"
+      ]
+     },
+     "script": {
+      "lt": "Tai paskutinis vaizdo įrašas. Užbaikim tuo, kaip išmokyti visko, ką išmokai, nes būtent ten tavo verslas iš tikrųjų auga.\n\nDubliavimo modelis turi tris žingsnius. Pirmas: „aš darau – tu žiūri“. Tu pristatai, tavo naujas partneris klauso ir žiūri. Antras: „tu darai – aš šalia“. Tavo partneris pristato, tu sėdi šalia ir po to duodi grįžtamąjį ryšį. Trečias: „tu darai vienas“. Jei jis vis dar per daug kalba ar iš tikrųjų nesupranta, ką sako, grįžkit atgal ir žiūrėkit kartu dar kartą – penkis, dešimt, dvidešimt kartų. Taip lyderiai moko lyderius, kurie moko lyderius.\n\nKaip žinoti, ar žmogui siūlyti kliento kelią, ar partnerio? Paklausk apie jo poreikius ir tikslus. Jei jis nori pajamų ar darbo – tyrinėkit partnerystę. Jei jam patinka jo darbas, bet jis užsimena apie sveikatą – pasiūlyk kliento kelią. Ir niekada nenuvertink patenkinto kliento. Jo istorija vėliau gali savaime virsti verslu.\n\nDabar tavo pirma grupė, trimis ratais. Pirmas: tu dalyvis – tai, ką ką tik baigei. Antras: ko-vedėjas – kitą grupę vedi kartu su savo sponsoriumi, ypač jei dar neturi partnerių. Trečias: vedi pats su savo partneriais, o sponsorius prisijungia pirmą, penktą ir dešimtą dieną. Tau nereikia būti mokytoju. Vaizdo įrašai jau yra. Darai tai, ką darė tavo sponsorius: būni laiku, klausi skaičių, giri, praktikuojatės kartu. Pradėk nuo dviejų ar trijų žmonių ir konkrečios datos. „Kada nors“ reiškia niekada.\n\nTada tavo refleksija, pirma skaičiai. Tavo dešimties dienų sumos, kiekvienas svečias su statusu ir data, tavo ratas iš penktos dienos palyginus su šiandiena. Tada keturi klausimai: ko tikėjausi? Ką gavau? Ko pasigedau? Būk sąžiningas – taip programa tobulėja. Ir su kuo išeinu, vienu sakiniu?\n\nTavo kito mėnesio tikslas – ne rangas. Tai skaičius, kurį kontroliuoji: su kiek žmonių pakalbėsi, kiek bus prezentacijų, kiek follow-up. Rangai – tai rezultatas. Ir niekada nieko neperki „dėl rango“.\n\nTestas, ar tavo komanda augs savaime: „Kas ves savo pirmą grupę be manęs, ir kada?“ Kai gali atsakyti vardu ir data, tavo verslas pradeda augti. Sistema buvo perduota tau. Dabar tavo eilė ją perduoti toliau.\n\nAčiū, kad padarei šį darbą. Aš tavimi didžiuojuosi. Pirmyn.",
+      "en": "This is the last video. Let's finish with how you teach everything you've learned, because that's where your business really grows.\n\nThe duplication model has three steps. Step one: I do, you watch. You present, your new partner listens and watches. Step two: you do, I watch. Your partner presents, you sit next to them and give feedback afterwards. Step three: you do it alone. If they still talk too much or don't really understand what they're saying, go back and watch together again, five, ten, twenty times. That's how leaders teach leaders, who teach leaders.\n\nHow do you know whether to offer someone the customer path or the partner path? Ask about their needs and goals. If they want income or a job, explore the partnership. If they're happy with their work but mention health, offer the customer path. And never underestimate a happy customer. Their story can later turn into a business all by itself.\n\nNow your own first group, in three rounds. One: you're a participant, which you just finished. Two: co-host, you run the next group together with your sponsor, especially if you have no partners yet. Three: you lead it yourself with your own partners, and your sponsor joins on days one, five and ten. You don't need to be a teacher. The videos already exist. You do what your sponsor did: be on time, ask for the numbers, praise, practise together. Start with two or three people and a concrete date. 'Some day' means never.\n\nThen your reflection, numbers first. Your sums for ten days, every guest with a status and a date, your wheel from day five compared with today. Then four questions: what did I expect? What did I get? What did I miss? Be honest, that's how the programme improves. And what am I leaving with, in one sentence?\n\nYour goal for next month is not a rank. It's a number you control: how many people you'll talk to, how many presentations, how many follow-ups. Ranks are a result. And you never buy anything 'for a rank'.\n\nThe test of whether your team will grow by itself: 'Who will run their first group without me, and when?' When you can answer with a name and a date, your business starts to grow. The system was passed on to you. Now it's your turn to pass it on.\n\nThank you for doing the work. I'm proud of you. Let's go."
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Išmokyk vieną dalyką principu „aš darau – tu žiūri“",
+        "en": "Teach one thing with 'I do, you watch'"
+       },
+       "minutes": 30,
+       "steps": {
+        "lt": [
+         "Išsirink vieną įgūdį (prezentaciją, pirmą žinutę)",
+         "Parodyk jį naujesniam partneriui",
+         "Leisk jam padaryti, o tu žiūrėk"
+        ],
+        "en": [
+         "Pick one skill (a presentation, a first message)",
+         "Show it to a newer partner",
+         "Let them do it while you watch"
+        ]
+       },
+       "deliverable": {
+        "lt": "Vienas įgūdis išmokytas pagal 3 žingsnių modelį.",
+        "en": "One skill taught using the 3-step model."
+       }
+      },
+      {
+       "title": {
+        "lt": "Refleksija ir tavo pirma grupė",
+        "en": "Reflection and your first group"
+       },
+       "minutes": 30,
+       "steps": {
+        "lt": [
+         "10 dienų sumos + kiekvienas svečias su statusu ir data",
+         "Ratas: 5 diena → 10 diena, ir 4 refleksijos klausimai",
+         "Kito mėnesio tikslas kaip veiklos skaičiai (K, P, F)",
+         "Tavo pirma grupė: 2–3 vardai, pradžios data, pasitikrinimo laikas, kada prisijungia sponsorius",
+         "Viską paskelbk savo grupėje"
+        ],
+        "en": [
+         "10-day sums + every guest with a status and date",
+         "Wheel day 5 → day 10, and the 4 reflection questions",
+         "Next month's goal as activity numbers (C, P, F)",
+         "Your first group: 2–3 names, a start date, check-in time, when your sponsor joins",
+         "Post it all in your group"
+        ]
+       },
+       "deliverable": {
+        "lt": "Paskelbta refleksija, mėnesio veiklos tikslas ir pirmos grupės planas su datomis.",
+        "en": "Reflection, monthly activity goal and a dated plan for your first group posted."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
