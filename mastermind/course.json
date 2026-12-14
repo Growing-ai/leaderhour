@@ -119,7 +119,10 @@
         "lt": "Verslo prezentacija",
         "en": "Business Presentation"
        },
-       "min": 31
+       "min": 31,
+       "mp4": {
+        "en": "https://cdn.zinzino.com/zinzino-play-videos/business/get-started-business-presentation/get-started-business-presentation-en-gb.mp4"
+       }
       },
       {
        "zp": 86,
@@ -129,7 +132,8 @@
        },
        "min": 5,
        "mp4": {
-        "lt": "https://cdn.zinzino.com/zinzino-play-videos/product/balance-concept/balance-concept-lt-lt.mp4"
+        "lt": "https://cdn.zinzino.com/zinzino-play-videos/product/balance-concept/balance-concept-lt-lt.mp4",
+        "en": "https://cdn.zinzino.com/zinzino-play-videos/product/balance-concept/balance-concept-en-gb.mp4"
        }
       },
       {
@@ -138,7 +142,10 @@
         "lt": "Lyderystės filosofija su Ørjan Sæle",
         "en": "Leadership philosophy with Ørjan Sæle"
        },
-       "min": 7
+       "min": 7,
+       "mp4": {
+        "en": "https://cdn.zinzino.com/zinzino-play-videos/business/leadership-philosophy-with-orjan-saele/leadership-philosophy-with-orjan-saele-en-gb.mp4"
+       }
       }
      ]
     },
@@ -462,7 +469,10 @@
         "lt": "Susidaryk sąrašą",
         "en": "Build your list"
        },
-       "min": 8
+       "min": 8,
+       "mp4": {
+        "en": "https://cdn.zinzino.com/zinzino-play-videos/business/sytem-pipeline-build-your-list/sytem-pipeline-build-your-list-en-gb.mp4"
+       }
       }
      ]
     },
@@ -634,7 +644,10 @@
         "lt": "Kontaktų paieška",
         "en": "Prospecting"
        },
-       "min": 11
+       "min": 11,
+       "mp4": {
+        "en": "https://cdn.zinzino.com/zinzino-play-videos/business/system-pipeline-prospecting/system-pipeline-prospecting-en-gb.mp4"
+       }
       }
      ]
     },
@@ -796,7 +809,8 @@
        },
        "min": 2,
        "mp4": {
-        "lt": "https://cdn.zinzino.com/zinzino-play-videos/business/how-does-it-work/how-does-it-work-lt-lt.mp4"
+        "lt": "https://cdn.zinzino.com/zinzino-play-videos/business/how-does-it-work/how-does-it-work-lt-lt.mp4",
+        "en": "https://cdn.zinzino.com/zinzino-play-videos/business/how-does-it-work/how-does-it-work-en-gb.mp4"
        }
       }
      ]
@@ -1131,7 +1145,8 @@
        },
        "min": 2,
        "mp4": {
-        "lt": "https://cdn.zinzino.com/zinzino-play-videos/business/start-something-of-your-own/start-something-of-your-own-lt-lt.mp4"
+        "lt": "https://cdn.zinzino.com/zinzino-play-videos/business/start-something-of-your-own/start-something-of-your-own-lt-lt.mp4",
+        "en": "https://cdn.zinzino.com/zinzino-play-videos/business/start-something-of-your-own/start-something-of-your-own-en-gb.mp4"
        }
       },
       {
@@ -1142,7 +1157,8 @@
        },
        "min": 5,
        "mp4": {
-        "lt": "https://cdn.zinzino.com/zinzino-play-videos/product/balance-concept/balance-concept-lt-lt.mp4"
+        "lt": "https://cdn.zinzino.com/zinzino-play-videos/product/balance-concept/balance-concept-lt-lt.mp4",
+        "en": "https://cdn.zinzino.com/zinzino-play-videos/product/balance-concept/balance-concept-en-gb.mp4"
        }
       },
       {
@@ -1151,7 +1167,10 @@
         "lt": "Verslo prezentacija",
         "en": "Business Presentation"
        },
-       "min": 31
+       "min": 31,
+       "mp4": {
+        "en": "https://cdn.zinzino.com/zinzino-play-videos/business/get-started-business-presentation/get-started-business-presentation-en-gb.mp4"
+       }
       }
      ]
     },
@@ -1454,7 +1473,10 @@
         "lt": "Sveiki atvykę į Back Office",
         "en": "Welcome to the Back Office"
        },
-       "min": 4
+       "min": 4,
+       "mp4": {
+        "en": "https://cdn.zinzino.com/zinzino-play-videos/business/welcome-to-the-back-office/welcome-to-the-back-office-en-gb.mp4"
+       }
       },
       {
        "zp": 1497,
@@ -1462,7 +1484,10 @@
         "lt": "Partnerio įrankiai Back Office",
         "en": "Back Office partner tools"
        },
-       "min": 6
+       "min": 6,
+       "mp4": {
+        "en": "https://cdn.zinzino.com/zinzino-play-videos/business/back-office-partner-tools-explained/back-office-partner-tools-explained-en-gb.mp4"
+       }
       },
       {
        "zp": 1492,
@@ -1470,7 +1495,10 @@
         "lt": "Kaip užregistruoti klientą",
         "en": "How to enroll a new Customer"
        },
-       "min": 2
+       "min": 2,
+       "mp4": {
+        "en": "https://cdn.zinzino.com/zinzino-play-videos/business/how-to-enroll-a-new-customer/how-to-enroll-a-new-customer-en-gb.mp4"
+       }
       },
       {
        "zp": 1786,
@@ -1478,7 +1506,10 @@
         "lt": "Kaip užregistruoti partnerį (ES)",
         "en": "How to enroll a Partner (EU)"
        },
-       "min": 5
+       "min": 5,
+       "mp4": {
+        "en": "https://cdn.zinzino.com/zinzino-play-videos/business/new-features-and-tools-backoffice-partner-enrollment/new-features-and-tools-backoffice-partner-enrollment-en-gb.mp4"
+       }
       }
      ]
     },
@@ -1566,7 +1597,8 @@
        },
        "min": 2,
        "mp4": {
-        "lt": "https://cdn.zinzino.com/zinzino-play-videos/business/how-do-i-get-paid/how-do-i-get-paid-lt-lt.mp4"
+        "lt": "https://cdn.zinzino.com/zinzino-play-videos/business/how-do-i-get-paid/how-do-i-get-paid-lt-lt.mp4",
+        "en": "https://cdn.zinzino.com/zinzino-play-videos/business/how-do-i-get-paid/how-do-i-get-paid-en-gb.mp4"
        }
       },
       {
@@ -1575,7 +1607,10 @@
         "lt": "Kompensacijų planas — pilnas, nebūtina (dabartinis planas)",
         "en": "Compensation Plan — full, optional (current plan)"
        },
-       "min": 40
+       "min": 40,
+       "mp4": {
+        "en": "https://cdn.zinzino.com/zinzino-play-videos/business/compensation-plan/compensation-plan-en-gb.mp4"
+       }
       }
      ]
     }
@@ -1802,7 +1837,10 @@
         "lt": "Verslo prezentacija",
         "en": "Business Presentation"
        },
-       "min": 31
+       "min": 31,
+       "mp4": {
+        "en": "https://cdn.zinzino.com/zinzino-play-videos/business/get-started-business-presentation/get-started-business-presentation-en-gb.mp4"
+       }
       },
       {
        "zp": 86,
@@ -1812,7 +1850,8 @@
        },
        "min": 5,
        "mp4": {
-        "lt": "https://cdn.zinzino.com/zinzino-play-videos/product/balance-concept/balance-concept-lt-lt.mp4"
+        "lt": "https://cdn.zinzino.com/zinzino-play-videos/product/balance-concept/balance-concept-lt-lt.mp4",
+        "en": "https://cdn.zinzino.com/zinzino-play-videos/product/balance-concept/balance-concept-en-gb.mp4"
        }
       }
      ]
@@ -1943,7 +1982,8 @@
        },
        "min": 5,
        "mp4": {
-        "lt": "https://cdn.zinzino.com/zinzino-play-videos/product/balance-concept/balance-concept-lt-lt.mp4"
+        "lt": "https://cdn.zinzino.com/zinzino-play-videos/product/balance-concept/balance-concept-lt-lt.mp4",
+        "en": "https://cdn.zinzino.com/zinzino-play-videos/product/balance-concept/balance-concept-en-gb.mp4"
        }
       },
       {
@@ -1954,7 +1994,8 @@
        },
        "min": 2,
        "mp4": {
-        "lt": "https://cdn.zinzino.com/zinzino-play-videos/product/how-to-take-the-balance-test/how-to-take-the-balance-test-lt-lt.mp4"
+        "lt": "https://cdn.zinzino.com/zinzino-play-videos/product/how-to-take-the-balance-test/how-to-take-the-balance-test-lt-lt.mp4",
+        "en": "https://cdn.zinzino.com/zinzino-play-videos/product/how-to-take-the-balance-test/how-to-take-the-balance-test-en-gb.mp4"
        }
       },
       {
@@ -1965,7 +2006,8 @@
        },
        "min": 2,
        "mp4": {
-        "lt": "https://cdn.zinzino.com/zinzino-play-videos/product/reading-the-balance-test-markers/reading-the-balance-test-markers-lt-lt.mp4"
+        "lt": "https://cdn.zinzino.com/zinzino-play-videos/product/reading-the-balance-test-markers/reading-the-balance-test-markers-lt-lt.mp4",
+        "en": "https://cdn.zinzino.com/zinzino-play-videos/product/reading-the-balance-test-markers/reading-the-balance-test-markers-en-gb.mp4"
        }
       }
      ]
@@ -2054,7 +2096,8 @@
        },
        "min": 2,
        "mp4": {
-        "lt": "https://cdn.zinzino.com/zinzino-play-videos/business/how-do-i-get-paid/how-do-i-get-paid-lt-lt.mp4"
+        "lt": "https://cdn.zinzino.com/zinzino-play-videos/business/how-do-i-get-paid/how-do-i-get-paid-lt-lt.mp4",
+        "en": "https://cdn.zinzino.com/zinzino-play-videos/business/how-do-i-get-paid/how-do-i-get-paid-en-gb.mp4"
        }
       },
       {
@@ -2063,7 +2106,10 @@
         "lt": "Verslo prezentacija",
         "en": "Business Presentation"
        },
-       "min": 31
+       "min": 31,
+       "mp4": {
+        "en": "https://cdn.zinzino.com/zinzino-play-videos/business/get-started-business-presentation/get-started-business-presentation-en-gb.mp4"
+       }
       }
      ]
     }
@@ -2235,7 +2281,10 @@
         "lt": "Zinzino4Free paaiškinimas",
         "en": "Zinzino4Free explained"
        },
-       "min": 2
+       "min": 2,
+       "mp4": {
+        "en": "https://cdn.zinzino.com/zinzino-play-videos/business/customer-z4f-how-does-it-work/customer-z4f-how-does-it-work-en-gb.mp4"
+       }
       }
      ]
     },
@@ -2319,7 +2368,10 @@
         "lt": "Atsiliepimai ir sveikatos teiginiai",
         "en": "Testimonials & health claims"
        },
-       "min": 12
+       "min": 12,
+       "mp4": {
+        "en": "https://cdn.zinzino.com/zinzino-play-videos/business/testimonials-and-health-claims/testimonials-and-health-claims-en-gb.mp4"
+       }
       }
      ]
     },
@@ -2382,7 +2434,10 @@
         "lt": "Naujos marketingo ir etikos taisyklės",
         "en": "New marketing rules & ethics"
        },
-       "min": 26
+       "min": 26,
+       "mp4": {
+        "en": "https://cdn.zinzino.com/zinzino-play-videos/business/selling-online-training/selling-online-training-en-gb.mp4"
+       }
       }
      ]
     }
