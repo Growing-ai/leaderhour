@@ -1,0 +1,1120 @@
+{
+ "langs": [
+  "lt",
+  "en"
+ ],
+ "days": [
+  {
+   "title": {
+    "lt": "Sveiki atvykę",
+    "en": "Welcome"
+   },
+   "goal": {
+    "lt": "Suprask, kas yra Zinzino, kaip veikia šis verslas ir kaip atrodys tavo pirmosios savaitės.",
+    "en": "Understand what Zinzino is, how the business works and how your first weeks will look."
+   },
+   "steps": [
+    {
+     "id": "z507",
+     "title": {
+      "lt": "Pradžia — sveiki atvykę",
+      "en": "Get started — Welcome"
+     },
+     "zp": 507,
+     "min": 3,
+     "slides": {
+      "lt": [
+       "Sveiki atvykę į savo Zinzino verslą",
+       "Kas yra Get Started sistema",
+       "Kaip ją pereiti žingsnis po žingsnio"
+      ],
+      "en": [
+       "Welcome to your Zinzino business",
+       "What the Get Started system is",
+       "How to move through it step by step"
+      ]
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Užrašyk savo atspirties tašką",
+        "en": "Write your starting point"
+       },
+       "minutes": 5,
+       "steps": {
+        "lt": [
+         "Vienu sakiniu užrašyk, kodėl prisijungei",
+         "Užrašyk, kiek laiko per savaitę skirsi verslui"
+        ],
+        "en": [
+         "Write why you joined, in one sentence",
+         "Write how much time a week you will give the business"
+        ]
+       },
+       "deliverable": {
+        "lt": "Tavo priežastis ir savaitinis laikas užrašyti ir nusiųsti rėmėjui.",
+        "en": "Your reason and weekly time, written down and sent to your sponsor."
+       }
+      }
+     ]
+    },
+    {
+     "id": "z146",
+     "title": {
+      "lt": "Kaip tai veikia?",
+      "en": "How does it work?"
+     },
+     "zp": 146,
+     "min": 2,
+     "slides": {
+      "lt": [
+       "Klientai perka per tave",
+       "Partneriai kuria komandą",
+       "Pajamos ateina iš abiejų"
+      ],
+      "en": [
+       "Customers buy through you",
+       "Partners build a team",
+       "Income comes from both"
+      ]
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Paaiškink per minutę",
+        "en": "Explain it in one minute"
+       },
+       "minutes": 10,
+       "steps": {
+        "lt": [
+         "Garsiai paaiškink verslo modelį per vieną minutę",
+         "Įrašyk tai telefonu ir perklausyk"
+        ],
+        "en": [
+         "Explain the business model out loud in one minute",
+         "Record it on your phone and listen back"
+        ]
+       },
+       "deliverable": {
+        "lt": "Gali per minutę paaiškinti, kaip tai veikia.",
+        "en": "You can explain how it works in one minute."
+       }
+      }
+     ],
+     "mp4": {
+      "lt": "https://cdn.zinzino.com/zinzino-play-videos/business/how-does-it-work/how-does-it-work-lt-lt.mp4"
+     }
+    },
+    {
+     "id": "z213",
+     "title": {
+      "lt": "Įvadas ir pradžios procesas",
+      "en": "Introduction and onboarding"
+     },
+     "zp": 213,
+     "min": 7,
+     "slides": {
+      "lt": [
+       "Kaip vyksta pradžios procesas",
+       "Tavo rėmėjo vaidmuo",
+       "Ką daryti pirmosiomis dienomis"
+      ],
+      "en": [
+       "How onboarding works",
+       "Your sponsor's role",
+       "What to do in your first days"
+      ]
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Susitark dėl pasisveikinimo pokalbio",
+        "en": "Book your welcome call"
+       },
+       "minutes": 5,
+       "steps": {
+        "lt": [
+         "Parašyk savo rėmėjui",
+         "Susitark dėl 30 minučių pasisveikinimo pokalbio šią savaitę"
+        ],
+        "en": [
+         "Message your sponsor",
+         "Book a 30-minute welcome call this week"
+        ]
+       },
+       "deliverable": {
+        "lt": "Pasisveikinimo pokalbis su rėmėju įrašytas į kalendorių.",
+        "en": "A welcome call with your sponsor in the calendar."
+       }
+      },
+      {
+       "title": {
+        "lt": "Prisijunk prie komandos ir pasiruošk",
+        "en": "Join your team and set up"
+       },
+       "minutes": 15,
+       "steps": {
+        "lt": [
+         "Prisijunk prie rėmėjo ar komandos pokalbių grupės (WhatsApp, Messenger — ką naudoja tavo komanda)",
+         "Sek oficialią Zinzino paskyrą Instagram",
+         "Išsisaugok telefone savo parduotuvės nuorodą: zinzino.com/ + tavo ID (ID rasi Back Office šalia savo vardo)"
+        ],
+        "en": [
+         "Join your sponsor's or team's chat group (WhatsApp, Messenger — whatever your team uses)",
+         "Follow the official Zinzino account on Instagram",
+         "Save your own shop link in your phone: zinzino.com/ + your ID (you find the ID in the back office next to your name)"
+        ]
+       },
+       "deliverable": {
+        "lt": "Esi komandos grupėje, o parduotuvės nuoroda išsaugota.",
+        "en": "You're in your team group and your shop link is saved."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "lt": "Tavo pirmosios 30 dienų",
+    "en": "Your first 30 days"
+   },
+   "goal": {
+    "lt": "Susipažink su Fast Start programa ir tuo, ką pasiekti per pirmą mėnesį.",
+    "en": "Know the Fast Start programme and what to achieve in your first month."
+   },
+   "steps": [
+    {
+     "id": "z265",
+     "title": {
+      "lt": "Fast Start",
+      "en": "Fast Start"
+     },
+     "zp": 265,
+     "min": 14,
+     "slides": {
+      "lt": [
+       "Fast Start premijos",
+       "Kas skaičiuojama pirmuoju laikotarpiu",
+       "Kaip suplanuoti pirmuosius klientus ir partnerius"
+      ],
+      "en": [
+       "The Fast Start bonuses",
+       "What counts in your first period",
+       "How to plan your first customers and partners"
+      ]
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Išsikelk 30 dienų veiklos tikslą",
+        "en": "Set your 30-day activity goal"
+       },
+       "minutes": 15,
+       "steps": {
+        "lt": [
+         "Užrašyk savo dienos skaičius artimiausioms 30 dienų: kontaktai, kvietimai, pristatymai, pakartotiniai susisiekimai",
+         "Įrašyk kasdienius 15 minučių blokus į kalendorių",
+         "Suderink skaičius su rėmėju"
+        ],
+        "en": [
+         "Write your daily numbers for the next 30 days: contacts, invitations, presentations, follow-ups",
+         "Put your daily 15-minute blocks in your calendar",
+         "Agree the numbers with your sponsor"
+        ]
+       },
+       "deliverable": {
+        "lt": "30 dienų veiklos tikslas, suderintas su rėmėju. Tikslai yra veiklos skaičiai, kuriuos kontroliuoji tu, o ne rangai.",
+        "en": "A 30-day activity goal agreed with your sponsor. Goals are activity numbers you control, not ranks."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "lt": "Tavo įrankiai",
+    "en": "Your tools"
+   },
+   "goal": {
+    "lt": "Įvaldyk Back Office ir užregistruok pirmąjį klientą.",
+    "en": "Master the back office and enroll your first customer."
+   },
+   "steps": [
+    {
+     "id": "z1498",
+     "title": {
+      "lt": "Sveiki atvykę į Back Office",
+      "en": "Welcome to the Back Office"
+     },
+     "zp": 1498,
+     "min": 4,
+     "slides": {
+      "lt": [
+       "Prisijungimas",
+       "Kur kas yra",
+       "Tavo valdymo skydelis"
+      ],
+      "en": [
+       "Logging in",
+       "Where everything is",
+       "Your dashboard"
+      ]
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Prisijunk ir apsižvalgyk",
+        "en": "Log in and look around"
+       },
+       "minutes": 10,
+       "steps": {
+        "lt": [
+         "Prisijunk prie savo Back Office",
+         "Rask: užsakymus, klientus, komandą, failų biblioteką",
+         "Dokumentų bibliotekoje rask oficialias pristatymo skaidres ir „Marketing rules and ethic guidelines“"
+        ],
+        "en": [
+         "Log in to your back office",
+         "Find: orders, customers, team, file library",
+         "In the document library, find the official presentation slides and the 'Marketing rules and ethic guidelines'"
+        ]
+       },
+       "deliverable": {
+        "lt": "Gali rasti pagrindines skiltis, oficialias skaidres ir rinkodaros taisykles.",
+        "en": "You can find the main sections, the official slides and the marketing rules."
+       }
+      }
+     ]
+    },
+    {
+     "id": "z1497",
+     "title": {
+      "lt": "Back Office partnerio įrankiai",
+      "en": "Back Office partner tools"
+     },
+     "zp": 1497,
+     "min": 6,
+     "slides": {
+      "lt": [
+       "Įrankiai klientams ir partneriams registruoti",
+       "Ataskaitos apie tavo komandą",
+       "Rinkodaros medžiaga"
+      ],
+      "en": [
+       "Tools for registering customers and partners",
+       "Reports on your team",
+       "Marketing materials"
+      ]
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Pasipraktikuok registruoti",
+        "en": "Practise registering"
+       },
+       "minutes": 15,
+       "steps": {
+        "lt": [
+         "Rask, kur registruoji klientą",
+         "Rask, kur registruoji partnerį",
+         "Atsisiųsk pristatymą į savo kompiuterį"
+        ],
+        "en": [
+         "Find where you register a customer",
+         "Find where you register a partner",
+         "Download the presentation to your computer"
+        ]
+       },
+       "deliverable": {
+        "lt": "Žinai abu registracijos kelius ir turi išsaugotą pristatymą.",
+        "en": "You know both registration paths and have the presentation saved."
+       }
+      }
+     ]
+    },
+    {
+     "id": "z1492",
+     "title": {
+      "lt": "Kaip užregistruoti klientą (ir partnerį)",
+      "en": "How to enroll a Customer (and a Partner)"
+     },
+     "zp": 1492,
+     "min": 2,
+     "slides": {
+      "lt": [
+       "Kliento registracija žingsnis po žingsnio",
+       "Tinkamo paketo pasirinkimas"
+      ],
+      "en": [
+       "Step-by-step customer registration",
+       "Choosing the right package"
+      ]
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Pasipraktikuok registruoti klientą",
+        "en": "Practise a customer enrolment"
+       },
+       "minutes": 10,
+       "steps": {
+        "lt": [
+         "Pereik žingsnius iki galutinio patvirtinimo (nepateik)"
+        ],
+        "en": [
+         "Go through the steps up to the final confirmation (don't submit)"
+        ]
+       },
+       "deliverable": {
+        "lt": "Gali ramiai užregistruoti klientą.",
+        "en": "You can enroll a customer calmly."
+       }
+      },
+      {
+       "title": {
+        "lt": "Rask partnerio registraciją",
+        "en": "Find the partner enrolment"
+       },
+       "minutes": 5,
+       "steps": {
+        "lt": [
+         "Rask, kur registruoji partnerį — tai veikia taip pat"
+        ],
+        "en": [
+         "Find where you enroll a partner — it works the same way"
+        ]
+       },
+       "deliverable": {
+        "lt": "Žinai abu registracijos kelius.",
+        "en": "You know both enrolment paths."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "lt": "Pristatymas",
+    "en": "The presentation"
+   },
+   "goal": {
+    "lt": "Peržiūrėk oficialius pristatymus, kad galėtum juos parodyti ir nereikėtų visko aiškinti: nusiųsk vaizdo įrašą, pakviesk į renginį arba suvesk žmones su savo rėmėju.",
+    "en": "Watch the official presentations so you can show them instead of explaining everything yourself: send a video, invite to an event, or connect people with your sponsor."
+   },
+   "steps": [
+    {
+     "id": "z86",
+     "title": {
+      "lt": "Balance koncepcija paaiškinta",
+      "en": "Balance Concept explained"
+     },
+     "zp": 86,
+     "min": 5,
+     "slides": {
+      "lt": [
+       "Testas — balansas — pakartotinis testas",
+       "Omega-6 ir omega-3 pusiausvyra",
+       "120 dienų protokolas"
+      ],
+      "en": [
+       "Test — balance — retest",
+       "The omega-6 to omega-3 balance",
+       "The 120-day protocol"
+      ]
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Papasakok koncepciją per dvi minutes",
+        "en": "Say the concept in two minutes"
+       },
+       "minutes": 15,
+       "steps": {
+        "lt": [
+         "Peržiūrėk vaizdo įrašą du kartus",
+         "Savais žodžiais paaiškink koncepciją per dvi minutes",
+         "Niekada nesakyk, kad produktas ką nors gydo"
+        ],
+        "en": [
+         "Watch the video twice",
+         "Explain the concept in two minutes in your own words",
+         "Never say a product cures anything"
+        ]
+       },
+       "deliverable": {
+        "lt": "Gali paaiškinti koncepciją per dvi minutes.",
+        "en": "You can explain the concept in two minutes."
+       }
+      }
+     ],
+     "mp4": {
+      "lt": "https://cdn.zinzino.com/zinzino-play-videos/product/balance-concept/balance-concept-lt-lt.mp4"
+     }
+    },
+    {
+     "id": "z145",
+     "title": {
+      "lt": "Kaip man mokama? (trumpai)",
+      "en": "How do I get paid? (short)"
+     },
+     "zp": 145,
+     "min": 2,
+     "slides": {
+      "lt": [
+       "Uždirbi komisinius iš savo pardavimų",
+       "Jei kuri komandą (neprivaloma), ir iš jos pardavimų",
+       "Jokių sumų iš galvos — parodyk oficialų pajamų atskleidimą"
+      ],
+      "en": [
+       "You earn commission on your own sales",
+       "If you build a team (optional), also on its sales",
+       "No amounts from your head — show the official income disclosure"
+      ]
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Verslas per vieną minutę",
+        "en": "The business in one minute"
+       },
+       "minutes": 10,
+       "steps": {
+        "lt": [
+         "Išmok: „Gauni platintojo teises ir uždirbi komisinius iš savo pardavimų. Jei nori kurti komandą — tai neprivaloma — uždirbi ir iš komandos pardavimų. O kad nereikėtų būti pardavėju, yra mokymai ir sistema.“",
+         "Jei kas nors klausia „Kiek uždirbi?“: jokių skaičių — parodyk oficialų Zinzino pajamų atskleidimą",
+         "Nori žinoti kiekvieną detalę? Visas atlygio planas — neprivalomas priedas šio kurso pabaigoje"
+        ],
+        "en": [
+         "Learn it: 'You get distributor rights and earn commission on your own sales. If you want to build a team — that's optional — you also earn on your team's sales. And so you don't have to be a salesperson, there's training and a system.'",
+         "If someone asks 'How much do you earn?': no number — show Zinzino's official income disclosure",
+         "Want every detail? The full compensation plan is an optional extra at the end of this course"
+        ]
+       },
+       "deliverable": {
+        "lt": "Gali per minutę paaiškinti, kaip uždirbi, be jokių sumų.",
+        "en": "You can explain how you earn in one minute, without amounts."
+       }
+      }
+     ],
+     "mp4": {
+      "lt": "https://cdn.zinzino.com/zinzino-play-videos/business/how-do-i-get-paid/how-do-i-get-paid-lt-lt.mp4"
+     }
+    },
+    {
+     "id": "z271",
+     "title": {
+      "lt": "Verslo pristatymas",
+      "en": "Business Presentation"
+     },
+     "zp": 271,
+     "min": 31,
+     "slides": {
+      "lt": [
+       "Oficialus verslo pristatymas",
+       "Vieną kartą peržiūrėk jį visą",
+       "Tada naudok jį su potencialiais klientais ir partneriais"
+      ],
+      "en": [
+       "The official business presentation",
+       "Watch it fully once",
+       "Then use it with prospects"
+      ]
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Peržiūrėk ir užsirašyk klausimus",
+        "en": "Watch and note questions"
+       },
+       "minutes": 40,
+       "steps": {
+        "lt": [
+         "Peržiūrėk visą pristatymą",
+         "Užsirašyk bent du klausimus",
+         "Užduok juos rėmėjui per kitą pokalbį"
+        ],
+        "en": [
+         "Watch the whole presentation",
+         "Write down at least two questions",
+         "Ask your sponsor on your next call"
+        ]
+       },
+       "deliverable": {
+        "lt": "Pristatymas peržiūrėtas, klausimai užrašyti.",
+        "en": "Presentation watched, questions written."
+       }
+      },
+      {
+       "title": {
+        "lt": "Nusiųsk jį vienam žmogui",
+        "en": "Send it to one person"
+       },
+       "minutes": 10,
+       "steps": {
+        "lt": [
+         "Išsirink vieną žmogų, kuris parodė susidomėjimą",
+         "Nusiųsk pristatymą ir susitark dėl pokalbio jam aptarti"
+        ],
+        "en": [
+         "Pick one person who showed interest",
+         "Send the presentation and book a call to talk about it"
+        ]
+       },
+       "deliverable": {
+        "lt": "Pristatymas nusiųstas ir sutartas tolesnis pokalbis.",
+        "en": "Presentation sent and a follow-up call booked."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "lt": "Produktai ir testas",
+    "en": "Products and the test"
+   },
+   "goal": {
+    "lt": "Suprask testą ir pagrindinius produktus pakankamai gerai, kad galėtum padėti klientams.",
+    "en": "Understand the test and the core products well enough to help customers."
+   },
+   "steps": [
+    {
+     "id": "z143",
+     "title": {
+      "lt": "Kaip atlikti BalanceTest",
+      "en": "How to take the BalanceTest"
+     },
+     "zp": 143,
+     "min": 2,
+     "slides": {
+      "lt": [
+       "Įdurk pirštą, kelis lašus",
+       "Vardas ir data ant kodo",
+       "Išsiųsk paštu į laboratoriją"
+      ],
+      "en": [
+       "Finger prick, a few drops",
+       "Name and date on the code",
+       "Post it to the lab"
+      ]
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Pasiruošk vesti testą",
+        "en": "Be ready to guide a test"
+       },
+       "minutes": 10,
+       "steps": {
+        "lt": [
+         "Peržiūrėk vaizdo įrašą, kad galėtum palydėti klientą per testą"
+        ],
+        "en": [
+         "Watch it so you can guide a customer through the test"
+        ]
+       },
+       "deliverable": {
+        "lt": "Gali palydėti klientą per testą.",
+        "en": "You can guide a customer through the test."
+       }
+      }
+     ],
+     "mp4": {
+      "lt": "https://cdn.zinzino.com/zinzino-play-videos/product/how-to-take-the-balance-test/how-to-take-the-balance-test-lt-lt.mp4"
+     }
+    },
+    {
+     "id": "z1326",
+     "title": {
+      "lt": "BalanceTest žymenų skaitymas",
+      "en": "Reading the BalanceTest markers"
+     },
+     "zp": 1326,
+     "min": 2,
+     "slides": {
+      "lt": [
+       "Omega-6:3 pusiausvyra",
+       "Omega-3 indeksas",
+       "Ką reiškia skaičiai"
+      ],
+      "en": [
+       "Omega-6:3 balance",
+       "Omega-3 index",
+       "What the numbers mean"
+      ]
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Perskaityk savo rezultatą",
+        "en": "Read your own result"
+       },
+       "minutes": 10,
+       "steps": {
+        "lt": [
+         "Atsidaryk savo (arba pavyzdinį) testo rezultatą ir įvardyk pagrindinius žymenis"
+        ],
+        "en": [
+         "Open your own (or a sample) test result and name the key markers"
+        ]
+       },
+       "deliverable": {
+        "lt": "Gali įvardyti pagrindinius žymenis.",
+        "en": "You can name the key markers."
+       }
+      }
+     ],
+     "mp4": {
+      "lt": "https://cdn.zinzino.com/zinzino-play-videos/product/reading-the-balance-test-markers/reading-the-balance-test-markers-lt-lt.mp4"
+     }
+    },
+    {
+     "id": "z1426",
+     "title": {
+      "lt": "Kuo išsiskiria BalanceOil+",
+      "en": "What makes BalanceOil+ different"
+     },
+     "zp": 1426,
+     "min": 1,
+     "slides": {
+      "lt": [
+       "Žuvų taukai + alyvuogių aliejus",
+       "Polifenoliai apsaugo aliejų"
+      ],
+      "en": [
+       "Fish oil + olive oil",
+       "Polyphenols protect the oil"
+      ]
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Skirtumas vienu sakiniu",
+        "en": "One-sentence difference"
+       },
+       "minutes": 5,
+       "steps": {
+        "lt": [
+         "Vienu sakiniu užrašyk, kuo šis aliejus išsiskiria"
+        ],
+        "en": [
+         "Write in one sentence what makes the oil different"
+        ]
+       },
+       "deliverable": {
+        "lt": "Vienas sakinys užrašytas.",
+        "en": "One sentence written."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "lt": "Tavo sąrašas ir kontaktų paieška",
+    "en": "Your list and prospecting"
+   },
+   "goal": {
+    "lt": "Sudaryk kontaktų sąrašą ir pradėk tikrus pokalbius.",
+    "en": "Build your contact list and start real conversations."
+   },
+   "steps": [
+    {
+     "id": "z467",
+     "title": {
+      "lt": "Sudaryk savo sąrašą",
+      "en": "Build your list"
+     },
+     "zp": 467,
+     "min": 8,
+     "slides": {
+      "lt": [
+       "Kiekvienas pažįstamas žmogus — tai vardas sąraše",
+       "Nevertink, tiesiog rašyk",
+       "Nuolat papildyk sąrašą"
+      ],
+      "en": [
+       "Everyone you know is a name",
+       "Don't judge, just write",
+       "Keep adding names"
+      ]
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Užrašyk 50 vardų",
+        "en": "Write 50 names"
+       },
+       "minutes": 45,
+       "steps": {
+        "lt": [
+         "Atsidaryk užrašus arba skaičiuoklę",
+         "Užrašyk 50 vardų: šeima, draugai, kolegos, socialiniai tinklai",
+         "Kol kas su jais nesusisiek"
+        ],
+        "en": [
+         "Open notes or a spreadsheet",
+         "Write 50 names: family, friends, colleagues, social media",
+         "Don't contact them yet"
+        ]
+       },
+       "deliverable": {
+        "lt": "50 vardų sąrašas.",
+        "en": "A list of 50 names."
+       }
+      }
+     ]
+    },
+    {
+     "id": "z466",
+     "title": {
+      "lt": "Kontaktų paieška",
+      "en": "Prospecting"
+     },
+     "zp": 466,
+     "min": 11,
+     "slides": {
+      "lt": [
+       "Pradėk nuo žmogiškos žinutės",
+       "Įsiklausyk į poreikius",
+       "Pasiūlyk pagalbą, tada vaizdo įrašą ar susitikimą"
+      ],
+      "en": [
+       "Start with a human message",
+       "Listen for needs",
+       "Offer help, then a video or meeting"
+      ]
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Išsiųsk pirmąsias 10 žinučių",
+        "en": "Send your first 10 messages"
+       },
+       "minutes": 20,
+       "steps": {
+        "lt": [
+         "Išsirink 10 vardų iš savo sąrašo",
+         "Išsiųsk trumpą, asmenišką žinutę: „Labas, kaip sekasi?“",
+         "Pasižymėk, kas atsakė"
+        ],
+        "en": [
+         "Pick 10 names from your list",
+         "Send a short, personal message: 'Hi, how are you?'",
+         "Note who replied"
+        ]
+       },
+       "deliverable": {
+        "lt": "10 žinučių išsiųsta ir atsakymai pasižymėti.",
+        "en": "10 messages sent and replies noted."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "lt": "Augimas ir lyderystė",
+    "en": "Growth and leadership"
+   },
+   "goal": {
+    "lt": "Pamatyk, kur gali nuvesti šis verslas, išsikelk tikslus ir vadovauk savo pavyzdžiu.",
+    "en": "See where the business can lead, set goals and lead by example."
+   },
+   "steps": [
+    {
+     "id": "z266",
+     "title": {
+      "lt": "Executive Run",
+      "en": "Executive Run"
+     },
+     "zp": 266,
+     "min": 24,
+     "slides": {
+      "lt": [
+       "Kelias iki Executive",
+       "Ko tam reikia",
+       "Kodėl svarbus tempas"
+      ],
+      "en": [
+       "The path to Executive",
+       "What it takes",
+       "Why speed matters"
+      ]
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Suprask kelią, išsikelk veiklos tikslus",
+        "en": "Understand the path, set activity goals"
+       },
+       "minutes": 20,
+       "steps": {
+        "lt": [
+         "Užrašyk, ką išsinešei iš vaizdo įrašo",
+         "Išsikelk tikslus kaip veiklos skaičius, kuriuos kontroliuoji (kontaktai, pristatymai, pakartotiniai susisiekimai) — rangai yra rezultatas, niekada nieko nepirk dėl rango"
+        ],
+        "en": [
+         "Write what you took from the video",
+         "Set your goals as activity numbers you control (contacts, presentations, follow-ups) — ranks are a result, never buy anything for a rank"
+        ]
+       },
+       "deliverable": {
+        "lt": "Veiklos tikslai užrašyti ir pasidalyti su rėmėju.",
+        "en": "Activity goals written and shared with your sponsor."
+       }
+      },
+      {
+       "title": {
+        "lt": "Užrašyk savo 90 dienų tikslus",
+        "en": "Write your 90-day goals"
+       },
+       "minutes": 20,
+       "steps": {
+        "lt": [
+         "Užrašyk 3 tikslus artimiausioms 90 dienų",
+         "Prie kiekvieno užrašyk kasdienį veiksmą",
+         "Pasidalyk jais su rėmėju"
+        ],
+        "en": [
+         "Write 3 goals for the next 90 days",
+         "Write the daily action behind each",
+         "Share them with your sponsor"
+        ]
+       },
+       "deliverable": {
+        "lt": "Trys 90 dienų tikslai su kasdieniais veiksmais.",
+        "en": "Three 90-day goals with daily actions."
+       }
+      }
+     ]
+    },
+    {
+     "id": "z463",
+     "title": {
+      "lt": "Lyderystės filosofija (Ørjan Sæle)",
+      "en": "Leadership philosophy (Ørjan Sæle)"
+     },
+     "zp": 463,
+     "min": 7,
+     "slides": {
+      "lt": [
+       "Vadovauk savo pavyzdžiu",
+       "Tarnauk savo komandai"
+      ],
+      "en": [
+       "Lead by example",
+       "Serve your team"
+      ]
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Vienas lyderio įprotis",
+        "en": "One leadership habit"
+       },
+       "minutes": 5,
+       "steps": {
+        "lt": [
+         "Pasirink vieną lyderio įprotį ir pradėk jį šią savaitę"
+        ],
+        "en": [
+         "Choose one leadership habit and start it this week"
+        ]
+       },
+       "deliverable": {
+        "lt": "Vienas įprotis pasirinktas ir pradėtas.",
+        "en": "One habit chosen and started."
+       }
+      }
+     ]
+    },
+    {
+     "id": "z275",
+     "title": {
+      "lt": "Kaip kurti savo prekės ženklą internete",
+      "en": "How to build your brand online"
+     },
+     "zp": 275,
+     "min": 11,
+     "slides": {
+      "lt": [
+       "Būk savimi internete",
+       "Sąžiningai dalykis savo gyvenimu ir rezultatais",
+       "Nuoseklumas svarbiau už tobulumą"
+      ],
+      "en": [
+       "Be yourself online",
+       "Share your life and results honestly",
+       "Consistency beats perfection"
+      ]
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Paskelbk pirmąjį įrašą",
+        "en": "Make your first post"
+       },
+       "minutes": 20,
+       "steps": {
+        "lt": [
+         "Paskelbk vieną nuoširdų, asmenišką įrašą (be teiginių apie produktus)",
+         "Atsakyk kiekvienam, kas pakomentuoja"
+        ],
+        "en": [
+         "Post one honest, personal post (no product claims)",
+         "Reply to everyone who comments"
+        ]
+       },
+       "deliverable": {
+        "lt": "Vienas įrašas paskelbtas ir atsakyta į kiekvieną komentarą.",
+        "en": "One post published and every comment answered."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "lt": "Taisyklės",
+    "en": "The rules"
+   },
+   "goal": {
+    "lt": "Žinok, ką gali ir ko negali sakyti, kad apsaugotum save ir savo komandą.",
+    "en": "Know what you may and may not say, so you protect yourself and your team."
+   },
+   "steps": [
+    {
+     "id": "z1107",
+     "title": {
+      "lt": "Atsiliepimai ir sveikatos teiginiai",
+      "en": "Testimonials & health claims"
+     },
+     "zp": 1107,
+     "min": 12,
+     "slides": {
+      "lt": [
+       "Jokių teiginių apie išgydymą ar gydymą",
+       "Kalbėk apie testų rezultatus ir patirtį",
+       "Tu atsakai už savo įrašus"
+      ],
+      "en": [
+       "No cure or treatment claims",
+       "Talk about test results and experience",
+       "You are responsible for your own posts"
+      ]
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Patikrink savo žodžius",
+        "en": "Check your own words"
+       },
+       "minutes": 15,
+       "steps": {
+        "lt": [
+         "Peržiūrėk savo įrašus ir žinutes",
+         "Pašalink viską, kas skamba kaip medicininis teiginys",
+         "Išmok: „Tai maisto papildas. Jis negydo ligų ir nepakeičia vaistų.“ Ir: „Kai kalbama apie ligą ir vaistus, sprendžia tik tavo gydytojas.“"
+        ],
+        "en": [
+         "Read through your posts and messages",
+         "Remove anything that sounds like a medical claim",
+         "Learn: 'This is a food supplement. It does not cure diseases and does not replace medicines.' And: 'When there's an illness and medicines, only your doctor decides.'"
+        ]
+       },
+       "deliverable": {
+        "lt": "Tavo įrašai patikrinti, o saugią frazę moki mintinai.",
+        "en": "Your posts checked and the safe line known by heart."
+       }
+      },
+      {
+       "title": {
+        "lt": "Pasikalbėk su rėmėju",
+        "en": "Talk to your sponsor"
+       },
+       "minutes": 30,
+       "steps": {
+        "lt": [
+         "Papasakok, ką nuveikei šiame kurse",
+         "Kartu suderinkite kitas 30 dienų"
+        ],
+        "en": [
+         "Share what you've done in this course",
+         "Agree your next 30 days together"
+        ]
+       },
+       "deliverable": {
+        "lt": "Pokalbis su rėmėju įvyko, kiti žingsniai suderinti.",
+        "en": "A call with your sponsor done and next steps agreed."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "lt": "Priedas (neprivaloma): visas atlygio planas",
+    "en": "Extra (optional): the full compensation plan"
+   },
+   "goal": {
+    "lt": "Tik jei nori žinoti kiekvieną detalę. Pradžiai to nereikia — dauguma partnerių planą perpranta pakeliui. Pastaba: Zinzino nuo sausio atnaujina atlygio planą; šiame vaizdo įraše rodomas dabartinis planas, jis bus pakeistas.",
+    "en": "Only if you want every detail. You don't need it to start — most partners learn the plan along the way. Note: Zinzino is updating the compensation plan from January; this video shows the current plan and will be replaced."
+   },
+   "steps": [
+    {
+     "id": "z267",
+     "title": {
+      "lt": "Atlygio planas (visas)",
+      "en": "Compensation Plan (full)"
+     },
+     "zp": 267,
+     "min": 40,
+     "slides": {
+      "lt": [
+       "Neprivaloma gilesnė apžvalga",
+       "Peržiūrėk jį su rėmėju ir užsirašyk klausimus",
+       "Niekada neaiškink plano iš galvos — naudok oficialų vaizdo įrašą ir skaidres"
+      ],
+      "en": [
+       "Optional deep dive",
+       "Watch it with your sponsor and write questions",
+       "Never explain the plan from your head — use the official video and slides"
+      ]
+     },
+     "tasks": [
+      {
+       "title": {
+        "lt": "Žiūrėk su užrašų knygele",
+        "en": "Watch with a notebook"
+       },
+       "minutes": 45,
+       "steps": {
+        "lt": [
+         "Peržiūrėk vaizdo įrašą, sustabdyk ir užsirašyk klausimus",
+         "Aptark klausimus su rėmėju"
+        ],
+        "en": [
+         "Watch the video, pause and note questions",
+         "Go through the questions with your sponsor"
+        ]
+       },
+       "deliverable": {
+        "lt": "Klausimai užrašyti ir atsakyti kartu su rėmėju.",
+        "en": "Questions written and answered with your sponsor."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
