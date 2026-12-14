@@ -30,6 +30,7 @@
   .card ul{margin:0 0 22px;padding-left:20px}
   .card li::marker{color:var(--v2)}
   .btn{margin-top:auto;display:inline-block;text-align:center;background:var(--v1);color:#fff;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:999px;transition:transform .15s}
+  .vlink{display:block;text-align:center;margin-top:12px;color:var(--v1);font-weight:700;font-size:15px}
   .btn:hover{background:var(--v2);transform:translateY(-1px)}
   .foot{max-width:1080px;margin:0 auto;padding:10px 20px 40px;font-size:13px;color:var(--muted)}
 </style>
@@ -53,6 +54,7 @@
     <p data-t="s_p"></p>
     <ul><li data-t="s_1"></li><li data-t="s_2"></li><li data-t="s_3"></li></ul>
     <a class="btn" id="startLink" href="start/" data-t="s_btn"></a>
+    <a class="vlink" id="startVid" href="start/?view=videos" data-t="s_vid"></a>
   </article>
   <article class="card">
     <span class="tag" data-t="m_tag"></span>
@@ -67,11 +69,11 @@
 (() => {
   const T = {
     lt: {eye:"Leader Hour · Zinzino partneriams", h:"Būsimieji pasaulio lyderiai, sveiki atvykę", lead:"Du keliai, viena sistema: pirmiausia Zinzino Start, tada 10 dienų Mastermind. Paprasta, nuosekliai ir saugiai – be pažadų, su tikrais skaičiais.",
-      s_tag:"1 žingsnis", s_p:"Geriausi oficialūs Zinzino Play video teisinga tvarka, po kiekvieno – trumpa užduotis.", s_1:"9 moduliai, po 1–3 video", s_2:"Oficialūs Zinzino video, kur yra – lietuviškai", s_3:"Back Office, testas, prezentacija, taisyklės", s_btn:"Atidaryti Zinzino Start",
+      s_tag:"1 žingsnis", s_p:"Geriausi oficialūs Zinzino Play video teisinga tvarka, po kiekvieno – trumpa užduotis.", s_1:"9 moduliai, po 1–3 video", s_2:"Oficialūs Zinzino video, kur yra – lietuviškai", s_3:"Back Office, testas, prezentacija, taisyklės", s_btn:"Atidaryti Zinzino Start", s_vid:"▶ Arba tiesiog žiūrėk video",
       m_tag:"2 žingsnis", m_p:"10 dienų praktika: kontaktai, kvietimai, prezentacija, follow-up ir tavo pirmoji grupė.", m_1:"31 trumpa pamoka su užduotimis", m_2:"Kasdien 4 skaičiai: K · Kv · P · F", m_3:"Sakom / nesakom – saugumo sąrašas", s_lock:"", m_btn:"Atidaryti Mastermind",
       foot:"Nepriklausomo Zinzino partnerio mokymai. Tai ne oficiali Zinzino svetainė. Produktai yra maisto papildai, ne vaistai; rezultatai skiriasi, pajamos negarantuojamos."},
     en: {eye:"Leader Hour · for Zinzino partners", h:"Welcome, future leaders of the world", lead:"Two paths, one system: Zinzino Start first, then the 10-day Mastermind. Simple, step by step and safe — no promises, real numbers.",
-      s_tag:"Step 1", s_p:"The best official Zinzino Play videos in the right order, with a short task after each.", s_1:"9 modules, 1–3 videos each", s_2:"Official Zinzino videos", s_3:"Back Office, the test, the presentation, the rules", s_btn:"Open Zinzino Start",
+      s_tag:"Step 1", s_p:"The best official Zinzino Play videos in the right order, with a short task after each.", s_1:"9 modules, 1–3 videos each", s_2:"Official Zinzino videos", s_3:"Back Office, the test, the presentation, the rules", s_btn:"Open Zinzino Start", s_vid:"▶ Or just watch the videos",
       m_tag:"Step 2", m_p:"10 days of practice: contacts, invitations, presenting, follow-up and your first group.", m_1:"31 short lessons with tasks", m_2:"4 numbers every day: C · I · P · F", m_3:"Say / don't say — the safety list", m_btn:"Open Mastermind",
       foot:"Independent Zinzino Partner training. Not an official Zinzino website. Products are food supplements, not medicines; results vary and earnings are not guaranteed."}};
   const qs = new URLSearchParams(location.search).get("lang");
@@ -80,7 +82,7 @@
     L = l; localStorage.setItem("lh-lang", l); document.documentElement.lang = l;
     document.querySelectorAll("[data-t]").forEach(e => e.textContent = T[l][e.dataset.t]);
     document.querySelectorAll(".lg button").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === l));
-    document.getElementById("startLink").href = "start/?lang=" + l;
+    document.getElementById("startLink").href = "start/?lang=" + l; document.getElementById("startVid").href = "start/?view=videos&lang=" + l;
     document.getElementById("mmLink").href = "mastermind/?lang=" + l;
   }
   document.querySelectorAll(".lg button").forEach(b => b.onclick = () => set(b.dataset.lang));
