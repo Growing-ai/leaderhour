@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Leader Hour — mokymai partneriams</title>
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website"><meta property="og:url" content="https://leaderhour.eu/"><meta property="og:title" content="Leader Hour — mokymai partneriams"><meta property="og:description" content="Zinzino Start ir 10 dienų Mastermind nepriklausomiems Zinzino partneriams."><meta property="og:image" content="https://leaderhour.eu/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="lt_LT"><meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Leader Hour: Zinzino Start ir 10 dienų Mastermind nepriklausomiems Zinzino partneriams.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -33,6 +35,16 @@
   .vlink{display:block;text-align:center;margin-top:12px;color:var(--v1);font-weight:700;font-size:15px}
   .btn:hover{background:var(--v2);transform:translateY(-1px)}
   .foot{max-width:1080px;margin:0 auto;padding:10px 20px 40px;font-size:13px;color:var(--muted)}
+  .hbtn{display:inline-block;margin-top:24px;background:#fff;color:var(--v1);text-decoration:none;font-weight:700;padding:12px 22px;border-radius:999px}
+  .mytest{max-width:1080px;margin:0 auto;padding:30px 20px 50px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center}
+  .mytest h2{font-size:clamp(1.6rem,3.4vw,2.3rem);letter-spacing:-.02em;line-height:1.15;margin:0 0 12px;color:var(--dark)}
+  .mytest p{color:var(--muted);margin:0 0 26px}
+  .mytest .ctas{display:flex;gap:12px;flex-wrap:wrap}.mytest .btn{margin:0}
+  .btn-line{background:none;border:1.5px solid var(--v1);color:var(--v1)}.btn-line:hover{color:#fff}
+  .mytest .pic{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px}.mytest svg{display:block;width:100%;height:auto}
+  html[lang="en"] .pic .p-lt,html:not([lang="en"]) .pic .p-en{display:none}
+  .foot a{color:inherit}
+  @media (max-width:720px){.mytest{grid-template-columns:minmax(0,1fr);gap:28px}}
 </style>
 </head>
 <body>
@@ -45,6 +57,7 @@
   <span class="eyebrow" data-t="eye"></span>
   <h1 data-t="h"></h1>
   <p data-t="lead"></p>
+  <a class="hbtn" href="/testas/" data-t="hero_test"></a>
 </section>
 </div>
 <section class="cards">
@@ -64,15 +77,23 @@
     <a class="btn" id="mmLink" href="mastermind/" data-t="m_btn"></a>
   </article>
 </section>
-<p class="foot" data-t="foot"></p>
+<section class="mytest" id="testas">
+  <div>
+    <h2 data-t="test_h"></h2>
+    <p data-t="test_p"></p>
+    <div class="ctas"><a class="btn" href="/testas/" data-t="test_btn1"></a><a class="btn btn-line" href="/testas/#pavyzdys" data-t="test_btn2"></a></div>
+  </div>
+  <div class="pic"><div class="p-lt"><svg viewBox="0 0 360 230" role="img" aria-label="Svarstyklės: kairėje 3 dalys omega-6 (AA), dešinėje viena dalis omega-3 (EPA)" xmlns="http://www.w3.org/2000/svg" font-family="Red Hat Text,-apple-system,Arial,sans-serif"><defs><marker id="rodykle-lt" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L8 5L1 9" fill="none" stroke="#5d5766" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><rect width="360" height="230" rx="18" fill="#f6f3f9"/><path d="M180 44V186M140 188H220" fill="none" stroke="#1d1626" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M80 60H280" fill="none" stroke="#1d1626" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><circle cx="180" cy="60" r="7" fill="#1d1626"/><path d="M80 60L36 126M80 60L124 126" fill="none" stroke="#5d5766" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M280 60L236 126M280 60L324 126" fill="none" stroke="#5d5766" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M32 126H128Q118 150 80 150T32 126Z" fill="#cc1420" opacity=".25"/><path d="M232 126H328Q318 150 280 150T232 126Z" fill="#2fb866" opacity=".35"/><circle cx="280" cy="110" r="15" fill="#2fb866"/><text x="280" y="113.6" font-size="10.2" fill="#1d1626" text-anchor="middle" font-weight="700">EPA</text><circle cx="54" cy="112" r="12.5" fill="#cc1420"/><text x="54" y="115.0" font-size="8.5" fill="#fff" text-anchor="middle" font-weight="700">AA</text><circle cx="80" cy="112" r="12.5" fill="#cc1420"/><text x="80" y="115.0" font-size="8.5" fill="#fff" text-anchor="middle" font-weight="700">AA</text><circle cx="106" cy="112" r="12.5" fill="#cc1420"/><text x="106" y="115.0" font-size="8.5" fill="#fff" text-anchor="middle" font-weight="700">AA</text><text x="280" y="174" font-size="15" fill="#1d1626" text-anchor="middle" font-weight="500">Omega-3</text><text x="80" y="174" font-size="15" fill="#1d1626" text-anchor="middle" font-weight="500">Omega-6</text><text x="180" y="214" font-size="13" fill="#5d5766" text-anchor="middle" font-weight="500">Tikslas: 3:1 arba mažiau</text></svg></div><div class="p-en"><svg viewBox="0 0 360 230" role="img" aria-label="Scales: 3 parts of omega-6 (AA) on the left, one part of omega-3 (EPA) on the right" xmlns="http://www.w3.org/2000/svg" font-family="Red Hat Text,-apple-system,Arial,sans-serif"><defs><marker id="rodykle" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L8 5L1 9" fill="none" stroke="#5d5766" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><rect width="360" height="230" rx="18" fill="#f6f3f9"/><path d="M180 44V186M140 188H220" fill="none" stroke="#1d1626" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M80 60H280" fill="none" stroke="#1d1626" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><circle cx="180" cy="60" r="7" fill="#1d1626"/><path d="M80 60L36 126M80 60L124 126" fill="none" stroke="#5d5766" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M280 60L236 126M280 60L324 126" fill="none" stroke="#5d5766" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M32 126H128Q118 150 80 150T32 126Z" fill="#cc1420" opacity=".25"/><path d="M232 126H328Q318 150 280 150T232 126Z" fill="#2fb866" opacity=".35"/><circle cx="280" cy="110" r="15" fill="#2fb866"/><text x="280" y="113.6" font-size="10.2" fill="#1d1626" text-anchor="middle" font-weight="700">EPA</text><circle cx="54" cy="112" r="12.5" fill="#cc1420"/><text x="54" y="115.0" font-size="8.5" fill="#fff" text-anchor="middle" font-weight="700">AA</text><circle cx="80" cy="112" r="12.5" fill="#cc1420"/><text x="80" y="115.0" font-size="8.5" fill="#fff" text-anchor="middle" font-weight="700">AA</text><circle cx="106" cy="112" r="12.5" fill="#cc1420"/><text x="106" y="115.0" font-size="8.5" fill="#fff" text-anchor="middle" font-weight="700">AA</text><text x="280" y="174" font-size="15" fill="#1d1626" text-anchor="middle" font-weight="500">Omega-3</text><text x="80" y="174" font-size="15" fill="#1d1626" text-anchor="middle" font-weight="500">Omega-6</text><text x="180" y="214" font-size="13" fill="#5d5766" text-anchor="middle" font-weight="500">Target: 3:1 or lower</text></svg></div></div>
+</section>
+<div class="foot"><span data-t="foot"></span><br><a id="privLink" href="/privatumas/" data-t="priv"></a></div>
 <script>
 (() => {
   const T = {
-    lt: {eye:"Leader Hour · Zinzino partneriams", h:"Būsimieji pasaulio lyderiai, sveiki atvykę", lead:"Du keliai, viena sistema: pirmiausia Zinzino Start, tada 10 dienų Mastermind. Paprasta, nuosekliai ir saugiai – be pažadų, su tikrais skaičiais.",
+    lt: {hero_test: "Sužinoti savo testo rezultatą", test_h: "Jau atlikai BalanceTest? Suprask savo rezultatą", test_p: "Įvesk numerį nuo testo kortelės arba nufotografuok kortelę. Kiekvienas rodiklis bus paaiškintas lietuviškai, su paprastais paveikslėliais, o rezultatą galėsi atsisiųsti PDF.", test_btn1: "Mano rezultatas", test_btn2: "Žiūrėti pavyzdį", priv: "Privatumo politika", eye:"Leader Hour · Zinzino partneriams", h:"Būsimieji pasaulio lyderiai, sveiki atvykę", lead:"Du keliai, viena sistema: pirmiausia Zinzino Start, tada 10 dienų Mastermind. Paprasta, nuosekliai ir saugiai – be pažadų, su tikrais skaičiais.",
       s_tag:"1 žingsnis", s_p:"Geriausi oficialūs Zinzino Play video teisinga tvarka, po kiekvieno – trumpa užduotis.", s_1:"9 moduliai, po 1–3 video", s_2:"Oficialūs Zinzino video, kur yra – lietuviškai", s_3:"Back Office, testas, prezentacija, taisyklės", s_btn:"Atidaryti Zinzino Start", s_vid:"▶ Arba tiesiog žiūrėk video",
       m_tag:"2 žingsnis", m_p:"10 dienų praktika: kontaktai, kvietimai, prezentacija, follow-up ir tavo pirmoji grupė.", m_1:"31 trumpa pamoka su užduotimis", m_2:"Kasdien 4 skaičiai: K · Kv · P · F", m_3:"Sakom / nesakom – saugumo sąrašas", s_lock:"", m_btn:"Atidaryti Mastermind",
       foot:"Nepriklausomo Zinzino partnerio mokymai. Tai ne oficiali Zinzino svetainė. Produktai yra maisto papildai, ne vaistai; rezultatai skiriasi, pajamos negarantuojamos."},
-    en: {eye:"Leader Hour · for Zinzino partners", h:"Welcome, future leaders of the world", lead:"Two paths, one system: Zinzino Start first, then the 10-day Mastermind. Simple, step by step and safe — no promises, real numbers.",
+    en: {hero_test: "See my test result", test_h: "Taken the BalanceTest? Understand your result", test_p: "Enter the number on your test card or take a photo of the card. You will see each indicator explained in plain English, with simple pictures, and you can download the result as a PDF.", test_btn1: "See my result", test_btn2: "See an example", priv: "Privacy policy", eye:"Leader Hour · for Zinzino partners", h:"Welcome, future leaders of the world", lead:"Two paths, one system: Zinzino Start first, then the 10-day Mastermind. Simple, step by step and safe — no promises, real numbers.",
       s_tag:"Step 1", s_p:"The best official Zinzino Play videos in the right order, with a short task after each.", s_1:"9 modules, 1–3 videos each", s_2:"Official Zinzino videos", s_3:"Back Office, the test, the presentation, the rules", s_btn:"Open Zinzino Start", s_vid:"▶ Or just watch the videos",
       m_tag:"Step 2", m_p:"10 days of practice: contacts, invitations, presenting, follow-up and your first group.", m_1:"31 short lessons with tasks", m_2:"4 numbers every day: C · I · P · F", m_3:"Say / don't say — the safety list", m_btn:"Open Mastermind",
       foot:"Independent Zinzino Partner training. Not an official Zinzino website. Products are food supplements, not medicines; results vary and earnings are not guaranteed."}};
@@ -83,6 +104,8 @@
     document.querySelectorAll("[data-t]").forEach(e => e.textContent = T[l][e.dataset.t]);
     document.querySelectorAll(".lg button").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === l));
     document.getElementById("startLink").href = "start/?lang=" + l; document.getElementById("startVid").href = "start/?view=videos&lang=" + l;
+    document.getElementById("privLink").href = "/privatumas/?lang=" + l;
+    document.querySelectorAll('a[href^="/testas/"]').forEach(a => {a.href = "/testas/?lang=" + l + (a.hash || "")});
     document.getElementById("mmLink").href = "mastermind/?lang=" + l;
   }
   document.querySelectorAll(".lg button").forEach(b => b.onclick = () => set(b.dataset.lang));
